@@ -1,5 +1,6 @@
 #+TITLE: Anon Quotes
-* 19th century british society
+* Top
+** 19th century british society
 Women's twentieth-century roles outside the workplace also owed a
 cultural debt to industrailization.
 In the nineteeth century, British society increasingly codified separate spheres of endeavour for men and women
@@ -14,9 +15,10 @@ middle-class women's options:
 "They should not flaunt their independence like the mill girls did".
 In the 20th century, most women who aspired to middl-eclass existence therefore
 found their choice of job dictated not only by gender but by class.
-* 2009 Baptist Teen Camp
+** 2009 Baptist Teen Camp
 (see point 3).
 
+#+begin_quote
 Camps is for fun, for growing as Christians, and for God's honor.
 All the rules center around this goal. We do not have fun at another's expense,
 therefore:
@@ -43,7 +45,8 @@ therefore:
 14) Afternoon clean up time is for clean up and quiet: To read, pray, nap, etc.
     Don't bother each other. Stay in or near your cabin.
 15) No one allowed in cabin alone.
-* A City Like a Guillotine Shivers on Its Way to the Neck
+#+end_quote
+** A City Like a Guillotine Shivers on Its Way to the Neck
 
 Alfonso stumbles from the corpse of the soldier. The townspeople are cheering,
 elated, pounding him on the back. Those who climbed the trees to watch applaud
@@ -51,23 +54,23 @@ from the branches. Momma Galya shouts about pigs, pigs clean as men.
 
 At the trial of God, we will ask: why did you allow all this?
 And the answer will be an echo: why did you allow all this?
-* "daniel"
+** "daniel"
 "I just realized i'd totally play twine games about disillusioned hardy boys.
 The mystery of Whoe Ate My Lunch at the Factory.
 The Curse of Misreporting Taxes That One Time."
 
-* African Proverb
+** African Proverb
 "Until lions have their historians, tales of the hunt shall always glorify the hunter"
 
-* Anon
-** No sources
+** Anon
+*** No sources
 The reason why i give no sources is that it is a matter of indifference to me
 whether the thoughts that I have had have been anticipated by someone else.
-** English Language
+*** English Language
 English doesn't borrow from other languages.
 English follows other languages down dark alleys, knocks them over
 and goes through their pockets for loose grammar.
-** Brookhaven
+*** Brookhaven
 A Few years later, the radiation intensity posed a serious problem when the mechanism
 for raising and lowering the source failed, leaving the source at its position atop the pipe
 -- effectively preventing any entrance to the field and certainly any effort to approach and
@@ -83,7 +86,7 @@ According to a later account, he succeeded on the second shot, liberating the fi
 -- and avoiding the still worse outcome of striking the cobalt, the dispersal of which would
 have contaiminated the site for years.
 
-** Grant Application
+*** Grant Application
 I resent the imperative to describe
 my work to you in terms other
 than the work itself. I resent
@@ -106,7 +109,7 @@ of words and perspective. I resent interest
 in terms of both likeability and accrual.
 I resent submission and acceptance.
 I believe in language.
-** Organisation Theory
+*** Organisation Theory
 To finish on a more general note,
 I think that the field of organization theory is facing a pandemic:
 all papers want to claim three contributions.
@@ -115,12 +118,12 @@ The more contributions a paper claims, the weaker each of these
 contributions is (if only for lack of space to elaborate).
 So, feel free to focus on what really matters, and what you can really claim.
 I will definitely favor one strong contribution over three weak ones.
-** DSLs
+*** DSLs
 DSLs should be embedded in a real programming language.
 DSLs should be embedded in a real programming language.
 DSLs should be embedded in a real programming language.
 DSLs should be embedded in a real programming language...
-** Norms in a diverse society
+*** Norms in a diverse society
 The egalitarianism, civility, sense of freedom, and shared purpose portrayed by
 E.B. White were the essence of mid-twentieth-century American democracy.
 Today that vision is under assault. To save our democracy, Americans need to
@@ -140,7 +143,7 @@ Few societies in history have managed to be both multiracial and genuinely democ
 That is our challenge.
 It is also our opporunity.
 If we meet it, America will truly be exceptional.
-** Why Cheap Art? Manifesto
+*** Why Cheap Art? Manifesto
 the Why Cheap Art? Manifesto
 PEOPLE have been THINKING too long that
 ART is a PRIVILEGE of the MUSEUMS & the RICH.
@@ -162,15 +165,15 @@ ART IS CHEAP!
 HURRAH!
 
 Bread & Puppet Glover, Vermont 1984
-** Mask wearing
+*** Mask wearing
 The man who is unwilling to wear a flu mask usually is of the
 kind who expects everybody to listen to him when he speaks
 - old newspaper clipping
-** Work
+*** Work
 Arbeit hat bittre Wurzeln, aber süße Früchte.
 
 Work has bitter roots, but sweet fruits.
-** On Breaking the Repo
+*** On Breaking the Repo
 If you are ever worried that you broke the repo,
 PLEASE ANNOUNCE THAT HERE.
 You aren't necessarily responsible for fixing any disasters you cause,
@@ -180,7 +183,7 @@ but you *are* responsible for letting us know as a team so we can all repair bro
 you can have is one who doesn't want anyone to see their mistake and tries
 to silently fix their error with duct tape as the boat sinks.)
 
-** Peelite Policing
+*** Peelite Policing
 If one actually reads the one-famous Peelite principles of policing, you
 will see this as the second principle:
 
@@ -188,7 +191,7 @@ will see this as the second principle:
 and duties is dependent on public approval of their existence, actions,
 and behaviour and on their ability to secure and maintain public respect."
 
-** Criminalists
+*** Criminalists
 Criminalists are a model case of what happens to expert workers like
 teachers, doctors, or engineers who have "good jobs" but are required to
 work within systems beyond their control.
@@ -203,20 +206,20 @@ Watching criminalists adapt to new technologies, invent new ways to communicate
 their science, and struggle to show how their subjective yet informed judgements
 are better than allegedly objective machines or automated algorithms is valuable;
 it offers lessons for other expert workers.
-** Self-consciousness.
+*** Self-consciousness.
 'Why don't you wear your influenza mask?'
 'I'm afraid I might look funny.'
 'Suppose you do. Wouldn't you rather introduce a little comedy into your household than subject it to a tragedy?'
 
-** Ad Hominem
+*** Ad Hominem
 "when the debate is lost, slander becomes the tool of the losers" - misattributed to socrates.
 
-** Satire
+*** Satire
 "Satire requires a clarity of purpose and target lest it be mistaken for and contribute to that which it intends to criticize"
 - meme
 
 
-** ds9_quote
+*** ds9_quote
  "We got a lot of phone calls and lettes, probably more than any other episode I can recall.
 Interestingly, most of the phone calls were negative, while most of the letters were positive.
 One that I always remember was a call that one of our PAs took.
@@ -227,21 +230,21 @@ And the PA said, 'Well, maybe you'd better think about who it is that is ruining
  Quote regarding DS9 lesbian kiss.
 
 
-** Making progress
+*** Making progress
 "The legendary cellist Pablo Casals was asked why he continued to practice at age 90.
 'Because I think I'm making progress' he replied."
 
-** Debate
+*** Debate
 "When you debate a person about something that affects them more than it affects you, remember
 that it will take a much greater emotional toll on tem than you. For you it make feel like an
 academic exercise. For them, it feels like revealing their pain only to have you dismiss their experience
 and sometimes their humanity. The fact that you might remain more calm under these circumstances is a
 consequence of your privilege, not increased objectivity on your part. Stay Humble."
 
-** Dying on a hill
+*** Dying on a hill
 "Weird hill to die on, but at least you're dead."
 
-** Trauma Informed Education
+*** Trauma Informed Education
 "In this school we are trauma-informed.
 We connect before we correct.
 We stay curious not furious.
@@ -254,17 +257,17 @@ We believe that relationships buffer stress and build resilience.
 All of us need one another, always.
 Resilience means we see you, we hear you, we are with you."
 
-** Fighting Nazis
+*** Fighting Nazis
 "Mother, I've weight the risks which I prefer to living in a world dominated by Nazis."
 - Bill, on his headstone.
 
 
-** Capitalist Insanity
+*** Capitalist Insanity
 "Capitalist Insanity: A Scientist prophesies that by the year 2020 the inhabitants of the world
 will all be insane. Some of us are inclued to think that today the world is one huge insane asylum,
 where the sane are kept in bondage by the insane." - old news clipping
 
-** Racism
+*** Racism
 "In 1995 racism may wear a new dress, buy a new pair of boots, but neither it nor its succubus twin
 fascism is new or can make anything new. It can only reproduce the environment that supports its
 own health: fear, denial and an atmosphere in which its victims have lost the will to fight.
@@ -278,7 +281,7 @@ that any political structure can host the virus and virtually any developed coun
 become a suitable home. Fascism talks ideology, but it is really just marketing -
 marketing for power."
 
-** Videogame Manifesto
+*** Videogame Manifesto
 "Manifesto:
 Make bad videogames
 with orbs
@@ -293,7 +296,7 @@ and make friends
 with no other goals."
 
 
-** The writer, daytime insomniac
+*** The writer, daytime insomniac
 
 Granted, to write is to renounce being in command of oneself or having a proper name,
 and at the same time it is not to renounce, but to announce, welcoming without recognition the absent.
@@ -302,42 +305,42 @@ a withness to the unencountered, answerable not only for the void in the subject
 as a void, it's disappearance in the imminence of a death which has already taken place,
 out of place, any place at all."
 
-** Kindness
+*** Kindness
 "It pleases me that we may explore kindness with one another," Besarion said. "But do not mistake
 my kindness for a gentle nature."
 
-** Not using the literature to make a point
+*** Not using the literature to make a point
 "I am not about to use literature to make this point. Anyone who is interested can discuss it at length with actual women."
 
-** When White folks can't defeat you
+*** When White folks can't defeat you
 "When white folks can't defeat you they'll always find some Negro - some boot-licking, butt-licking
 buck-dancing, bamboozled, half-baked, half-fried, sissified, punkified, pasteurized, homogenized nigger -
 that they can trot out in front of you."
 
-** Six-inch layer of topsoil
+*** Six-inch layer of topsoil
 "Despite all our accomplishments we owe our existence to a six-inch layer of topsoil and the fact it rains"
 
 
-** Not making political statements
+*** Not making political statements
 "We weren't making a political statement. == We made a political statement unconsciously."
 
-** Satan doesnt create evil
+*** Satan doesnt create evil
 When ya find out Satan ain't the one creating evil:
 "I form the light and create darkness
 I make peace and create evil:
 I the Lord do all these things"
 - Isaiah 45:7
 
-** Imaginary Friends and Enemies
+*** Imaginary Friends and Enemies
 Whats Crazier than having an imaginary friend?
 Having an Imaginary Enemy.
 
-** Conservatism
+*** Conservatism
 "Conservatism is the dread fear that somewhere, somehow, someone you think is your inferior
 is being treated as your equal."
 
 
-** Experimental Economics
+*** Experimental Economics
 "We investigate the methodology used in a significant genre of experimental
 economics, in which experiments are designed to test theoretical models by
 implementing them in a laboratory.
@@ -346,30 +349,30 @@ model says about its target domain, but of generic theoretical components used i
 The properties that make a model interesting as a putative explanation of phenomena in its
 target domain are not necessarily appropriate for such tests."
 
-** Restoration is fear of mortality
+*** Restoration is fear of mortality
 "Restoration is fear of mortality, or wanting to believe that anything that's broken can return
 to how it was."
 
-** Choosing not to vote
+*** Choosing not to vote
 "When you choose not to vote, you allow for the worst people to decide not only your future,
 but the future of everyone you love."
 
-** Humans are born free
+*** Humans are born free
 "All human beings are born free and equal in dignity and rights".
 
-** Complicating things
+*** Complicating things
 I think we like to complicate things when it is really quite simple;
 find what it is that makes you happy and who it is that makes you happy and you're set.
 promise.
 
-** Repeat After Me: I Am Free
+*** Repeat After Me: I Am Free
 Go to work, send your kids to school,
 follow fashion, act normal,
 walk on the pavement, watch TV.
 Save for your old age, obey the law
 Repeat after me: I am Free.
 
-** Writing advice
+*** Writing advice
 1) Never open a book with the weather.
 2) Avoid Prologues
 3) Never use a verb other than "said" to carry dialogue
@@ -381,7 +384,7 @@ Repeat after me: I am Free.
 9) Same for places and things
 10) leave out the parts readers tend to skip
 
-** Writing Advice 2
+*** Writing Advice 2
 1) Never use a metaphor, simile, or other figure of speech which you are used to seeing in pring.
 2) Never use a long word where a short one will do.
 3) If it is possible to cut a word out, always cut it out.
@@ -390,7 +393,7 @@ Repeat after me: I am Free.
 6) Break any of these rules sooner than say anything outright barbarous.
 
 
-** Westworld guests
+*** Westworld guests
  It’s not about giving the guests what you think they want. That’s simple. The
  guests don’t return for the obvious things we do, the garish things. They come
  back because of the subtleties, the details. They come back because they
@@ -401,21 +404,21 @@ Repeat after me: I am Free.
  - [[https://www.kotaku.com.au/2016/10/the-video-game-horror-of-hbos-westworld/][Westworld]]
 
 
-** Theory and Practice
+*** Theory and Practice
  Theory is when you know everything but nothing works.
  Practice is when everything works but no one knows why.
  In our lab, theory and practice are combined: nothing works and nobody knows why.
 
-** Pronounciation
+*** Pronounciation
  Never make fun of someone if they mispronounce a word. It means they learned it by reading.
 
 
-** Jewish Apple Pie
+*** Jewish Apple Pie
 Jewish Recipe for Apple Pie
 First, fry up some onions and garlic so the kitchen smells like you're cooking
 
 
-** You are the books you read
+*** You are the books you read
 "You are the books you read, the films you watch,
 the music you listen to, the people you meet,
 the dreams you have, the conversations you engage in.
@@ -428,12 +431,12 @@ So drown yourself in a sea of knowledge and existence.
 Let the words run through your veins and let the colours fill your mind."
 
 
-** Debugging
+*** Debugging
 The activity of “debugging”, or removing bugs from a program, ends when people
 get tired of doing it, not when the bugs are removed.
 - Datamation, January 15, 1984.
 
-** Social Distancing is a privilege
+*** Social Distancing is a privilege
 "Social Distancing is a privilege. It means you live in a house large enough
 to practice it. Hand washing is a privilege too. It means you have access to running water.
 Hand Sanitisers are a privilege. It means you have money to buy them.
@@ -445,40 +448,40 @@ All of us who are practising social distancing and have imposed a lockdown on
 ourselves must appreciate how privileged we are.
 Many Indians won't be able to do any of this."
 
-** Latour
+*** Latour
 About Latour: "The graduate student reader of his work is forced to ask: Are the
 politics between people - men and women, colonizer and colonized, elite managers
 and rank-and-file workers - the same as the politics between humans and door
 hinges?"
 
-** The Morgue is filled with busy people
+*** The Morgue is filled with busy people
 The Morgue is filled with people who had busy schedules and were planning to
 start living their best lives in a few years. Whatever it is you want to do,
 do-it-now. You don't know how much time you have left.
 
-** Billionaires
+*** Billionaires
 "If ... billionaires had simply been content with staying at their 2016
 wealth, and had given their one-year gains to the world’s poorest people
 instead, then extreme poverty would have been eradicated." GET IT DONE.
 [[https://causeandeffect.fm/oxfams-excellent-inequality-report-1822314028][https://causeandeffect.fm/oxfams-excellent-inequality-report-1822314028]]
 
-** We expect women to work like they don't have children
+*** We expect women to work like they don't have children
 "we expect women to work like they don't have children, and raise children as if
 they don't work."
 
-** Working with a laptop
+*** Working with a laptop
 "Never have your laptop plugged in while you work. Charge it to 100%, and
 when it's about to die, that's when it's time to take a break."
 
-** People in power and data
+*** People in power and data
 "those in power control the means of gathering and distributing data"
 https://urbanomnibus.net/2019/09/to-stop-displacement-disclose-the-data/
 
 
-** Dystopia is a white people word
+*** Dystopia is a white people word
 "Dystopia is a white people word for 'What if all that shit happened TO US?'"
 
-** When an oppressed group speaks, We need to Listen.
+*** When an oppressed group speaks, We need to Listen.
 I'll say it again.
 Men don't get to decide what's misogynistic.
 Straight people don't get t odecide what's homophobic.
@@ -494,7 +497,7 @@ Activism loses momentum and our society becomes increasingly regressive.
 
 When an oppressed group speaks, we need to listen.
 Thats's how we create a progressive society: a community that recognises the need for and actively supports positive change.
-** On Genocide Deniers
+*** On Genocide Deniers
 This brings us back to the question of why genocide-deniers will devote so much
 time to writing texts that cannot withstand scholarly scrutiny, and that merely
 succeed in covering the deniers with infamy in the eyes of everyone outside
@@ -509,7 +512,7 @@ In this context, the task of genuine genocide scholars is not to struggle to
 de-programme the sect's followers - a generally impossible task - but merely to
 ensure that their poison is kept out of mainstream discourse on genocide.
 
-** Tips for reading
+*** Tips for reading
 If you're having trouble keeping up with the reading for this history class,
 here are some tips that may help you read faster and retain more:
 
@@ -522,7 +525,7 @@ here are some tips that may help you read faster and retain more:
 Lastly, reading dense material is a process and you'll get better at it.
 Remember too that the class discussion is part of the process that will help you truly "get" what you read, even if you're
 still confused right after you finish reading a piece.
-** Hurricane Gentrification
+*** Hurricane Gentrification
 1) Segregate people into flood zones
 2) Raise prices so people can't escape
 3) Threaten people with deportation and arrest for seeking shelter
@@ -530,14 +533,14 @@ still confused right after you finish reading a piece.
 5) Make a show of pithy relief donations to avoid conversation on wealth inequality
 6) Force residents of destroyed poor neighborhoods to move
 7) Redevelop, flip properties at a mark up to richer, Whiter residents.
-** Variation on Niemoller's First They Came
+*** Variation on Niemoller's First They Came
 I Keep seeing variations on "First they came for the Muslims",
 and it bugs me a bit bc i feel like its more like
 "First they came for the Black children, and we let them lock them up.
 Then they came for the unions, and we dissolved them.
 Then they came for the intellectuals and secularists, and we kicked them out of the government.
 Then they came for the muslims and we were finally like whoaaaahhhh real nazi shit".
-* Facebook
+** Facebook
 As we've said many times, the documents Six4Three gathered for their baseless case are only part
 of the story and are presented in a way that is very misleading without additional context.
 We stand by the platform changes we made in 2015 to stop a person from sharing their
@@ -545,7 +548,7 @@ friends' data with developers.
 Like any business, we had many of internal conversations about the various ways we could build a
 sustainable business model for our platform.
 But the facts are clear: We've never sold people's data.
-* Girl who kissed Timothee Chalamet
+** Girl who kissed Timothee Chalamet
 “Everyone is asking me if | was kissing Timothée
 Chalamet at Coachella, and that is a good
 question,” her statement continues. “But a great
@@ -553,12 +556,12 @@ question would be asking our world leaders why
 the Earth is now losing 1.2 trillion tons of ice each
 year due to global warming and why climate crisis
 reform has been completely ineffective.”
-* On Complex Systems
+** On Complex Systems
 To Stewart:
 A by-the-by: I've noticed that all these complex systems generators (such as 'Life' and 'Boids' (the flocking one) and "The Great Learning') have something in common - just three rules for each.
  And these three rules seem to share a certain similarity of relationship: one rule generates, another reduces, another maintains.
  I suppose it's obvious, really, but perhaps it's not trivial to wonder if those three conditions are all you need to specify in order to create a complex system generator (and then to wonder how those are actually being expressed in complex systems we see around us).
-* On Nasa Astronauts
+** On Nasa Astronauts
 In the Apollo years, NASA sent military test
 pilots into space, not poets or preachers;
 they came back in possession of
@@ -571,7 +574,7 @@ ken to share emotions or to utter
 extraneous information.” Asked what it was
 like to go to the moon, Apollo 12’s Pete
 Conrad replied: “Super! Really enjoyed it!”
-* Racial oppression enabled land exploitation on a massive scale.
+** Racial oppression enabled land exploitation on a massive scale.
 Racial oppression enabled land exploitation on a massive scale.
 During slavery, black slaves pulled profit from the dirt but had no claim to the land.
 After the Civil War, freed slaves saw in landownership the possibility of true liberation, but during Reconstruction wealthy whites maintained a virtual monopoly on the soil as lands seized from or abandoned by Confederates were restored to their original owners.
@@ -605,10 +608,10 @@ Some slums were cut off from basic municipal services and local wells; so famili
 Rents continued to rise as living conditions deteriorated.
 Soon, many families could not afford their housing.
 
-* Racism
+** Racism
 "He yelled 'Get out of my country', withnesses say, and then shot 2 men from India, killing one"
 
-* Risking the Soverignty of our own stories.
+** Risking the Soverignty of our own stories.
 
 
 Risking the sovereignty of our own stories.
@@ -632,16 +635,16 @@ And still, displacing the self, unknowing who we are, is awful:
 it is indeterminate and unpredictable and lonely.
 Togetherness can be difficult and lonely, too.
 
-* schools and bombers
+** schools and bombers
 It will be a great day when our schools get all the money they need and the
 air force has to hold a bake sale to buy a bomber.
-* Speaking with the young on hitler
+** Speaking with the young on hitler
 For us to speak with the young becomes ever more difficult.
 We see it as a duty and, at the same time, as a risk: the risk of appearing anachronistic, of not being listened to.
 We must be listened to: above and beyond our personal experiences, we have collectively witnessed a fundamental, unexpected event, fundamental precisely because unexpected, not foreseen by anyone.
 It took place in the teeth of all forecasts; it happened in Europe; incredibly, it happened that an entire civilized people, just issued from the fervid cultural flowering of Weimar, followed a buffoon whose figure today inspires laughter, and yet Adolf Hitler wa obeyed and his praises were sung right up to the catastrophe.
 It happened, therefore it can happen again: this i the core of what we have to say.
-* The Modes of categorisation and bureaucracy
+** The Modes of categorisation and bureaucracy
 The modes of categorisation and bureaucracy which allowed colonial powers
 to efficiently extract resources from the colonised gave rise to the technology
 which powers video games. We design games in the afterlife of empire, with
@@ -660,17 +663,17 @@ complete with tours. We can switch between the battleground and the
 museum with an airy gesture, revealing them both as connected imperial
 modes of play. Underneath the cobblestones, not the beach — but the
 playground.
-* The IRA
+** The IRA
 (now an inspirational facebook quote)
-We only need to be lucky one.
+We only need to be lucky once.
 You need to be lucky every time.
-* Unfortuate description of suspects
+** Unfortuate description of suspects
 Casey White stands 6 feet 9 inches and weighs approximately 330 pounds. He has brown hair and hazel
 eyes. He should be considered armed and dangerous.
 
 Vicky White is 5 feet 5 inches and weighs approximately 145 pounds. She has blond hair and brown eyes
 and reportedly has a waddling gait.
-* Walter Plecker was an asshole
+** Walter Plecker was an asshole
 
 In the 1920s, he was registrar of Virginia’s Bureau of Vital Sta-
 tistics, the state government office that controlled birth, death,
@@ -712,7 +715,7 @@ and flow of human knowledge. We control how people find,
 understand, and use information in every facet of their lives.
 
 We must be very, very careful.
-* When I Write RPGS
+** When I Write RPGS
 When I Write RPGS, I don't just design them for gamers,
 I design them for farmers.
 
