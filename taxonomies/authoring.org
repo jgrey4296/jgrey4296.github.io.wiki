@@ -1,7 +1,5 @@
 #+TITLE: Authoring taxonomies
 
-* Overview
-
 * Main
 ** McLean Artist-Programmers                     :music:activity:patterns:
 

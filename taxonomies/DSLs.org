@@ -1,7 +1,6 @@
-#+TITLE: DsLs
+#+TITLE: DSLs
 
-* Overview
-
+* Definition
 * Main
 *** ABL                                                                       :behaviours:
 cite:anon15ABL
@@ -45,6 +44,7 @@ pointcuts   : collections/queries of join points
 advice      : code to run around selected pointcut
 aspect      : collection of pointcuts and advice
 
+*** BDL
 *** BDL (Gemrot2017)                                                          :FSM:behaviours:
 
 Decision point tree manipulation
@@ -82,6 +82,7 @@ Virtual Stigmergy - global data sharing
 
 Actions, Fluents, InertialFluents
 
+*** CatSAT
 *** Ceptre                                                                    :linear_logic:
 
 Datalog rules
@@ -97,6 +98,7 @@ uniform non-determinism.
 
 has stages of rule groups.
 
+*** CHARON
 *** ChucK                                                                     :time:music:
 Requirements for First Class Time (see Lee):
    1) ability to express timing constraints
@@ -122,27 +124,43 @@ DSL embedding with compile-time macros,
 ability to turn off variable hygiene
 
 *** COOL                                                                      :MAS:coordination:
+*** Coqtl
+*** Dask
 *** ELMS                                                                      :environment:MAS:
 *** Erlang                                                                    :FSM:concurrent:
 *** Exclusion Logic                                                           :exclusion:FSM:
+*** FSMs
+*** GDL
 *** Grammar Zoo (Zaytsev2015)                                                 :review:
 *** Guidelines (Karsai2014)                                                   :guidelines:
 *** HLBL                                                                      :behaviours:
 *** Hyper                                                                     :types:
 *** Input/Ouput Logic                                                         :layers:
 *** InstAL                                                                    :logic:
+*** Kismet
+*** Kronos
 *** Language Workbench comparison (Erdweg2013)                                :meta:
 *** LARA                                                                      :aop:
+*** LARA
+*** MAPL
+*** Monads
+*** Nomic                                                                     :rules:
+*** PDDL
 *** Petricek2017a                                                             :dot:context:
+*** PlantUML
 *** POAPS (lin2016)                                                           :MDP:
+*** POSH
+
 *** PROB (gordon2014probabilistic)                                            :probability:
 *** Rascal                                                                    :lisp:meta:
 *** Reo                                                                       :time:concurrent:
+*** SAGA
 *** SIMPLE                                                                    :protocol:
 *** Siren                                                                     :pattern:time:music:
 *** SOAR                                                                      :chunking:
 *** Stan                                                                      :probability:
 *** Tidal                                                                     :pattern:time:music:
-*** Tracery                                                                   :text:
-
+*** Tracer                                        :text:
+*** UML
+*** Verilog
 * Links

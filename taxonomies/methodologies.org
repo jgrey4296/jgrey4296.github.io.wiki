@@ -1,7 +1,6 @@
 #+TITLE: Methodologies
 
-* Overview
-
+* Definition
 * Main
 *** ABM
 *** Activity theory
@@ -100,6 +99,7 @@ Using cite:Jones2013
 and cite:Steels1995
 cite:Dautenhahn2005a
 :END:
-
-
+* AI Methodologies
+* Design Methodologies
+* Research Methodologies
 * Links

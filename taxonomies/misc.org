@@ -1,7 +1,5 @@
 #+TITLE: Misc Taxonomies
 
-* Overview
-
 * Main
 ** Typology of Pleasure (Leblanc)                :motivation:pleasure:
 

@@ -1,7 +1,5 @@
 #+TITLE: Narrative Taxonomies
 
-* Overview
-
 * Main
 ** Stand on Zanzibar                             :society:
 

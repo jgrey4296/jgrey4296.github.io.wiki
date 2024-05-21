@@ -1,7 +1,6 @@
 #+TITLE: Logics
 
-* Overview
-
+* Definition
 * Main
 *** Abductive Logic
 *** Acceptance Logic
@@ -78,8 +77,8 @@ Violations
 *** Neighbourhood Logic
 *** Normative Logic
 *** Operational Logic
-*** Order Sorted Logic
 *** Ordered Choice Logic
+*** Order Sorted Logic
 *** Procedural Logic
 *** Propositional Dynamic Logic
 *** Rational Agency Logic

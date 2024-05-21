@@ -1,8 +1,9 @@
 #+TITLE: Authoring Tools
 
-* Overview
+* Definition
 
 * Main
+
 1988 goodman88_compl_hyper_handb
 1999 sparks99_leap_author_tool
 2011 fischer11_evil
