@@ -1,10 +1,5 @@
 #+TITLE: Terry Pratchett
 
-#+begin_quote
-"They were, by their own standards, honest men, in that they only did
-what they knew or suspected that everyone else did."
-#+end_quote
-
 * Collecting books
 #+begin_quote Good Omens
 “Aziraphale collected books.
@@ -951,4 +946,9 @@ in all its magnificent terror.”
 #+begin_quote
 “Y’know,’ he said, ‘it’s very hard to talk quantum using a language originally
 designed to tell other monkeys where the ripe fruit is.”
+#+end_quote
+* Misc
+#+begin_quote
+"They were, by their own standards, honest men, in that they only did
+what they knew or suspected that everyone else did."
 #+end_quote

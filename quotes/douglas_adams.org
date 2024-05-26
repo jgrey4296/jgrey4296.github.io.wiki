@@ -1,55 +1,6 @@
 #+TITLE: Douglas Adams Quotes
 
-#+begin_quote
-For us, there is no longer a fundamental mystery about Life. It is all the
-process of extraordinary eruptions of information, and it is information which
-gives us this fantastically rich, complex world in which we live; but at the
-same time that we've discovered that we are destroying it at a rate that has no
-precedent in history, unless you go back to the point when we are hit by an
-asteroid!
-#+end_quote
-
-#+begin_quote :source Dirk Gently
-"What really is the point of trying to teach anything to anybody?"
-
-This question seemed to provoke a murmur of sympathetic approval from up and
-down the table.
-
-Richard continued,
-"What I mean is that if you really want to understand something, the best way is to try and explain it to someone else.
-That forces you to sort it out in your mind. And the more slow and dim-witted your pupil,
-the more you have to break things down into more and more simple ideas.
-And that's really the essence of programming.
-By the time you've sorted out a complicated idea into little steps that even a stupid machine can deal with, you've learned something about it yourself."
-#+end_quote
-
-#+begin_quote
-Part of how we come to take command of our world, to take command of our
-environment, to make these tools by which we're able to do this, is we ask
-ourselves questions about it the whole time. So this man starts to ask himself
-questions. "This world," he says, "so who made it?" Now, of course he thinks
-that, because he makes things himself. So he's looking for someone who would
-have made this world. He says, "Well, so who would have made this world? Well,
-it must be something a little like me. Obviously much much bigger. And
-necessarily invisible. But he would have made it. Now why did he make it?" Now
-we always ask ourselves "why?" because we look for intention around us; because
-we always intend– we do something with intention. We boil an egg in order to eat
-it. So we look at the rocks, and we look at the trees, and we wonder what
-intention is here even though it doesn't have intention.
-#+end_quote
-
-#+begin_quote
-If we think that the world is here for us we will continue to destroy it the way we have been destroying it, because we think we can do no harm.
-#+end_quote
-
-#+begin_quote
-All opinions are not equal. Some are a very great deal more robust, sophisticated and well supported in logic and argument than others.
-#+end_quote
-
-** Scientific Method
-#+begin_quote
-"See first, think later, then test. But always see first. Or, you will only see what you were expecting. Most scientists forget that."
-#+end_quote
+* Hitchhikers Guide
 
 ** On Going Mad
 #+begin_quote
@@ -98,22 +49,6 @@ FORD:    Wet! Well, doesn't it look as if we're wet?
 MAN:    That's how it looks to me, but how you feel about it might be a different matter. If you find warmth makes you feel dry you'd better come in.
 #+end_quote
 
-** Extraordinary Genius and Naive Incompetence
-#+begin_quote
-He attacked everything in life with a mix of extraordinary genius and naive
-incompetence, and it was often difficult to tell which was which.
-#+end_quote
-
-** Deadlines
-#+begin_quote
-I love deadlines. I like the whooshing sound they make as they fly by.
-#+end_quote
-
-** Going Where I needed to be
-#+begin_quote
-I may not have gone where I intended to go, but I think I have ended up where I needed to be.
-#+end_quote
-
 ** The creation of the universe
 #+begin_quote
 In the beginning the Universe was created. This has made a lot of people very
@@ -143,18 +78,6 @@ states that this has already happened.
 ** Time is an Illusion
 #+begin_quote
 Time is an illusion. Lunchtime doubly so.
-#+end_quote
-
-** Living and Learning
-#+begin_quote
-You live and learn. At any rate, you live.
-#+end_quote
-
-** Humans and learning from others
-#+begin_quote
-Human beings, who are almost unique in having the ability to learn from the
-experience of others, are also remarkable for their apparent disinclination to
-do so.
 #+end_quote
 
 ** Life as some kind of dream
@@ -195,6 +118,83 @@ is. I mean, you may think it's a long way down the road to the chemist's, but
 that's just peanuts to space.
 #+end_quote
 
+* Dirk Gently
+
+** Going Where I needed to be
+#+begin_quote
+I may not have gone where I intended to go, but I think I have ended up where I needed to be.
+#+end_quote
+
+* Misc
+#+begin_quote
+For us, there is no longer a fundamental mystery about Life. It is all the
+process of extraordinary eruptions of information, and it is information which
+gives us this fantastically rich, complex world in which we live; but at the
+same time that we've discovered that we are destroying it at a rate that has no
+precedent in history, unless you go back to the point when we are hit by an
+asteroid!
+#+end_quote
+
+#+begin_quote :source Dirk Gently
+"What really is the point of trying to teach anything to anybody?"
+
+This question seemed to provoke a murmur of sympathetic approval from up and
+down the table.
+
+Richard continued,
+"What I mean is that if you really want to understand something, the best way is to try and explain it to someone else.
+That forces you to sort it out in your mind. And the more slow and dim-witted your pupil,
+the more you have to break things down into more and more simple ideas.
+And that's really the essence of programming.
+By the time you've sorted out a complicated idea into little steps that even a stupid machine can deal with, you've learned something about it yourself."
+#+end_quote
+
+#+begin_quote
+Part of how we come to take command of our world, to take command of our
+environment, to make these tools by which we're able to do this, is we ask
+ourselves questions about it the whole time. So this man starts to ask himself
+questions. "This world," he says, "so who made it?" Now, of course he thinks
+that, because he makes things himself. So he's looking for someone who would
+have made this world. He says, "Well, so who would have made this world? Well,
+it must be something a little like me. Obviously much much bigger. And
+necessarily invisible. But he would have made it. Now why did he make it?" Now
+we always ask ourselves "why?" because we look for intention around us; because
+we always intend– we do something with intention. We boil an egg in order to eat
+it. So we look at the rocks, and we look at the trees, and we wonder what
+intention is here even though it doesn't have intention.
+#+end_quote
+
+#+begin_quote
+If we think that the world is here for us we will continue to destroy it the way we have been destroying it, because we think we can do no harm.
+#+end_quote
+
+#+begin_quote
+All opinions are not equal. Some are a very great deal more robust, sophisticated and well supported in logic and argument than others.
+#+end_quote
+
+** Extraordinary Genius and Naive Incompetence
+#+begin_quote
+He attacked everything in life with a mix of extraordinary genius and naive
+incompetence, and it was often difficult to tell which was which.
+#+end_quote
+
+** Deadlines
+#+begin_quote
+I love deadlines. I like the whooshing sound they make as they fly by.
+#+end_quote
+
+** Living and Learning
+#+begin_quote
+You live and learn. At any rate, you live.
+#+end_quote
+
+** Humans and learning from others
+#+begin_quote
+Human beings, who are almost unique in having the ability to learn from the
+experience of others, are also remarkable for their apparent disinclination to
+do so.
+#+end_quote
+
 ** Normality
 #+begin_quote
 Anything that is in the world when you’re born is normal and ordinary and is
@@ -208,4 +208,8 @@ is against the natural order of things.
 #+begin_quote
 Even he, to whom most things that most people would think were pretty smart were
 pretty dumb, thought it was pretty smart.
+#+end_quote
+** Scientific Method
+#+begin_quote
+"See first, think later, then test. But always see first. Or, you will only see what you were expecting. Most scientists forget that."
 #+end_quote

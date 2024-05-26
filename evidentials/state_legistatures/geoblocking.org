@@ -1,0 +1,109 @@
+#+TITLE: US State Legislatures that Geoblock
+
+* Main
+
+** alabama
+https://en.wikipedia.org/wiki/alabama
+** alaska
+https://en.wikipedia.org/wiki/alaska
+** arizona
+https://en.wikipedia.org/wiki/arizona
+** arkansas
+https://en.wikipedia.org/wiki/arkansas
+** california
+https://en.wikipedia.org/wiki/california
+** colorado
+https://en.wikipedia.org/wiki/colorado
+** connecticut
+https://en.wikipedia.org/wiki/connecticut
+** delaware
+https://en.wikipedia.org/wiki/delaware
+** florida
+https://en.wikipedia.org/wiki/florida
+** georgia
+https://en.wikipedia.org/wiki/georgia
+** hawaii
+https://en.wikipedia.org/wiki/hawaii
+** idaho
+https://en.wikipedia.org/wiki/idaho
+** illinois
+https://en.wikipedia.org/wiki/illinois
+** indiana
+https://en.wikipedia.org/wiki/indiana
+** iowa
+https://en.wikipedia.org/wiki/iowa
+** kansas
+https://en.wikipedia.org/wiki/kansas
+** kentucky
+https://en.wikipedia.org/wiki/kentucky
+** louisiana
+https://en.wikipedia.org/wiki/louisiana
+** maine
+https://en.wikipedia.org/wiki/maine
+** maryland
+https://en.wikipedia.org/wiki/maryland
+** massachusetts
+https://en.wikipedia.org/wiki/massachusetts
+** michigan
+https://en.wikipedia.org/wiki/michigan
+** minnesota
+https://en.wikipedia.org/wiki/minnesota
+** mississippi
+https://en.wikipedia.org/wiki/mississippi
+** missouri
+https://en.wikipedia.org/wiki/missouri
+** montana
+https://en.wikipedia.org/wiki/montana
+** nebraska
+https://en.wikipedia.org/wiki/nebraska
+** nevada
+https://en.wikipedia.org/wiki/nevada
+** new hampshire
+https://en.wikipedia.org/wiki/new_hampshire
+** new jersey
+https://en.wikipedia.org/wiki/new_jersey
+** new mexico
+https://en.wikipedia.org/wiki/new_mexico
+** new york
+https://en.wikipedia.org/wiki/new_york
+** north carolina
+https://en.wikipedia.org/wiki/north_carolina
+** north dakota
+https://en.wikipedia.org/wiki/north_dakota
+** ohio
+https://en.wikipedia.org/wiki/ohio
+** oklahoma
+https://en.wikipedia.org/wiki/oklahoma
+** oregon
+https://en.wikipedia.org/wiki/oregon
+** pennsylvania
+https://en.wikipedia.org/wiki/pennsylvania
+** rhode island
+https://en.wikipedia.org/wiki/rhode_island
+** south carolina
+https://en.wikipedia.org/wiki/south_carolina
+** south dakota
+https://en.wikipedia.org/wiki/south_dakota
+** tennessee                                     :blocked:
+https://en.wikipedia.org/wiki/tennessee
+
+https://wapp.capitol.tn.gov/
+
+https://sos.tn.gov/
+** texas
+https://en.wikipedia.org/wiki/texas
+** utah
+https://en.wikipedia.org/wiki/utah
+** vermont
+https://en.wikipedia.org/wiki/vermont
+** virginia
+https://en.wikipedia.org/wiki/virginia
+** washington
+https://en.wikipedia.org/wiki/washington
+** west virginia
+https://en.wikipedia.org/wiki/west_virginia
+** wisconsin
+https://en.wikipedia.org/wiki/wisconsin
+** wyoming
+https://en.wikipedia.org/wiki/wyoming
+* Links

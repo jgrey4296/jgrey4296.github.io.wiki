@@ -54,11 +54,6 @@ from the branches. Momma Galya shouts about pigs, pigs clean as men.
 
 At the trial of God, we will ask: why did you allow all this?
 And the answer will be an echo: why did you allow all this?
-** "daniel"
-"I just realized i'd totally play twine games about disillusioned hardy boys.
-The mystery of Whoe Ate My Lunch at the Factory.
-The Curse of Misreporting Taxes That One Time."
-
 ** African Proverb
 "Until lions have their historians, tales of the hunt shall always glorify the hunter"
 
@@ -540,6 +535,11 @@ and it bugs me a bit bc i feel like its more like
 Then they came for the unions, and we dissolved them.
 Then they came for the intellectuals and secularists, and we kicked them out of the government.
 Then they came for the muslims and we were finally like whoaaaahhhh real nazi shit".
+** "daniel"
+"I just realized i'd totally play twine games about disillusioned hardy boys.
+The mystery of Whoe Ate My Lunch at the Factory.
+The Curse of Misreporting Taxes That One Time."
+
 ** Facebook
 As we've said many times, the documents Six4Three gathered for their baseless case are only part
 of the story and are presented in a way that is very misleading without additional context.
@@ -644,6 +644,10 @@ We see it as a duty and, at the same time, as a risk: the risk of appearing anac
 We must be listened to: above and beyond our personal experiences, we have collectively witnessed a fundamental, unexpected event, fundamental precisely because unexpected, not foreseen by anyone.
 It took place in the teeth of all forecasts; it happened in Europe; incredibly, it happened that an entire civilized people, just issued from the fervid cultural flowering of Weimar, followed a buffoon whose figure today inspires laughter, and yet Adolf Hitler wa obeyed and his praises were sung right up to the catastrophe.
 It happened, therefore it can happen again: this i the core of what we have to say.
+** The IRA
+(now an inspirational facebook quote)
+We only need to be lucky once.
+You need to be lucky every time.
 ** The Modes of categorisation and bureaucracy
 The modes of categorisation and bureaucracy which allowed colonial powers
 to efficiently extract resources from the colonised gave rise to the technology
@@ -663,10 +667,6 @@ complete with tours. We can switch between the battleground and the
 museum with an airy gesture, revealing them both as connected imperial
 modes of play. Underneath the cobblestones, not the beach — but the
 playground.
-** The IRA
-(now an inspirational facebook quote)
-We only need to be lucky once.
-You need to be lucky every time.
 ** Unfortuate description of suspects
 Casey White stands 6 feet 9 inches and weighs approximately 330 pounds. He has brown hair and hazel
 eyes. He should be considered armed and dangerous.

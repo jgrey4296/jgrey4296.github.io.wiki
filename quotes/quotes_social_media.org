@@ -1,8 +1,5 @@
 #+TITLE: Social Media Quotes
 * Twitter
-** @ebthen
-I'm autistic. I accept miscommunication as a fact of life. Try it Sometime.
-
 ** @alexandraerin
 If Handler's most famous work has any lessons to teach us, I think they would include the fact
 that one need not be a card-carrying villain to do great harm.
@@ -73,6 +70,12 @@ Also: They antiblack AF.
 ** @dril                                         :twitter:
 The wise man bowed his head solemnly and spoke:
 "Theres actually zero difference between good & bad things. you imbecile. you fucking moron."
+** @ebthen
+I'm autistic. I accept miscommunication as a fact of life. Try it Sometime.
+
+** Elon Musk                                     :stupidity:
+Marx was a capitalist. He even wrote a book about it.
+
 ** @FedGlos
 Chair of Gloucestershire Police Federation.
 (March 27 2021)
@@ -135,8 +138,21 @@ some of y'all don't understand that resistance isn't about behaving in a way the
 
 ask yourself "if my resistance is being deemed acceptable, is it really resistance?"
 no change has ever come without a little good trouble.
+** Jason Rohrer
+(Jan 23, 2021)
+Mr President: Your message of Unity and Healing was heart-felt, but there
+are 74M lost souls.
+If we really care about healing, they need a big olive branch.
+Simple and obvious gestures:
+1) Pardon Trump, so we can ALL move on.
+2) Promise to complete their wall.
+@POTUS @JoeBiden
+
 ** @jessejanderson
 My behavior may seem erratic to some, but that's because rationality has rarely served me well.
+
+** J.K. Rowling
+I've ignored porn tweeted at children.
 
 ** @JPLeBreton                                   :game_design:twitter:
 [[https://gist.github.com/JPLeBreton/cef18e516047db06df8d7f41bced8a7e][Against Coercion: A Game Design Manifesto]]
@@ -363,22 +379,6 @@ but that notion is commercially unpopular sadly.
 Maxim of her friend Jeff:
 “There is a correlation between a man’s sensual ineptitude and his
 ruthlessness.”
-** Elon Musk                                     :stupidity:
-Marx was a capitalist. He even wrote a book about it.
-
-** J.K. Rowling
-I've ignored porn tweeted at children.
-
-** Jason Rohrer
-(Jan 23, 2021)
-Mr President: Your message of Unity and Healing was heart-felt, but there
-are 74M lost souls.
-If we really care about healing, they need a big olive branch.
-Simple and obvious gestures:
-1) Pardon Trump, so we can ALL move on.
-2) Promise to complete their wall.
-@POTUS @JoeBiden
-
 * Tumblr
 ** TheMightyGlamazon
 (tumblr)
@@ -410,12 +410,12 @@ So basically people who say "snowflake" as an insult are quoting a domestic terr
 ** Cats
 Do not meddle in the affairs of Cats
 for they are subtle and will piss on your computer.
-** Ronald Reagan (Humourous)
-The second amendment doesn't exist for hunting. It exists so undocumented immgrants can shoot ICE agents in self defense.
 ** Glados
 Well done. Here come the test results: "You are a horrible person."
 That's what it says.
 We werent even testing for that.
+** Ronald Reagan (Humourous)
+The second amendment doesn't exist for hunting. It exists so undocumented immgrants can shoot ICE agents in self defense.
 * Instagram
 ** feministastic
 Expecting marginalized peoples to disregard their own emotions

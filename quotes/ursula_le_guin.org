@@ -1,22 +1,13 @@
 #+TITLE: Ursula Le Guin
 
-#+begin_quote
-The end justifies the means.
-But what if there never is an end?
-All we have is means.
-#+end_quote
+* Earthsea
 
+* The Dispossessed
 #+begin_quote The Dispossessed (1974)
  “With the myth of the State out of the way, the real mutuality and reciprocity of society and individual became clear.
  Sacrifice might be demanded of the individual, but never compromise:
  for though only the society could give security and stability, only the individual, the person, had the power of moral choice - the power of change, the essential function of life.
  The Odonian society was conceived as a permanent revolution, and revolution begins in the thinking mind. ”
-#+end_quote
-
-#+begin_quote
-We live in Capitalism. It's Power seems inescapable.
-So did the Divine Right of Kings.
-Any Human Power can be resisted and changed by human beings.
 #+end_quote
 
 #+begin_quote The Dispossessed (1974)
@@ -37,6 +28,19 @@ You cannot buy the Revolution
 You cannot make the Revolution
 You can only be the Revolution
 It is in your spirit, or it is nowhere.”
+#+end_quote
+
+* Misc
+#+begin_quote
+The end justifies the means.
+But what if there never is an end?
+All we have is means.
+#+end_quote
+
+#+begin_quote
+We live in Capitalism. It's Power seems inescapable.
+So did the Divine Right of Kings.
+Any Human Power can be resisted and changed by human beings.
 #+end_quote
 
 #+begin_quote "Ursula Le Guin and the Scourge of the Uncritical Reader."

@@ -93,6 +93,9 @@ Those then, who resist a confirmation of public order, are the true Artificers o
 #+end_quote
 - [[https://founders.archives.gov/documents/Hamilton/01-12-02-0184-0002#ARHN-01-12-02-0184-0002-fn-0005][Objections and Answers respecting the Administration of the Government]]
 
+** Alexander Obenauer
+Fundamentally, the way notifications work in modern OSes is backwards: someone else decides when (and how often) my device wakes up to interrupt what I’m doing.
+https://alexanderobenauer.com/labnotes/019/
 ** Alfred Hitchcock
 #+begin_quote
 Interviewer: You've given a lot of audiences shock sitting in the stalls,
@@ -568,6 +571,10 @@ Me: I Think so. Unless my oncologist is just screwing with me.
 To be continued.. Conversation is still ongoing as the nice Aetna rep finds a supervisor
 to determine whether men can get breast cancer.
 
+** Dave Gillespie
+I chose Emacs Lisp, a) because I had always been curious about it and b) because, being only a text editor extension language after all, Emacs Lisp would surely reach its limits long before the project got too far out of hand.
+To make a long story short, Emacs Lisp turned out to be a distressingly solid implementation of Lisp, and the humble task of calculating turned out to be more open-ended than one might have expected.
+- https://www.gnu.org/software/emacs/manual/html_mono/calc.html
 ** David Byrne
 “The act of making music, clothes, art, or even food has a very different, and
 possibly more beneficial effect on us than simply consuming those things. And
@@ -2598,6 +2605,17 @@ Dear America:
 You are waking up, as Germany once did, to the awareness that
 1/3 of your people would kill another 1/3, while 1/3 watches.
 
+** Wes MicKinney
+The Great Data Tool Decoupling:
+- Thesis: over time, user interfaces, data storage, and execution engines will decouple and specialize
+- In fact, you should really want this to happen
+  -- Share systems among languages
+  -- Reduce Fragmentation and "lock-in"
+  -- Shift developer focus to usability
+- Prediction: we'll be there by 2025; sooner if we all get our act together
+
+  https://www.youtube.com/watch?v=stlxbC7uIzM&t=264s , 2015
+
 ** William Blake
 He who would do good to another must do it in Minute Particulars: general Good
 is the plea of the scoundrel, hypocrite, and flatterer.
@@ -2636,22 +2654,3 @@ Being under my own roof, and my personality not invaded by others makes
 a lot of difference in my outlook on life  and everything.
 Oh, to be once more alone in a house!
 - to Jean Waterbury, 6 Mar 1951.
-
-** Wes MicKinney
-The Great Data Tool Decoupling:
-- Thesis: over time, user interfaces, data storage, and execution engines will decouple and specialize
-- In fact, you should really want this to happen
-  -- Share systems among languages
-  -- Reduce Fragmentation and "lock-in"
-  -- Shift developer focus to usability
-- Prediction: we'll be there by 2025; sooner if we all get our act together
-
-  https://www.youtube.com/watch?v=stlxbC7uIzM&t=264s , 2015
-
-** Dave Gillespie
-I chose Emacs Lisp, a) because I had always been curious about it and b) because, being only a text editor extension language after all, Emacs Lisp would surely reach its limits long before the project got too far out of hand.
-To make a long story short, Emacs Lisp turned out to be a distressingly solid implementation of Lisp, and the humble task of calculating turned out to be more open-ended than one might have expected.
-- https://www.gnu.org/software/emacs/manual/html_mono/calc.html
-** Alexander Obenauer
-Fundamentally, the way notifications work in modern OSes is backwards: someone else decides when (and how often) my device wakes up to interrupt what I’m doing.
-https://alexanderobenauer.com/labnotes/019/
