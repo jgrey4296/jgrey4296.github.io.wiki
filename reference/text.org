@@ -1,0 +1,117 @@
+#+title: Text Formats and processors
+
+* Tools
+** Awk
+https://en.m.wikibooks.org/wiki/An_Awk_Primer/Awk_Command-Line_Examples
+
+#+begin_src bash
+# Getting subgroups
+awk 'match($0, /HREF="(.+?)"/, a) {print a[1]}'
+
+# checking length
+awk 'length < 10 {print $0}'
+
+# in place editing and printing at end of file
+gawk -i inplace '/if __name__ / {print "##-- ifmain" } {print $0} ENDFILE {print "##-- end ifmain"}'
+#+end_src awk
+
+** [[https://difftastic.wilfred.me.uk/introduction.html][Difftastic]]
+** Markdown
+https://help.github.com/articles/markdown-basics/
+
+*** Markdown html export
+Add a local file to `markdown-css-paths`,
+can use npm package `generate-github-markdown-css` as a start
+
+** Pandoc
+https://pandoc.org/index.html
+#+NAME: text to pdf generation
+#+begin_src bash :results value
+pandoc ? -o output.pdf
+#+end_src
+
+** Sed
+http://linuxcommando.blogspot.com/2008/03/using-sed-to-extract-lines-in-text-file.html
+
+https://learnbyexample.gitbooks.io/command-line-text-processing/content/gnu_sed.html
+
+https://learnbyexample.github.io/learn_gnused/
+
+https://unix.stackexchange.com/questions/112023/how-can-i-replace-a-string-in-a-files#251742
+
+extended regexs:
+sed -E 's/ / /'
+
+groups and subselection:
+echo "a test blah" | sed -n -E 's/a (.+) blah/\1/p'
+
+Filter lines with:
+'/pattern/d'
+
+Print Matching lines with:
+'/pattern/p'
+
+case Invariant:
+'/pattern/I'
+** Wordnet
+    `wn`
+
+    #+begin_src bash
+    # For Nouns
+    -hypen		Hypernyms
+    -hypon, -treen	Hyponyms & Hyponym Tree
+    -synsn		Synonyms (ordered by estimated frequency)
+    -derin		Derived Forms
+    -famln		Familiarity & Polysemy Count
+    -coorn		Coordinate Terms (sisters)
+    -grepn		List of Compound Words
+    -over		Overview of Senses
+    #+end_src
+
+    #+begin_src bash
+    # For verbs
+    -hypev		Hypernyms
+    -hypov, -treev	Hyponyms & Hyponym Tree
+    -synsv		Synonyms (ordered by estimated frequency)
+    -deriv		Derived Forms
+    -famlv		Familiarity & Polysemy Count
+    -framv		Verb Frames
+    -coorv		Coordinate Terms (sisters)
+    -simsv		Synonyms (grouped by similarity of meaning)
+    -grepv		List of Compound Words
+    -over		Overview of Senses
+    #+end_src
+
+    #+begin_src bash
+    # Adjectives
+    -antsa		Antonyms
+    -synsa		Synonyms (ordered by estimated frequency)
+    -attra		Attributes
+    -deria		Derived Forms
+    -domna		Domain
+    -famla		Familiarity & Polysemy Count
+    -grepa		List of Compound Words
+    -over		Overview of Senses
+    #+end_src
+
+    #+begin_src bash
+    # Adverbs
+    -antsr		Antonyms
+    -synsr		Synonyms (ordered by estimated frequency)
+    -pertr		Pertainyms
+    -famlr		Familiarity & Polysemy Count
+    -grepr		List of Compound Words
+    -over		Overview of Senses
+    #+end_src
+** vim
+http://spacevim.org/documentation/
+
+http://www.openvim.com/
+
+http://www.tuxfiles.org/linuxhelp/vimcheat.html
+
+https://betterprogramming.pub/50-vim-mode-tips-for-ide-users-f7b525a794b3
+
+https://medium.com/@peterxjang/how-to-learn-vim-a-four-week-plan-cd8b376a9b85
+
+https://www.andrewt.net/blog/vim/index.html

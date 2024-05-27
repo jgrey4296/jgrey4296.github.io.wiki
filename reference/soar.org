@@ -1,0 +1,16 @@
+#+TITLE: Soar Notes
+
+* Reference
+
+** Concepts
+
+** CLI
+
+** Syntax
+
+* Links
+http://code.google.com/p/soar/wiki/Downloads
+
+https://github.com/SoarGroup/Soar
+
+https://soar.eecs.umich.edu/articles/downloads/soar-suite

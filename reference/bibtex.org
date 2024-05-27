@@ -1,0 +1,120 @@
+#+TITLE: Bibtex
+
+* Reference
+#+NAME: bibtex
+#+begin_src bash :results output
+bibtex --help
+#+end_src
+
+** Bitex language
+
+** bibtex2html
+https://www.lri.fr/~filliatr/bibtex2html/
+https://github.com/backtracking/bibtex2html
+https://www.lri.fr/~filliatr/bibtex2html/doc/manual.html
+
+#+begin_src bash :results output
+	bibtex2html --help
+#+end_src
+
+#+RESULTS:
+#+begin_example
+
+Usage: bibtex2html <options> [filename]
+  -s style   BibTeX style (plain, alpha, ...)
+  -c command BibTeX command (otherwise bibtex is searched in your path)
+  -d         sort by date
+  -a         sort as BibTeX (usually by author)
+  -u         unsorted i.e. same order as in .bib file (default)
+  -r         reverse the sort
+  -revkeys   entries numbered in reverse order
+  -t title   title of the HTML file (default is the filename)
+  -bg color  background color of the HTML file (default is none)
+  -css file  specify a style sheet file
+  -o file    redirect the output
+  -header    additional header in the HTML file
+  -footer    additional footer in the HTML file
+  -i         ignore BibTeX errors
+  -both      produce versions with and without abstracts
+  -multiple  produce one file per entry
+  -single    produce a single page (with BibTeX input and output)
+  -nodoc     only produces the body of the HTML documents
+  -nokeys    do not print the BibTeX keys
+  -nolinks   do not print any web link
+  -nobiblinks
+             do not add web links in the BibTeX output
+  -rawurl    print URL instead of file type
+  -heveaurl  use HeVeA's \url macro
+  -noabstract
+             do not print the abstracts (if any)
+  -nokeywords
+             do not print the keywords (if any)
+  -nodoi     do not insert the DOI links
+  -doi-prefix url
+             set the DOI links prefix (default is http://dx.doi.org/)
+  -noeprint  do not insert the eprint links
+  -eprint-prefix url
+             set the eprint links prefix (default is http://arxiv.org/abs/)
+  -linebreak add a linebreak between an entry and its links
+  -use-table enforce the use of HTML tables (to be used after -nokeys)
+  -noheader  do not print the header (bibtex2html command)
+  -nofooter  do not print the footer (bibtex2html web link)
+  -noexpand  do not expand abbreviations in the BibTeX output
+  -nobibsource
+             do not produce the BibTeX entries file
+  -fsuffix   give an alternate suffix for HTML files
+  -lsuffix   give an alternate suffix for HTML links
+  -suffix s  give an alternate suffix for HTML files and links
+  -citefile f
+             read keys to include from file f
+  -e key     exclude an entry
+  -m file    read (La)TeX macros in file
+  -f field   add a web link for that BibTeX field
+  -nf field name
+             add a web link for that BibTeX field, with the supplied name
+  -note field
+             declare a note field
+  -dl        use DL lists instead of TABLEs
+  -unicode   use Unicode characters for some LaTeX macros (as HTML entities)
+  -html-entities
+             use HTML entities for some LaTeX macros
+  -labelname use the label name when inserting a link
+  --print-keys
+             print the sorted bibtex keys and exit
+  -debug     verbose mode (to find incorrect BibTeX entries)
+  -q         quiet mode
+  -w         stop on warning
+  -v         print version and exit
+
+On-line documentation at http://www.lri.fr/~filliatr/bibtex2html/
+
+#+end_example
+
+** biblatex
+* Links
+http://www.lri.fr/~filliatr/bibtex2html/
+http://tex.stackexchange.com/questions/31339/setting-environment-variables-for-latex-and-bibtex-in-bashrc
+
+https://bibtexparser.readthedocs.io/en/main/
+
+https://github.com/26hzhang/DBLPParser
+
+https://github.com/jkitchin/org-ref
+
+https://github.com/macks22/dblp
+
+https://github.com/plk/biblatex
+
+https://github.com/scholrly/dblp-python
+
+https://github.com/sciunto-org/python-bibtexparser
+
+https://github.com/yuchenlin/rebiber
+
+https://latexref.xyz/index.html#SEC_Contents
+
+https://www.lri.fr/~filliatr/bibtex2html/doc/manual.html
+
+https://github.com/plk/biblatex
+
+https://tex.stackexchange.com/questions/12806/guidelines-for-customizing-biblatex-styles

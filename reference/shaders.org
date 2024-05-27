@@ -1,0 +1,117 @@
+#+TITLE: Shaders
+
+* Godot Shaders
+
+* Blender Shaders
+
+* GLSL
+  From going through [[thebookofshaders.com][The Book of Shaders]].
+** Reserved Words
+   gl_FragColor   - final output pixel color
+   gl_FragCoord
+   uniform - for input, parallel, read-only data.
+** input variables:
+   uniform vec2 u_resolution;
+   u vec2 u_mouse;
+   u float u_time;
+   gl_FragCoord - where on the scren the pixel is.
+** Functions
+   sin, cos, tan, asin, acos, atan, pow, exp, log, sqrt, abs, sign, floor, ceil, fract, mod, min, max, clamp;
+
+** Macros
+   #define,
+   #iddef, #endif
+** Types
+   vec2, vec3, vec4.
+   vec4 ( red, green, blue, alpha )  - normalized.
+
+** Structure
+   #iddef GL_ES
+   precision mediump float;
+   #endif
+
+   void main() { gl_FragColor = vec4(1,1,1,1); }
+
+** Warnings:
+   No automatic casting. Put the decimal in floats.
+   Single pass, needs forward declarations.
+
+
+
+* Links
+https://github.com/Xibanya/ShaderTutorials
+[[thebookofshaders.com][The Book of Shaders]]
+https://godotshaders.com/
+https://godotengine.org/asset-library/asset/1745
+https://docs.godotengine.org/en/latest/tutorials/shaders/index.html
+http://blog.mecheye.net/2018/03/deconstructing-the-water-effect-in-super-mario-sunshine/
+
+http://fire-face.com/personal/water/
+
+http://jamie-wong.com/2016/07/15/ray-marching-signed-distance-functions/
+
+http://thebookofshaders.com/
+
+http://thebookofshaders.com/05/
+
+http://www.alanzucconi.com/
+
+http://www.codebot.org/articles/?doc=9525
+
+http://www.flong.com/texts/code/shapers_bez/
+
+http://www.iquilezles.org/www/articles/functions/functions.htm
+
+https://blog.en.uwa4d.com/
+
+https://catlikecoding.com/unity/tutorials/
+
+https://catlikecoding.com/unity/tutorials/rendering/part-5/
+
+https://dev.to/georgeoffley/shenanigans-with-shaders-3i97
+
+https://gamasutra.com/blogs/SamanthaStahlke/20170822/304128/Surface_Shaders_for_the_Recently_Deceased.php
+
+https://github.com/bgolus/Normal-Mapping-for-a-Triplanar-Shader
+
+https://github.com/jmickle66666666/PSX-Dither-Shader
+
+https://github.com/radiatoryang/hedera
+
+https://github.com/shanecelis/water-demo
+
+https://github.com/spite/looper/blob/master/loops/268.js
+
+https://godotengine.org/asset-library/asset/1745
+
+https://godotshaders.com/
+
+https://halisavakis.com/category/shaderquest/
+
+https://lindenreid.wordpress.com/all-tutorials/
+
+https://lindseyreidblog.wordpress.com/2017/11/04/unity-shader-tutorials/amp/
+
+https://marmoset.co/toolbag/add-ons/
+
+https://medium.com/@bgolus/normal-mapping-for-a-triplanar-shader-10bf39dca05a
+
+https://medium.com/@gordonnl/wind-waker-graphics-analysis-a0b575a31127
+
+https://thebookofshaders.com/
+
+https://www.alanzucconi.com/2018/01/03/learning-shaders/
+
+https://www.alanzucconi.com/tutorials/
+
+https://www.gamasutra.com/blogs/SamanthaStahlke/20170822/304128/Surface_Shaders_for_the_Recently_Deceased.php
+
+https://www.jendrikillner.com/article_database/
+
+https://www.jettelly.com/store/books/visualizing-equations-vol-2/
+
+https://www.patreon.com/posts/32252234
+
+https://www.patreon.com/pucklovesgames
+
+https://www.shadertoy.com/

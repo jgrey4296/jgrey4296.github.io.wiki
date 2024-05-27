@@ -1,0 +1,55 @@
+#+TITLE: Misc
+
+* Main
+** Find                                           :filesystem:
+To find files, but not search .git directories:
+#+begin_src bash
+find ? -type f -a -not -name "DS_Store" -print -o -type d -name ".git" -prune
+#+end_src
+** hexyl
+
+** jq
+https://jqlang.github.io/jq/
+
+** lskq                                           :filesystem:
+for checking file watchers
+** Man                                            :documentationjk:
+adding MANPATH adds a custom location
+
+Pandoc creates man pages from markdown:
+`pandoc ms.1.md -s -t man -o ms.1`
+
+Man expects pages to be gzipped
+** Performance
+*** top
+https://gitlab.com/procps-ng/procps
+
+*** btop
+https://github.com/aristocratos/btop
+
+*** htop
+https://htop.dev/
+
+** ripgrep
+https://learnbyexample.github.io/learn_gnugrep_ripgrep/
+** emacs
+for documentation, install 'eamcs-common-non-dfsg'
+* Links
+* Shells
+** Bash
+https://github.com/bahamas10/bash-style-guide
+[[https://stackoverflow.com/questions/5917576/][line length sorting]]
+
+#+begin_src bash
+cat testfile | awk '{ print length, $0 }' | sort -n | cut -d" " -f2-
+#+end_src
+
+:redired_stderr:
+cmd 2> filename     # stderr to filename
+cmd > filename 2>&1 # stdout to file, stderr to where stdout goes
+cmd 2>&1 > filename # stdout to copy of stdout, stdout to filename
+
+:END:
+
+** Nushell
+https://www.nushell.sh/book/

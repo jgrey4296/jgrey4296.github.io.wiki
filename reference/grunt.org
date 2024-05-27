@@ -1,0 +1,64 @@
+#+title: Grunt
+
+* Main
+#+begin_src bash :results output
+  # To set up an npm package.json:
+  npm init
+
+  # To install and add to dependency list:
+  npm install <package> --save-dev
+#+end_src
+
+** General Use
+#+begin_src javascript :results output
+  grunt.registerTask(name,description,function);
+  grunt.registerTask(name,[taskNames]);
+#+end_src
+#+begin_src bash :results output
+# If the function has parameters, they are passed in as part of the command line args
+grunt testTask:someParameter
+#+end_src
+
+*** Task Authoring
+#+begin_src javascript :results output
+  // Warnings and errors:
+  grunt.fail.warn()
+  grunt.fail.fatal
+
+  // Logs:
+  grunt.log.[writeln,write,subhead,error,ok]();
+
+  // Files:
+  grunt.file.[write,read,readJSON,delete,copy,mkdir]();
+  grunt.file.expand(); -> returns an array with all files matching a pattern (use ! to exclude)
+  grunt.file.recurse(); -> expand path, return a callback???
+
+  // Task internal Methods:
+  this.requires([taksNames]);
+  this.name() -> name of the task;
+  this.args();
+#+end_src
+
+** Plugins:
+#+begin_src bash :results output
+# to install a plugin:
+npm install grunt-contrib-**** --save-dev
+#+end_src
+
+#+begin_src javascript :results output
+// load the plugin in the gruntfile:
+grunt.loadNpmTasks('grunt-contrib-****');
+#+end_src
+
+*** Top Plugins:
+- jshint (use .jshintrc for settings)
+- watch  (to run tasks when files change)
+- uglify
+- jclean
+- concat
+- connect
+- concurrent
+
+* Links
+http://adrianmejia.com/blog/2014/10/07/grunt-js-tutorial-from-beginner-to-ninja/
+http://gruntjs.com/sample-gruntfile

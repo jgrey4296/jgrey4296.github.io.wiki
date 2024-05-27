@@ -1,0 +1,33 @@
+#+TITLE: JaCaMo Notes
+
+* Reference
+** 1: Agentspeak
+** 2: Jason
+** 3: CartaGo
+** 4: Moise
+
+* Links
+http://jacamo.sourceforge.net/tutorial/hello-world/
+http://jason.sourceforge.net/wp/description/
+http://moise.sourceforge.net/
+https://gradle.org/guides/#getting-started
+Jacamo API           # https://jacamo.sourceforge.net/doc/api/index.html
+JaCaMo Approach      # https://jacamo.sourceforge.net/?page_id=40
+
+JASON doc            # https://jason-lang.github.io/jason/
+JASON Faqs           # https://jason.sourceforge.net/doc/faq.html#agentspeak-language
+
+
+Jacamo Github        # https://github.com/jacamo-lang/jacamo
+JASON Github         # https://github.com/jason-lang/jason
+Cartago Github       # https://github.com/CArtAgO-lang/cartago
+Moise Github         # https://github.com/moise-lang/moise
+
+Jason stdlib         # https://jason-lang.github.io/api/jason/stdlib/package-summary.html
+Jason funcs          # https://jason-lang.github.io/api/jason/functions/package-summary.html
+Jason Api            # https://jason-lang.github.io/api/
+
+Moise api            # https://moise.sourceforge.net/doc/api/index.html
+Jade api             # https://jade.tilab.com/doc/api/index.html
+
+Annotations          # https://jason-lang.github.io/doc/tech/annotations.html

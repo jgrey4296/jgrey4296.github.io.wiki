@@ -1,0 +1,53 @@
+#+TITLE: Latex
+
+* Reference
+*** tlmgr
+to call bibtex, specify *local* aux file
+
+for installing packages, use --usermode after tlmgr init-usertree
+:outdated_l3_layer:
+https://tex.stackexchange.com/questions/586467/
+
+sudo fmtutil-sys --all
+:END:
+
+for fonts install collection-fontsrecommended
+for russian: cyrillic, hyphen-russian, babel-russian, fontspec, collection-langcyrillic
+
+kpsewhich for searching latex path
+https://www.overleaf.com/learn/latex/Articles/An_introduction_to_Kpathsea_and_how_TeX_engines_search_for_files
+
+*** texdoc
+https://tex.stackexchange.com/questions/297004/
+tlmgr option docfiles 1
+tlmgr install --reinstall $(tlmgr list --only-installed | sed -E 's/i (.*):.*$/\1/')
+
+*** Installing fonts
+https://tug.org/fonts/fontinstall.html#fndb
+
+https://design.tutsplus.com/articles/different-font-file-types-explained-ott-ttf-woff--cms-39047
+https://fontsarena.com/blog/font-formats-and-use/
+https://creativemarket.com/blog/the-missing-guide-to-font-formats
+
+OTF/TTF and WOFF are most supported.
+
+mktexlsr
+updmap
+fmtutil
+*** Xetex
+https://www.tug.org/xetex/
+
+replace `babel` with `polyglossia`
+replace `lmodern` with `fontspec`
+replace `fancyhdr` with `scrlayer-scrpage`
+use `microtype`
+
+remove `inputenc`
+remove `fontenc`
+
+*** Lualatex
+http://www.luatex.org/
+
+
+* Links
+https://www.overleaf.com/learn/latex/TikZ_package

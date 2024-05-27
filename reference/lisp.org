@@ -1,0 +1,101 @@
+#+TITLE: Lisp / Emacs
+
+* Lisp Reference
+
+* Emacs
+
+** keymap hierarchy
+https://www.gnu.org/software/emacs/manual/html_node/elisp/Controlling-Active-Maps.html
+https://www.gnu.org/software/emacs/manual/html_node/elisp/Searching-Keymaps.html
+https://github.com/noctuid/evil-guide
+NOTE: See evil-core.el for full design of evil keybindings
+
+From highest to lowest priority:
+
+1) Overriding keymaps/overlay keymaps
+2) Emulation mode keymaps
+3) Evil keymaps
+4) Intercept keymaps
+5) Local state keymap
+6) Minor-mode keymaps
+7) Auxiliary keymaps
+8) Overriding keymaps
+9) Global state keymap
+10) Keymaps for other states
+11) Minor mode keymaps
+12) Local keymap (`local-set-key')
+13) Global keymap (`global-set-key')
+
+
+** quirks
+# Icicles Font Error
+https://emacs.stackexchange.com/questions/30317/
+
+https://orgmode.org/manual/Exporting.html
+https://emacs.stackexchange.com/questions/10392
+https://stackoverflow.com/questions/22072773/
+https://emacs.stackexchange.com/questions/55654/
+https://www.gnu.org/software/emacs/manual/html_node/elisp/Building-Emacs.html
+
+:linux-fn-keys:
+Change this to 0:
+/sys/module/hid_apple/parameters/fnmode
+:END:
+
+
+#+begin_src bash
+emacs
+--batch # no init/ early-init
+[file]
+--script [file]
+-f [func]
+#+end_src
+
+#+RESULTS:
+
+#+begin_src bash
+emacs --batch /Volumes/documents/github/__configs/packages/ox-html-jg/tests/example.org  --script /Volumes/documents/github/__configs/packages/ox-html-jg/batch-run.el -f org-html-jg-export-to-html
+#+end_src
+
+#+RESULTS:
+
+
+* Doom
+
+* Variants
+** Scheme
+** Fluxus
+** Racket
+** Historical Lisp
+* Libraries
+** thing at point
+forward-{op}
+beginning-{op}
+end-{op}
+
+then calling (thing-at-point 'op)
+(forward-thing 'thing)
+(beginning-of-thing 'thing)
+(end-of-thing 'thing)
+* Links
+http://ergoemacs.org
+http://www.masteringemacs.org/articles/2010/11/01/running-shells-in-emacs-overview/
+https://github.com/hlissner/doom-emacs
+http://www.gnu.org/software/emacs/manual/html_node/
+
+https://github.com/emacs-mirror/emacs
+
+https://www.nongnu.org/emacs-tiny-tools/keybindings/
+http://beautifulracket.com/
+http://lists.pawfal.org/pipermail/fluxus-pawfal.org/2007-November/001113.html
+
+http://www.pawfal.org/dave/blog/computer-games/
+
+https://github.com/defaultxr/fluxus-mode
+https://github.com/noctuid/evil-guide
+https://github.com/emacs-evil/evil
+https://evil.readthedocs.io/en/latest/overview.html#installation-via-package-el
+https://www.emacswiki.org/
+https://melpa.org
+
+https://rafa-dot-el.github.io/blog/posts/emacs-debug-font/
