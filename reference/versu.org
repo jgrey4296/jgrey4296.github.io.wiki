@@ -1,4 +1,5 @@
 #+title: Versu / Prompter
+#+STARTUP: reference
 * Reference
 Needs to be in .prompter files
 ** Headings:

@@ -1,4 +1,5 @@
 #+TITLE: JaCaMo Notes
+#+STARTUP: reference
 
 * Reference
 ** 1: Agentspeak

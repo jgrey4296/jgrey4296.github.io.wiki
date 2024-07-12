@@ -1,4 +1,5 @@
 #+title: CCalc
+#+STARTUP: reference
 
 * Infrastructure
 #+begin_src bash :results output

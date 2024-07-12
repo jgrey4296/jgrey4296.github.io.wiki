@@ -1,4 +1,5 @@
 #+TITLE: Ditaa
+#+STARTUP: reference
 
 * Reference
 

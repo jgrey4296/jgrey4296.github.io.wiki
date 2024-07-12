@@ -1,4 +1,5 @@
 #+TITLE: Nushell
+#+STARTUP: reference
 
 * Reference
 

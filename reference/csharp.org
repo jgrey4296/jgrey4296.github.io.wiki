@@ -1,4 +1,6 @@
 #+title: C#
+#+STARTUP: reference
+
 * Reference
 ** Infrastructure
 mcs for compiling,

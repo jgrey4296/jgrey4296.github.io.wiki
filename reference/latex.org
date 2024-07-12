@@ -1,4 +1,5 @@
 #+TITLE: Latex
+#+STARTUP: reference
 
 * Reference
 *** tlmgr

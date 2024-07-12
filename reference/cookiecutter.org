@@ -1,4 +1,5 @@
 #+TITLE: CookieCutter
+#+STARTUP: reference
 
 * Main
 https://cookiecutter.readthedocs.io/en/stable/

@@ -1,4 +1,5 @@
 #+title: Document Manipulation: Epub and Pdf
+#+STARTUP: reference
 https://www.overleaf.com/learn/latex/An_introduction_to_tagged_PDF_files%3A_internals_and_the_challenges_of_accessibility
 
 * Pdf Tools

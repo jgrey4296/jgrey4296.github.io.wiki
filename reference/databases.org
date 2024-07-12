@@ -1,4 +1,5 @@
 #+title: Database notes
+#+STARTUP: reference
 
 * Main
 ** Postgresql

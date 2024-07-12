@@ -1,4 +1,5 @@
 #+title: Android
+#+STARTUP: reference
 
 * Infrastructure
 

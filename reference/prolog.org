@@ -1,4 +1,5 @@
 #+title:  Prolog Notes
+#+STARTUP: reference
 
 * Reference
 ** CLI

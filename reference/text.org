@@ -1,4 +1,5 @@
 #+title: Text Formats and processors
+#+STARTUP: reference
 
 * Tools
 ** Awk

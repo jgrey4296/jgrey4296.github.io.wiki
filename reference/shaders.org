@@ -1,6 +1,10 @@
 #+TITLE: Shaders
+#+STARTUP: reference
 
 * Godot Shaders
+https://docs.godotengine.org/en/latest/tutorials/shaders/index.html
+https://godotshaders.com/
+https://godotengine.org/asset-library/asset/1745
 
 * Blender Shaders
 
@@ -37,81 +41,49 @@
    Single pass, needs forward declarations.
 
 
+https://www.khronos.org/opengl/wiki/Main_Page
 
+* Algorithms
+
+* RenderDoc
+https://renderdoc.org/docs/index.html
 * Links
-https://github.com/Xibanya/ShaderTutorials
-[[thebookofshaders.com][The Book of Shaders]]
-https://godotshaders.com/
-https://godotengine.org/asset-library/asset/1745
-https://docs.godotengine.org/en/latest/tutorials/shaders/index.html
-http://blog.mecheye.net/2018/03/deconstructing-the-water-effect-in-super-mario-sunshine/
-
+https://glm.g-truc.net/0.9.8/index.html
 http://fire-face.com/personal/water/
-
-http://jamie-wong.com/2016/07/15/ray-marching-signed-distance-functions/
-
-http://thebookofshaders.com/
-
-http://thebookofshaders.com/05/
-
-http://www.alanzucconi.com/
-
 http://www.codebot.org/articles/?doc=9525
-
 http://www.flong.com/texts/code/shapers_bez/
-
 http://www.iquilezles.org/www/articles/functions/functions.htm
-
 https://blog.en.uwa4d.com/
-
-https://catlikecoding.com/unity/tutorials/
-
-https://catlikecoding.com/unity/tutorials/rendering/part-5/
-
 https://dev.to/georgeoffley/shenanigans-with-shaders-3i97
-
 https://gamasutra.com/blogs/SamanthaStahlke/20170822/304128/Surface_Shaders_for_the_Recently_Deceased.php
-
-https://github.com/bgolus/Normal-Mapping-for-a-Triplanar-Shader
-
-https://github.com/jmickle66666666/PSX-Dither-Shader
-
-https://github.com/radiatoryang/hedera
-
-https://github.com/shanecelis/water-demo
-
-https://github.com/spite/looper/blob/master/loops/268.js
-
-https://godotengine.org/asset-library/asset/1745
-
-https://godotshaders.com/
-
 https://halisavakis.com/category/shaderquest/
-
-https://lindenreid.wordpress.com/all-tutorials/
-
-https://lindseyreidblog.wordpress.com/2017/11/04/unity-shader-tutorials/amp/
-
 https://marmoset.co/toolbag/add-ons/
-
 https://medium.com/@bgolus/normal-mapping-for-a-triplanar-shader-10bf39dca05a
-
 https://medium.com/@gordonnl/wind-waker-graphics-analysis-a0b575a31127
-
-https://thebookofshaders.com/
-
-https://www.alanzucconi.com/2018/01/03/learning-shaders/
-
-https://www.alanzucconi.com/tutorials/
-
+https://ogldev.org/
 https://www.gamasutra.com/blogs/SamanthaStahlke/20170822/304128/Surface_Shaders_for_the_Recently_Deceased.php
-
 https://www.jendrikillner.com/article_database/
-
 https://www.jettelly.com/store/books/visualizing-equations-vol-2/
-
 https://www.patreon.com/posts/32252234
-
 https://www.patreon.com/pucklovesgames
-
 https://www.shadertoy.com/
+** Github
+https://github.com/Xibanya/ShaderTutorials
+https://github.com/bgolus/Normal-Mapping-for-a-Triplanar-Shader
+https://github.com/jmickle66666666/PSX-Dither-Shader
+https://github.com/radiatoryang/hedera
+https://github.com/shanecelis/water-demo
+https://github.com/spite/looper/blob/master/loops/268.js
+** Tutorials
+https://lindenreid.wordpress.com/all-tutorials/
+https://lindseyreidblog.wordpress.com/2017/11/04/unity-shader-tutorials/amp/
+http://blog.mecheye.net/2018/03/deconstructing-the-water-effect-in-super-mario-sunshine/
+http://jamie-wong.com/2016/07/15/ray-marching-signed-distance-functions/
+http://thebookofshaders.com/
+https://www.alanzucconi.com/tutorials/
+https://catlikecoding.com/unity/tutorials/
+https://learnopengl.com/Introduction
+https://www.opengl-tutorial.org/
+https://antongerdelan.net/opengl/shaders.html
+https://open.gl/introduction
+https://nicolbolas.github.io/oldtut/index.html

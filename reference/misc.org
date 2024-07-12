@@ -1,4 +1,5 @@
 #+TITLE: Misc
+#+STARTUP: reference
 
 * Main
 ** Find                                           :filesystem:

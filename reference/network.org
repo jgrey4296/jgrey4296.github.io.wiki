@@ -1,4 +1,5 @@
 #+title: Network and Web Tools
+#+STARTUP: reference
 
 * Browsers
 ** Firefox
@@ -32,20 +33,6 @@ https://tecnoysoft.com/en/how-to-obtain-the-real-url-behind-a-shortened-url-usin
 
 ddgr --np -x --site lego.com pdf filetype:pdf
 
-** mbsync and mu                                  :mail:
-https://isync.sourceforge.io/mbsync.html
-https://wiredspace.de/blog/mbsync/
-https://www.gnu.org/software/mailutils/manual/index.html.
-https://brian-thompson.medium.com/setting-up-isync-mbsync-on-linux-e9fe10c692c0
-https://www.ict4g.net/adolfo/notes/emacs/reading-imap-mail-with-emacs.html
-https://wiki.archlinux.org/title/Isync
-
-#+NAME: mu init
-#+begin_src bash :results output
-mu init --maildir ~/.mail --my-address {address}
-mu index
-#+end_src
-
 ** selenium
 https://developer.mozilla.org/en-US/Firefox/Headless_mode
 https://www.selenium.dev/documentation/
@@ -76,3 +63,37 @@ https://jekyllrb.com/docs/posts/
 https://simpleit.rocks/ruby/jekyll/jekyll-basic-concepts/
 ** pelican
 https://docs.getpelican.com/en/latest/
+* Mail :mail:
+** mbsync and mu4e
+https://isync.sourceforge.io/mbsync.html
+https://wiredspace.de/blog/mbsync/
+https://www.gnu.org/software/mailutils/manual/index.html.
+https://brian-thompson.medium.com/setting-up-isync-mbsync-on-linux-e9fe10c692c0
+https://www.ict4g.net/adolfo/notes/emacs/reading-imap-mail-with-emacs.html
+https://wiki.archlinux.org/title/Isync
+https://www.djcbsoftware.nl/code/mu/mu4e/Contexts-example.html
+
+#+NAME: mu init
+#+begin_src bash :results output
+mu init --maildir ~/.mail --my-address {address}
+mu index
+#+end_src
+** rmail
+** GNU Mail
+https://mailutils.org/
+https://mailutils.org/manual/mailutils.html
+
+#+begin_src bash :results output
+mail --config-verbose
+mail --config-help
+mail --show-config-options
+mail --config-lint
+#+end_src
+
+Mail uses a system mail dir (/var/mail)
+and puts read messages into the uses mbox (~/mbox or the env-var $MBOX)
+
+#+begin_src bash :results output
+  # Control the 'from' address
+  mail -aFrom:example@local me
+#+end_src

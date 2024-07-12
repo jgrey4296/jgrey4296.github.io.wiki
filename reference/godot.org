@@ -1,4 +1,5 @@
 #+TITLE: Godot
+#+STARTUP: reference
 
 * Reference
 

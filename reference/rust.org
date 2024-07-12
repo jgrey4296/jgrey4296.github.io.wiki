@@ -1,4 +1,6 @@
 #+title:  Rust
+#+STARTUP: reference
+
 * Reference
 ** Syntax
 ** Mutability
@@ -6,7 +8,7 @@
 *** Borrowing
 ** Unsafe Rust
 ** Testing
-** Cargo
+* Cargo
    Project creation, bin for program, nothing for lib:
    #+begin_src shell
      cargo new hello_cargo --bin
@@ -24,10 +26,32 @@
 
    Run with *cargo build*, *cargo run*
    With optimizations: *cargo build --release*
+* Cargo-Doc
+https://doc.rust-lang.org/rustdoc/index.html
+* Sphinx-Rust
+https://sphinx-rust.readthedocs.io/en/latest/index.html
+* Specifics
 ** Bare Metal
 ** Emacs
+http://diobla.info/blog-archive/modules-tut.html
+
+https://docs.rs/emacs/latest/emacs/
+
+https://github.com/Wilfred/remacs
+
+https://github.com/jkitchin/emacs-modules
+
+https://github.com/ubolonton/emacs-module-rs
+
+https://phst.eu/emacs-modules.html
+
+https://ryanfaulhaber.com/posts/first-emacs-module-rust/
 ** Python
+*** Py03
+https://github.com/PyO3/pyo3
 ** Elixir
+https://fly.io/phoenix-files/elixir-and-rust-is-a-good-mix/
+https://hambly.dev/rust-nifs-in-elixir
 * Examples
 ** Hello world
    #+begin_src rust

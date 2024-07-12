@@ -1,4 +1,5 @@
 #+TITLE: Inform
+#+STARTUP: reference
 
 * Reference
 

@@ -1,4 +1,6 @@
 #+title:  Sqlite
+#+STARTUP: reference
+
 * Reference
 ** Syntax
    SQLite is *case insensitive* apart from GLOB and glob.

@@ -1,4 +1,5 @@
 #+TITLE: Soar Notes
+#+STARTUP: reference
 
 * Reference
 

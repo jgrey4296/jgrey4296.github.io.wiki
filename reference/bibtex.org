@@ -1,4 +1,5 @@
 #+TITLE: Bibtex
+#+STARTUP: reference
 
 * Reference
 #+NAME: bibtex

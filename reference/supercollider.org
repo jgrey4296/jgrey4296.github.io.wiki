@@ -1,4 +1,5 @@
 #+title:  Supercollider
+#+STARTUP: reference
 * Reference
 ** Infrastructure
    From source requires a couple of things:

@@ -1,20 +1,48 @@
 #+title: Git
+#+STARTUP: reference
 
-* toc :toc:
-- [[#main][Main]]
-  - [[#hooks][hooks]]
-  - [[#pre-commit][pre-commit]]
 
-* Main
+* Git
+#+begin_src bash :results output
+  # Blocks use of a pager
+  git --no-pager ...
+  # eg:
+  git --no-pager log
+#+end_src
+
+
+
+* Git Diff
+#+begin_src bash :results output
+  # log just names of files that have changed between two commits
+  git diff --name-only {} {}
+#+end_src
+
+* Git Log
+
+
+
+* Git Rev-Parse
+#+begin_src bash :results output
+  # Get the HEAD id
+  git rev-parse HEAD
+
+#+end_src
+
+
+
+* Git Cliff
+
+* Misc
 https://stackoverflow.com/questions/45272492
 git pull origin master --allow-unrelated-histories
 git merge origin origin/master
 
-** hooks
+* hooks
 
 $GIT_DIR/hooks/* (or `git config core.hooksPath`/*)
 
-*** DESCRIPTION
+** DESCRIPTION
 
 By default the hooks directory is $GIT_DIR/hooks, but that
 can be changed via the core.hooksPath configuration variable
@@ -39,9 +67,9 @@ template shipped with Git.
 
 The currently supported hooks are described below.
 
-*** HOOKS
-**** Main
-***** prepare-commit-msg
+** HOOKS
+*** Main
+**** prepare-commit-msg
 
 This hook is invoked by git-commit(1) right after preparing
 the default log message, and before the editor is started.
@@ -68,7 +96,7 @@ The sample prepare-commit-msg hook that comes with Git
 removes the help message found in the commented portion of
 the commit template.
 
-***** commit-msg
+**** commit-msg
 
 This hook is invoked by git-commit(1) and git-merge(1), and
 can be bypassed with the --no-verify option. It takes a
@@ -85,7 +113,7 @@ The default commit-msg hook, when enabled, detects duplicate
 Signed-off-by trailers, and aborts the commit if one is
 found.
 
-***** pre-commit
+**** pre-commit
 
 This hook is invoked by git-commit(1), and can be bypassed
 with the --no-verify option. It takes no parameters, and is
@@ -106,7 +134,7 @@ The default pre-commit hook, when enabled--and with the
 hooks.allownonascii config option unset or set to
 false--prevents the use of non-ASCII filenames.
 
-***** pre-merge-commit
+**** pre-merge-commit
 
 This hook is invoked by git-merge(1), and can be bypassed
 with the --no-verify option. It takes no parameters, and is
@@ -129,7 +157,7 @@ separately (see git-merge(1)). At that point, this hook will
 not be executed, but the pre-commit hook will, if it is
 enabled.
 
-***** pre-push
+**** pre-push
 
 This hook is called by git-push(1) and can be used to
 prevent a push from taking place. The hook is called with
@@ -161,8 +189,8 @@ abort without pushing anything. Information about why the
 push is rejected may be sent to the user by writing to
 standard error.
 
-**** Secondary
-***** applypatch-msg
+*** Secondary
+**** applypatch-msg
 
 This hook is invoked by git-am(1). It takes a single
 parameter, the name of the file that holds the proposed
@@ -177,7 +205,7 @@ after inspecting the message file.
 The default applypatch-msg hook, when enabled, runs the
 commit-msg hook, if the latter is enabled.
 
-***** p4-changelist
+**** p4-changelist
 
 This hook is invoked by git-p4 submit.
 
@@ -194,7 +222,7 @@ inspect the message file.
 
 Run git-p4 submit --help for details.
 
-***** p4-post-changelist
+**** p4-post-changelist
 
 This hook is invoked by git-p4 submit.
 
@@ -205,7 +233,7 @@ outcome of the git p4 submit action.
 
 Run git-p4 submit --help for details.
 
-***** p4-pre-submit
+**** p4-pre-submit
 
 This hook is invoked by git-p4 submit. It takes no
 parameters and nothing from standard input. Exiting with
@@ -213,7 +241,7 @@ non-zero status from this script prevent git-p4 submit from
 launching. It can be bypassed with the --no-verify command
 line option. Run git-p4 submit --help for details.
 
-***** p4-prepare-changelist
+**** p4-prepare-changelist
 
 This hook is invoked by git-p4 submit.
 
@@ -229,7 +257,7 @@ This hook is called even if --prepare-p4-only is set.
 
 Run git-p4 submit --help for details.
 
-***** post-applypatch
+**** post-applypatch
 
 This hook is invoked by git-am(1). It takes no parameter,
 and is invoked after the patch is applied and a commit is
@@ -238,7 +266,7 @@ made.
 This hook is meant primarily for notification, and cannot
 affect the outcome of git am.
 
-***** post-checkout
+**** post-checkout
 
 This hook is invoked when a git-checkout(1) or git-switch(1)
 is run after having updated the worktree. The hook is given
@@ -261,7 +289,7 @@ This hook can be used to perform repository validity checks,
 auto-display differences from the previous HEAD if
 different, or set working dir metadata properties.
 
-***** post-commit
+**** post-commit
 
 This hook is invoked by git-commit(1). It takes no
 parameters, and is invoked after a commit is made.
@@ -269,7 +297,7 @@ parameters, and is invoked after a commit is made.
 This hook is meant primarily for notification, and cannot
 affect the outcome of git commit.
 
-***** pre-rebase
+**** pre-rebase
 
 This hook is called by git-rebase(1) and can be used to
 prevent a branch from getting rebased. The hook may be
@@ -278,7 +306,7 @@ the upstream from which the series was forked. The second
 parameter is the branch being rebased, and is not set when
 rebasing the current branch.
 
-***** post-index-change
+**** post-index-change
 
 This hook is invoked when the index is written in
 read-cache.c do_write_locked_index.
@@ -296,7 +324,7 @@ have been updated and "0" meaning they were not.
 Only one parameter should be set to "1" when the hook runs.
 The hook running passing "1", "1" should not be possible.
 
-***** post-merge
+**** post-merge
 
 This hook is invoked by git-merge(1), which happens when a
 git pull is done on a local repository. The hook takes a
@@ -312,7 +340,7 @@ permissions/ownership, ACLS, etc). See
 contrib/hooks/setgitperms.perl for an example of how to do
 this.
 
-***** post-receive
+**** post-receive
 
 This hook is invoked by git-receive-pack(1) when it reacts
 to git push and updates reference(s) in its repository. It
@@ -348,7 +376,7 @@ environment variables will not be set. If the client selects
 to use push options, but doesn’t transmit any, the count
 variable will be set to zero, GIT_PUSH_OPTION_COUNT=0.
 
-***** post-rewrite
+**** post-rewrite
 
 This hook is invoked by commands that rewrite commits
 (git-commit(1) when called with --amend and git-rebase(1);
@@ -429,7 +457,7 @@ The exit status determines whether git will use the data
 from the hook to limit its search. On error, it will fall
 back to verifying all files and folders.
 
-***** post-update
+**** post-update
 
 This hook is invoked by git-receive-pack(1) when it reacts
 to git push and updates reference(s) in its repository. It
@@ -458,7 +486,7 @@ Both standard output and standard error output are forwarded
 to git send-pack on the other end, so you can simply echo
 messages for the user.
 
-***** pre-applypatch
+**** pre-applypatch
 
 This hook is invoked by git-am(1). It takes no parameter,
 and is invoked after the patch is applied, but before a
@@ -473,13 +501,13 @@ refuse to make a commit if it does not pass certain test.
 The default pre-applypatch hook, when enabled, runs the
 pre-commit hook, if the latter is enabled.
 
-***** pre-auto-gc
+**** pre-auto-gc
 
 This hook is invoked by git gc --auto (see git-gc(1)). It
 takes no parameter, and exiting with non-zero status from
 this script causes the git gc --auto to abort.
 
-***** pre-receive
+**** pre-receive
 
 This hook is invoked by git-receive-pack(1) when it reacts
 to git push and updates reference(s) in its repository. Just
@@ -518,7 +546,7 @@ variable will be set to zero, GIT_PUSH_OPTION_COUNT=0.
 See the section on "Quarantine Environment" in
 git-receive-pack(1) for some caveats.
 
-***** proc-receive
+**** proc-receive
 
 This hook is invoked by git-receive-pack(1). If the server
 has set the multi-valued config variable
@@ -582,7 +610,7 @@ order as the input. The exit status of the proc-receive hook
 only determines the success or failure of the group of
 commands sent to it, unless atomic push is in use.
 
-***** push-to-checkout
+**** push-to-checkout
 
 This hook is invoked by git-receive-pack(1) when it reacts
 to git push and updates reference(s) in its repository, and
@@ -613,7 +641,7 @@ checkout that switches branches while keeping the local
 changes in the working tree that do not interfere with the
 difference between the branches.
 
-***** reference-transaction
+**** reference-transaction
 
 This hook is invoked by any Git command that performs
 reference updates. It executes whenever a reference
@@ -653,7 +681,7 @@ non-zero exit status will cause the transaction to be
 aborted. The hook will not be called with "aborted" state in
 that case.
 
-***** update
+**** update
 
 This hook is invoked by git-receive-pack(1) when it reacts
 to git push and updates reference(s) in its repository. Just
@@ -701,7 +729,16 @@ hooks.allowunannotated config option unset or set to
 false--prevents unannotated tags to be pushed.
 
 
-** pre-commit
+* pre-commit
 https://pre-commit.com/
 
 pre-commit install --install-hooks -t commit-msg
+
+* Patterns
+** Release tag and changelog
+1) raise version with bumpver (tag=true, commit=true)
+2) run git cliff
+3) git add the new changelog
+4) git commit --ammend --no-edit the staged changelog
+
+will be in doot as doot version::bump --raise={} with cleanup

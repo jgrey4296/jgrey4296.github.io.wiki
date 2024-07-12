@@ -1,4 +1,6 @@
 #+title:  SmallTalk
+#+STARTUP: reference
+
 * Reference
 ** Syntax
 

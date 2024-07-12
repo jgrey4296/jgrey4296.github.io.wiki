@@ -1,4 +1,5 @@
 #+title:  [[Https://tidalcycles.org/][Tidal Cycles]]
+#+STARTUP: reference
 Haskell based pattern language.
 
 * Reference

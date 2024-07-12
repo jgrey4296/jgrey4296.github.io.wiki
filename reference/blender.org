@@ -1,6 +1,5 @@
 #+TITLE: Blender
-
-* Overview :toc:
+#+STARTUP: reference
 
 * Main
 

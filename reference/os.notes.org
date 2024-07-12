@@ -1,4 +1,5 @@
 #+TITLE: OS Notes
+#+STARTUP: reference
 
 * Linux
 ** Main Locations

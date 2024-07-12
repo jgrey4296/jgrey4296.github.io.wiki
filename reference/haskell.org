@@ -1,4 +1,5 @@
 #+title:  Haskell Notes
+#+STARTUP: reference
 * Reference
 ** CLI programs
    1) ghc    -   compiles programs

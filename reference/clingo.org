@@ -1,4 +1,6 @@
 #+title:  Answer Set Programming
+#+STARTUP: reference
+
 * Reference
 ** Syntax
 Syntax is a DSL of prolog

@@ -1,4 +1,5 @@
 #+TITLE: AI Notes
+#+STARTUP: reference
 
 * Overview :toc:
 - [[#main][Main]]

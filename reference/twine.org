@@ -1,4 +1,5 @@
 #+title:  Twine notes
+#+STARTUP: reference
 * Reference
 ** Basic syntax
    Links are of the form (\ to escape org mode, not twine)

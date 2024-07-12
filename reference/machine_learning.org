@@ -1,4 +1,5 @@
 #+title: Machine Learning
+#+STARTUP: reference
 
 * Algorithms
 ** C4.5                                           :supervised:classifier:decision_tree:

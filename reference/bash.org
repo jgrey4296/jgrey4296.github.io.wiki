@@ -1,0 +1,17 @@
+#+TITLE: Bash
+#+STARTUP: reference
+
+* Commmands
+
+** su
+for switching to a difference user
+
+see 'subu' in bash utils
+
+* Quirks
+
+* Expansion
+
+* Processes
+
+* Links

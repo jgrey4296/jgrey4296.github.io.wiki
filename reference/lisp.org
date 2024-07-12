@@ -1,6 +1,11 @@
 #+TITLE: Lisp / Emacs
+#+STARTUP: reference
 
 * Lisp Reference
+
+#+begin_src elisp
+(message "test")
+#+end_src
 
 * Emacs
 
@@ -61,6 +66,11 @@ emacs --batch /Volumes/documents/github/__configs/packages/ox-html-jg/tests/exam
 
 
 * Doom
+
+* Org
+** startup options
+using "#+STARTUP: " can be extended by adding a triple to 'org-startup-options',
+and adding a hook to handle the local variable that is set
 
 * Variants
 ** Scheme

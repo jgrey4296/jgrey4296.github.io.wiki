@@ -1,4 +1,5 @@
 #+TITLE: F* Notes
+#+STARTUP: reference
 
 * Reference
 

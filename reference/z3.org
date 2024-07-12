@@ -1,4 +1,5 @@
 #+TITLE: Z3
+#+STARTUP: reference
 
 * Usage
 #+begin_src bash :results output
