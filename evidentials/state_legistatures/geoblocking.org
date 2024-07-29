@@ -20,6 +20,7 @@ https://en.wikipedia.org/wiki/connecticut
 https://en.wikipedia.org/wiki/delaware
 ** florida
 https://en.wikipedia.org/wiki/florida
+https://www.flsenate.gov/
 ** georgia
 https://en.wikipedia.org/wiki/georgia
 ** hawaii
@@ -92,6 +93,7 @@ https://wapp.capitol.tn.gov/
 https://sos.tn.gov/
 ** texas
 https://en.wikipedia.org/wiki/texas
+https://statutes.capitol.texas.gov/
 ** utah
 https://en.wikipedia.org/wiki/utah
 ** vermont

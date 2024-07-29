@@ -87,6 +87,30 @@ then calling (thing-at-point 'op)
 (forward-thing 'thing)
 (beginning-of-thing 'thing)
 (end-of-thing 'thing)
+** dash
+https://github.com/magnars/dash.el
+** s
+https://github.com/magnars/s.el
+** f
+https://github.com/rejeep/f.el
+** async
+https://github.com/jwiegley/emacs-async
+** deferred
+https://github.com/kiwanami/emacs-deferred
+** toml
+https://github.com/gongo/emacs-toml
+** eros
+https://github.com/xiongtx/eros
+** straight
+https://github.com/emacs-straight/xref
+** treesitter
+https://github.com/emacs-tree-sitter/elisp-tree-sitter
+** realgud
+https://github.com/realgud/realgud
+** seq
+https://github.com/emacs-straight/seq
+** transient
+https://github.com/magit/transient
 * Links
 http://ergoemacs.org
 http://www.masteringemacs.org/articles/2010/11/01/running-shells-in-emacs-overview/

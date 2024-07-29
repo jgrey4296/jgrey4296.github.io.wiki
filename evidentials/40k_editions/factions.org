@@ -200,7 +200,6 @@
   - Imperial Knights
   - Adepta Sororitas
   - Adeptus Custodes
-  -
 - Xenos
   - Tau
   - Tyranids

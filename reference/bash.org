@@ -15,3 +15,6 @@ see 'subu' in bash utils
 * Processes
 
 * Links
+https://www.shellcheck.net/
+https://www.gnu.org/software/bash/manual/bash.html
+https://www.gnu.org/software/bash/
