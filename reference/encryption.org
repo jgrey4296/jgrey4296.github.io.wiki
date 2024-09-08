@@ -12,11 +12,149 @@
 ** GPG Conf
 gpgconf to modify and update gpg-agent settings, restart the service etc
 
+#+begin_src bash :results output
+gpgconf --help
+#+end_src
+
+#+RESULTS:
+#+begin_example
+gpgconf (GnuPG) 2.2.40
+Copyright (C) 2022 g10 Code GmbH
+License GNU GPL-3.0-or-later <https://gnu.org/licenses/gpl.html>
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+
+Syntax: gpgconf [options]
+Manage configuration options for tools of the GnuPG system
+
+Commands:
+
+     --list-components            list all components
+     --check-programs             check all programs
+     --list-options COMPONENT     list options
+     --change-options COMPONENT   change options
+     --check-options COMPONENT    check options
+     --apply-defaults             apply global default values
+     --apply-profile FILE         update configuration files using FILE
+ -L, --list-dirs                  get the configuration directories for gpgconf
+     --list-config                list global configuration file
+     --check-config               check global configuration file
+     --query-swdb                 query the software version database
+ -R, --reload                     reload all or a given component
+     --launch                     launch a given component
+ -K, --kill                       kill a given component
+ -V, --show-versions
+ -X, --show-configs
+
+Options:
+
+ -o, --output                     use as output file
+ -v, --verbose                    verbose
+ -q, --quiet                      quiet
+ -n, --dry-run                    do not make any changes
+ -r, --runtime                    activate changes at runtime, if possible
+     --status-fd FD               write status info to this FD
+
+Please report bugs to <https://bugs.gnupg.org>.
+#+end_example
+
+#+begin_src bash :results output
 gpgconf --kill gpg-agent
+#+end_src
+
 ** GPG Notes (v 2.2.11)
 *** *Short IDs*: Last 8 digits of fingerprint
 
-*** Basic Protocol
+*** Setup for Emacs
+https://emacs.stackexchange.com/questions/32881
+
+use epg package,
+set epg-pinentry-mode to 'loopback
+
+add "allow-emacs-pinentry" to "~/.gnupg/gpg-agent.conf",
+and set pinentry-program to pinentry-mac's path in gpg-agent.conf
+
+reload the configuration with "gpgconf --reload gpg-agent", and
+
+*** List keys
+#+begin_src bash :results output
+gpg -k
+gpg --list-sigs
+#+end_src
+
+*** Importing a key:
+#+begin_src bash :results output
+# Works for secret and public keys
+gpg --import [filename]
+#+end_src
+
+*** Generating a key
+#+begin_src bash :results output
+gpg --gen-key
+gpg --gen-revoke --armor --output=RevocationCertificate.asc [email]
+#+end_src
+
+*** Deleting a key:
+#+begin_src bash :results output
+gpg --delete-secret-keys
+gpg --delete-keys
+#+end_src
+
+*** Get a fingerprint
+#+begin_src bash :results output
+# Fingerprints give a shorter to verify hash of public keys
+gpg --fingerprint [email]
+#+end_src
+
+*** Sign a key
+#+begin_src bash :results output
+gpg --sign-key [email]
+gpg --interactive --edit-key [email]
+#+end_src
+
+*** Export keys
+#+begin_src bash :results output
+gpg --armor --export[-secret-keys] [-o file] [-a ID | email]
+#+end_src
+
+*** Encrypt
+#+begin_src bash :results output
+# *Don't forget to add yourself to the recipients*
+gpg [-o output] --sign --armor [-r recipient] [-e file]
+#+end_src
+
+*** Decrypt
+#+begin_src bash :results output
+gpg  -o output -d file
+#+end_src
+
+*** Sign a plaintext message
+#+begin_src bash :results output
+gpg --clearsign file
+#+end_src
+
+*** Verify a signature
+#+begin_src bash :results output
+gpg --verify file
+#+end_src
+
+*** Using Stronger Encryption
+#+begin_src bash :results output
+gpg --interactive --edit-key [email]
+# Then 'showpref' will show algorithm preferences
+# from most - least.
+modify using 'setpref [algorithms..]'
+# then 'save'
+#+end_src
+
+** OpenSSL
+https://www.sslshopper.com/article-most-common-openssl-commands.html
+
+/etc/ssl/certs - linux
+/usr/local/etc/openssl/cert.pem -mac
+
+* Protocol
+** GPG Protocol
    Create Key
    Create Revocation Cert
    Create Fingerprint
@@ -31,73 +169,6 @@ gpgconf --kill gpg-agent
    Then decrypt messages sent to you,
    encrypt messages to them using their public key,
    or verify they sent a plaintext signature.
-
-*** Setup for Emacs
-https://emacs.stackexchange.com/questions/32881
-
-use epg package,
-set epg-pinentry-mode to 'loopback
-
-add "allow-emacs-pinentry" to "~/.gnupg/gpg-agent.conf",
-and set pinentry-program to pinentry-mac's path in gpg-agent.conf
-
-reload the configuration with "gpgconf --reload gpg-agent", and
-
-*** List keys
-   gpg -k
-   gpg --list-sigs
-
-*** Importing a key:
-   Works for secret and public keys
-   gpg --import [filename]
-
-*** Generating a key
-   gpg --gen-key
-   gpg --gen-revoke --armor --output=RevocationCertificate.asc [email]
-
-*** Deleting a key:
-   gpg --delete-secret-keys
-   gpg --delete-keys
-
-*** Get a fingerprint
-   Fingerprints give a shorter to verify hash of public keys
-   gpg --fingerprint [email]
-
-*** Sign a key
-   gpg --sign-key [email]
-   or
-   gpg --interactive --edit-key [email]
-
-*** Export keys
-   gpg --armor --export[-secret-keys] [-o file] [-a ID | email]
-
-*** Encrypt
-   *Don't forget to add yourself to the recipients*
-   gpg [-o output] --sign --armor [-r recipient] [-e file]
-
-*** Decrypt
-   gpg  -o output -d file
-
-*** Sign a plaintext message
-   gpg --clearsign file
-
-*** Verify a signature
-   gpg --verify file
-
-*** Using Stronger Encryption
-   gpg --interactive --edit-key [email]
-   Then 'showpref' will show algorithm preferences
-   from most - least.
-
-   modify using 'setpref [algorithms..]'
-
-   then 'save'
-
-** OpenSSL
-https://www.sslshopper.com/article-most-common-openssl-commands.html
-
-/etc/ssl/certs - linux
-/usr/local/etc/openssl/cert.pem -mac
 
 * Links
 [[https://www.futureboy.us/pgp.html][GPG General Howto]]

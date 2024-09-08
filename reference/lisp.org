@@ -31,7 +31,6 @@ From highest to lowest priority:
 12) Local keymap (`local-set-key')
 13) Global keymap (`global-set-key')
 
-
 ** quirks
 # Icicles Font Error
 https://emacs.stackexchange.com/questions/30317/
@@ -46,7 +45,6 @@ https://www.gnu.org/software/emacs/manual/html_node/elisp/Building-Emacs.html
 Change this to 0:
 /sys/module/hid_apple/parameters/fnmode
 :END:
-
 
 #+begin_src bash
 emacs
@@ -64,6 +62,35 @@ emacs --batch /Volumes/documents/github/__configs/packages/ox-html-jg/tests/exam
 
 #+RESULTS:
 
+** indentation
+#+begin_src elisp :results output
+indent-line-function
+indent-according-to-mode
+indent-region-function
+indent-line-ignored-functions
+#+end_src
+
+*** smie
+#+begin_src elisp :results output
+
+#+end_src
+
+*** treesit
+#+begin_src elisp :results output
+treesit-indent-function
+treesit-simple-indent-rules
+treesit-simple-indent-presets
+#+end_src
+
+** folding
+
+*** outline
+
+*** hideshow
+
+*** vimish fold
+
+*** origami
 
 * Doom
 

@@ -1,0 +1,766 @@
+#+TITLE: OS Notes
+#+STARTUP: reference
+
+* Linux
+** Apt
+https://vitux.com/how-to-add-remove-ppa-repositories-in-ubuntu/
+
+Add sources to /etc/apt/sources.list.d/
+templates are in ~/.config/jg/templates/sources/
+
+:potassco:
+https://launchpad.net/~potassco
+:END:
+
+*** dpkg
+Use to find where apt puts stuff
+
+#+begin_src bash :results output
+# Find installed emacs files
+dpkg -L emacs
+#+end_src
+
+#+RESULTS:
+: /.
+: /usr
+: /usr/share
+: /usr/share/doc
+: /usr/share/doc/emacs
+: /usr/share/doc/emacs/changelog.Debian.gz
+: /usr/share/doc/emacs/copyright
+
+** Bluetooth wake
+https://askubuntu.com/questions/239590/how-do-i-wake-from-sleep-using-a-bluetooth-keyboard
+
+** Env Vars
+$MANPAGER
+$PAGER
+$MANLESS
+** Firewall
+#+begin_src bash :results output
+ufw --help
+#+end_src
+
+#+RESULTS:
+#+begin_example
+
+Usage: ufw COMMAND
+
+Commands:
+ enable                          enables the firewall
+ disable                         disables the firewall
+ default ARG                     set default policy
+ logging LEVEL                   set logging to LEVEL
+ allow ARGS                      add allow rule
+ deny ARGS                       add deny rule
+ reject ARGS                     add reject rule
+ limit ARGS                      add limit rule
+ delete RULE|NUM                 delete RULE
+ insert NUM RULE                 insert RULE at NUM
+ prepend RULE                    prepend RULE
+ route RULE                      add route RULE
+ route delete RULE|NUM           delete route RULE
+ route insert NUM RULE           insert route RULE at NUM
+ reload                          reload firewall
+ reset                           reset firewall
+ status                          show firewall status
+ status numbered                 show firewall status as numbered list of RULES
+ status verbose                  show verbose firewall status
+ show ARG                        show firewall report
+ version                         display version information
+
+Application profile commands:
+ app list                        list application profiles
+ app info PROFILE                show information on PROFILE
+ app update PROFILE              update PROFILE
+ app default ARG                 set default application policy
+
+#+end_example
+
+** Flatpak
+https://itsfoss.com/flatpak-guide/
+https://learnubuntu.com/install-emacs/
+** Keyboard settings
+https://askubuntu.com/questions/818413/how-can-i-toggle-the-fn-function-key
+https://unix.stackexchange.com/questions/407501/make-apple-keyboard-settings-persistent-in-hid-apple-parameters
+https://help.ubuntu.com/community/AppleKeyboard#Change_Function_Key_behavior
+https://wiki.linuxquestions.org/wiki/Altering_or_Creating_Keyboard_Maps
+
+** Locations
+$HOME
+$HOME/_cache_  : sdkman, sdkmanager, mamba, mail...
+$HOME/.config : settings, symlink to this repo, secrets for encrypted stuff
+$HOME/.local  : things better installed manually. texlive, javamo, jason, mamba, opa
+
+
+** Networking
+
+#+begin_src bash :results output
+systemctl restart Networking.service
+#+end_src
+
+#+begin_src bash :results output
+nmcli --help 2>&1
+#+end_src
+
+#+RESULTS:
+#+begin_example
+Usage: nmcli [OPTIONS] OBJECT { COMMAND | help }
+
+OPTIONS
+  -a, --ask                                ask for missing parameters
+  -c, --colors auto|yes|no                 whether to use colors in output
+  -e, --escape yes|no                      escape columns separators in values
+  -f, --fields <field,...>|all|common      specify fields to output
+  -g, --get-values <field,...>|all|common  shortcut for -m tabular -t -f
+  -h, --help                               print this help
+  -m, --mode tabular|multiline             output mode
+  -o, --overview                           overview mode
+  -p, --pretty                             pretty output
+  -s, --show-secrets                       allow displaying passwords
+  -t, --terse                              terse output
+  -v, --version                            show program version
+  -w, --wait <seconds>                     set timeout waiting for finishing operations
+
+OBJECT
+  g[eneral]       NetworkManager's general status and operations
+  n[etworking]    overall networking control
+  r[adio]         NetworkManager radio switches
+  c[onnection]    NetworkManager's connections
+  d[evice]        devices managed by NetworkManager
+  a[gent]         NetworkManager secret agent or polkit agent
+  m[onitor]       monitor NetworkManager changes
+
+#+end_example
+
+*** Firewall: UFW
+sudo ufw allow ssh
+
+** Snap
+https://www.freecodecamp.org/news/managing-ubuntu-snaps/
+#+begin_src bash :results output
+# List running services
+snap services
+# Stop a service:
+# snap stop --disable %x
+#+end_src
+
+#+RESULTS:
+: Service                                              Startup   Current   Notes
+: cups.cups-browsed                                    disabled  inactive  -
+: cups.cupsd                                           disabled  inactive  -
+: docker.dockerd                                       disabled  inactive  -
+: docker.nvidia-container-toolkit                      disabled  inactive  -
+: jenkins.jenkins                                      disabled  inactive  -
+: redis.server                                         disabled  inactive  -
+: snapd-desktop-integration.snapd-desktop-integration  enabled   active    user
+
+*** dotnet
+https://learn.microsoft.com/en-us/dotnet/core/install/linux-scripted-manual#scripted-install
+https://github.com/dotnet/sdk/issues/34590
+** Startup
+*** Boot Log
+"journalctl -b" to inspect boot log
+
+*** Grub
+in /etc/default/grub remove "quiet splash" then run "sudo update-grub2"
+
+*** System D
+https://wiki.ubuntu.com/SystemdForUpstartUsers
+https://docs.fedoraproject.org/en-US/quick-docs/systemd-understanding-and-administering/
+https://docs.redhat.com/en/documentation/Red_Hat_Enterprise_Linux/7/html/System_Administrators_Guide/chap-Managing_Services_with_systemd.html
+https://access.redhat.com/articles/754933
+#+begin_src bash :results output
+# Gets startup programs
+systemctl --all list-unit-files --type=service
+#+end_src
+
+#+RESULTS:
+#+begin_example
+UNIT FILE                                    STATE           PRESET
+accounts-daemon.service                      enabled         enabled
+alsa-restore.service                         static          -
+alsa-state.service                           static          -
+alsa-utils.service                           masked          enabled
+anacron.service                              enabled         enabled
+apparmor.service                             enabled         enabled
+apt-daily-upgrade.service                    static          -
+apt-daily.service                            static          -
+apt-news.service                             static          -
+autovt@.service                              alias           -
+avahi-daemon.service                         enabled         enabled
+binfmt-support.service                       enabled         enabled
+bluetooth.service                            enabled         enabled
+bolt.service                                 static          -
+brltty-udev.service                          static          -
+brltty.service                               disabled        enabled
+clamav-clamonacc.service                     disabled        enabled
+clamav-daemon.service                        enabled         enabled
+clamav-freshclam.service                     disabled        enabled
+cloud-config.service                         enabled         enabled
+cloud-final.service                          enabled         enabled
+cloud-init-hotplugd.service                  static          -
+cloud-init-local.service                     enabled         enabled
+cloud-init.service                           enabled         enabled
+colord.service                               static          -
+configure-printer@.service                   static          -
+console-getty.service                        disabled        disabled
+console-setup.service                        enabled         enabled
+container-getty@.service                     static          -
+cron.service                                 enabled         enabled
+cryptdisks-early.service                     masked          enabled
+cryptdisks.service                           masked          enabled
+cups-browsed.service                         enabled         enabled
+cups.service                                 enabled         enabled
+dbus-fi.w1.wpa_supplicant1.service           alias           -
+dbus-org.bluez.service                       alias           -
+dbus-org.freedesktop.Avahi.service           alias           -
+dbus-org.freedesktop.hostname1.service       alias           -
+dbus-org.freedesktop.locale1.service         alias           -
+dbus-org.freedesktop.login1.service          alias           -
+dbus-org.freedesktop.ModemManager1.service   alias           -
+dbus-org.freedesktop.nm-dispatcher.service   alias           -
+dbus-org.freedesktop.oom1.service            alias           -
+dbus-org.freedesktop.resolve1.service        alias           -
+dbus-org.freedesktop.thermald.service        alias           -
+dbus-org.freedesktop.timedate1.service       alias           -
+dbus-org.freedesktop.timesync1.service       alias           -
+dbus.service                                 static          -
+debug-shell.service                          disabled        disabled
+display-manager.service                      alias           -
+dmesg.service                                enabled         enabled
+dpkg-db-backup.service                       static          -
+e2scrub@.service                             static          -
+e2scrub_all.service                          static          -
+e2scrub_fail@.service                        static          -
+e2scrub_reap.service                         enabled         enabled
+emergency.service                            static          -
+epmd.service                                 enabled         enabled
+esm-cache.service                            static          -
+flatpak-system-helper.service                static          -
+fprintd.service                              static          -
+friendly-recovery.service                    static          -
+fstrim.service                               static          -
+fwupd-offline-update.service                 static          -
+fwupd-refresh.service                        static          -
+fwupd.service                                static          -
+gdm.service                                  static          -
+gdm3.service                                 alias           -
+geoclue.service                              static          -
+getty-static.service                         static          -
+getty@.service                               enabled         enabled
+gpu-manager.service                          enabled         enabled
+grub-common.service                          enabled         enabled
+grub-initrd-fallback.service                 enabled         enabled
+hwclock.service                              masked          enabled
+iio-sensor-proxy.service                     static          -
+initrd-cleanup.service                       static          -
+initrd-parse-etc.service                     static          -
+initrd-switch-root.service                   static          -
+initrd-udevadm-cleanup-db.service            static          -
+ipp-usb.service                              static          -
+irqbalance.service                           enabled         enabled
+kerneloops.service                           enabled         enabled
+keyboard-setup.service                       enabled         enabled
+kmod-static-nodes.service                    static          -
+kmod.service                                 alias           -
+logrotate.service                            static          -
+man-db.service                               static          -
+ModemManager.service                         enabled         enabled
+modprobe@.service                            static          -
+motd-news.service                            static          -
+netplan-ovs-cleanup.service                  enabled-runtime enabled
+networkd-dispatcher.service                  enabled         enabled
+NetworkManager-dispatcher.service            enabled         enabled
+NetworkManager-wait-online.service           enabled         enabled
+NetworkManager.service                       enabled         enabled
+nftables.service                             disabled        enabled
+nix-daemon.service                           enabled         enabled
+nm-priv-helper.service                       static          -
+openvpn-client@.service                      disabled        enabled
+openvpn-server@.service                      disabled        enabled
+openvpn.service                              enabled         enabled
+openvpn@.service                             disabled        enabled
+packagekit-offline-update.service            static          -
+packagekit.service                           static          -
+pam_namespace.service                        static          -
+plymouth-halt.service                        static          -
+plymouth-kexec.service                       static          -
+plymouth-log.service                         alias           -
+plymouth-poweroff.service                    static          -
+plymouth-quit-wait.service                   static          -
+plymouth-quit.service                        static          -
+plymouth-read-write.service                  static          -
+plymouth-reboot.service                      static          -
+plymouth-start.service                       static          -
+plymouth-switch-root-initramfs.service       static          -
+plymouth-switch-root.service                 static          -
+plymouth.service                             alias           -
+polkit.service                               static          -
+postfix-resolvconf.service                   disabled        enabled
+postfix.service                              enabled         enabled
+postfix@.service                             indirect        enabled
+power-profiles-daemon.service                enabled         enabled
+procps.service                               alias           -
+quotaon.service                              static          -
+rc-local.service                             static          -
+rc.service                                   masked          enabled
+rcS.service                                  masked          enabled
+rescue.service                               static          -
+rsync.service                                disabled        enabled
+rsyslog.service                              enabled         enabled
+rtkit-daemon.service                         disabled        enabled
+saned.service                                masked          enabled
+saned@.service                               indirect        enabled
+secureboot-db.service                        enabled         enabled
+serial-getty@.service                        disabled        enabled
+setvtrgb.service                             enabled         enabled
+snap.cups.cups-browsed.service               disabled        enabled
+snap.cups.cupsd.service                      disabled        enabled
+snap.docker.dockerd.service                  disabled        enabled
+snap.docker.nvidia-container-toolkit.service disabled        enabled
+snap.jenkins.jenkins.service                 disabled        enabled
+snap.redis.server.service                    disabled        enabled
+snapd.apparmor.service                       enabled         enabled
+snapd.autoimport.service                     enabled         enabled
+snapd.core-fixup.service                     enabled         enabled
+snapd.failure.service                        static          -
+snapd.recovery-chooser-trigger.service       enabled         enabled
+snapd.seeded.service                         enabled         enabled
+snapd.service                                enabled         enabled
+snapd.snap-repair.service                    static          -
+snapd.system-shutdown.service                enabled         enabled
+speech-dispatcher.service                    generated       -
+speech-dispatcherd.service                   disabled        enabled
+spice-vdagent.service                        alias           -
+spice-vdagentd.service                       indirect        enabled
+ssh.service                                  disabled        enabled
+ssl-cert.service                             enabled         enabled
+sssd-autofs.service                          indirect        enabled
+sssd-nss.service                             indirect        enabled
+sssd-pac.service                             indirect        enabled
+sssd-pam.service                             indirect        enabled
+sssd-ssh.service                             indirect        enabled
+sssd-sudo.service                            indirect        enabled
+sssd.service                                 enabled         enabled
+sudo.service                                 masked          enabled
+switcheroo-control.service                   enabled         enabled
+syslog.service                               alias           -
+system-update-cleanup.service                static          -
+systemd-ask-password-console.service         static          -
+systemd-ask-password-plymouth.service        static          -
+systemd-ask-password-wall.service            static          -
+systemd-backlight@.service                   static          -
+systemd-binfmt.service                       static          -
+systemd-boot-check-no-failures.service       disabled        disabled
+systemd-coredump@.service                    static          -
+systemd-exit.service                         static          -
+systemd-firstboot.service                    static          -
+systemd-fsck-root.service                    enabled-runtime enabled
+systemd-fsck@.service                        static          -
+systemd-fsckd.service                        static          -
+systemd-growfs-root.service                  static          -
+systemd-growfs@.service                      static          -
+systemd-halt.service                         static          -
+systemd-hibernate-resume@.service            static          -
+systemd-hibernate.service                    static          -
+systemd-hostnamed.service                    static          -
+systemd-hybrid-sleep.service                 static          -
+systemd-initctl.service                      static          -
+systemd-journal-flush.service                static          -
+systemd-journald.service                     static          -
+systemd-journald@.service                    static          -
+systemd-kexec.service                        static          -
+systemd-localed.service                      static          -
+systemd-logind.service                       static          -
+systemd-machine-id-commit.service            static          -
+systemd-modules-load.service                 static          -
+systemd-network-generator.service            disabled        enabled
+systemd-networkd-wait-online.service         disabled        disabled
+systemd-networkd-wait-online@.service        disabled        enabled
+systemd-networkd.service                     disabled        enabled
+systemd-oomd.service                         enabled         enabled
+systemd-pcrfs-root.service                   static          -
+systemd-pcrfs@.service                       static          -
+systemd-pcrmachine.service                   static          -
+systemd-pcrphase-initrd.service              static          -
+systemd-pcrphase-sysinit.service             static          -
+systemd-pcrphase.service                     static          -
+systemd-poweroff.service                     static          -
+systemd-pstore.service                       enabled         enabled
+systemd-quotacheck.service                   static          -
+systemd-random-seed.service                  static          -
+systemd-reboot.service                       static          -
+systemd-remount-fs.service                   enabled-runtime enabled
+systemd-repart.service                       static          -
+systemd-resolved.service                     enabled         enabled
+systemd-rfkill.service                       static          -
+systemd-suspend-then-hibernate.service       static          -
+systemd-suspend.service                      static          -
+systemd-sysctl.service                       static          -
+systemd-sysext.service                       disabled        enabled
+systemd-sysusers.service                     static          -
+systemd-time-wait-sync.service               disabled        disabled
+systemd-timedated.service                    static          -
+systemd-timesyncd.service                    enabled         enabled
+systemd-tmpfiles-clean.service               static          -
+systemd-tmpfiles-setup-dev.service           static          -
+systemd-tmpfiles-setup.service               static          -
+systemd-udev-settle.service                  static          -
+systemd-udev-trigger.service                 static          -
+systemd-udevd.service                        static          -
+systemd-update-utmp-runlevel.service         static          -
+systemd-update-utmp.service                  static          -
+systemd-user-sessions.service                static          -
+systemd-volatile-root.service                static          -
+thermald.service                             enabled         enabled
+tor.service                                  enabled         enabled
+tor@.service                                 indirect        enabled
+tor@default.service                          enabled-runtime enabled
+tpm-udev.service                             static          -
+ua-reboot-cmds.service                       enabled         enabled
+ua-timer.service                             static          -
+ubuntu-advantage-desktop-daemon.service      static          -
+ubuntu-advantage.service                     enabled         enabled
+udev.service                                 alias           -
+udisks2.service                              enabled         enabled
+ufw.service                                  enabled         enabled
+unattended-upgrades.service                  enabled         enabled
+update-notifier-download.service             static          -
+update-notifier-motd.service                 static          -
+upower.service                               disabled        enabled
+usb_modeswitch@.service                      static          -
+usbmuxd.service                              static          -
+user-runtime-dir@.service                    static          -
+user@.service                                static          -
+uuidd.service                                indirect        enabled
+wacom-inputattach@.service                   static          -
+whoopsie.service                             static          -
+wpa_supplicant-nl80211@.service              disabled        enabled
+wpa_supplicant-wired@.service                disabled        enabled
+wpa_supplicant.service                       enabled         enabled
+wpa_supplicant@.service                      disabled        enabled
+x11-common.service                           masked          enabled
+
+263 unit files listed.
+#+end_example
+
+*** init-d
+#+begin_src bash :results output
+man init-d-script --help 2>&1
+#+end_src
+
+#+RESULTS:
+: bash: line 1: init-d-script: command not found
+
+*** Drive mounting
+/etc/fstab
+
+** USB Wake
+https://askubuntu.com/questions/1268107
+
+modify /sys/bus/usb/devices/usb{bus}/power/wakeup to enabled
+#+begin_src bash :results output
+sudo sh -c "echo 'enabled' > /sys/devices/pci0000:00/0000:00:08.1/0000:04:00.3/usb1/power/wakeup"
+#+end_src
+
+#+begin_src bash :results output
+lsusb --help 2>&1
+#+end_src
+
+#+RESULTS:
+#+begin_example
+Usage: lsusb [options]...
+List USB devices
+  -v, --verbose
+      Increase verbosity (show descriptors)
+  -s [[bus]:][devnum]
+      Show only devices with specified device and/or
+      bus numbers (in decimal)
+  -d vendor:[product]
+      Show only devices with the specified vendor and
+      product ID numbers (in hexadecimal)
+  -D device
+      Selects which device lsusb will examine
+  -t, --tree
+      Dump the physical USB device hierarchy as a tree
+  -V, --version
+      Show version of program
+  -h, --help
+      Show usage and help
+#+end_example
+
+** Version check
+https://kinsta.com/knowledgebase/check-ubuntu-version/
+#+begin_src bash :results output
+lsb_release -a
+echo "---"
+cat /etc/os-release
+echo "---"
+hostnamectl
+#+end_src
+
+#+RESULTS:
+#+begin_example
+Distributor ID:	Ubuntu
+Description:	Ubuntu 23.10
+Release:	23.10
+Codename:	mantic
+---
+PRETTY_NAME="Ubuntu 23.10"
+NAME="Ubuntu"
+VERSION_ID="23.10"
+VERSION="23.10 (Mantic Minotaur)"
+VERSION_CODENAME=mantic
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=mantic
+LOGO=ubuntu-logo
+---
+ Static hostname: john-UM700
+       Icon name: computer-desktop
+         Chassis: desktop 🖥️
+      Machine ID: bd2fa19257544db1be82cb2126fd7244
+         Boot ID: 61d12fd88f744554942b0213d3258393
+Operating System: Ubuntu 23.10
+          Kernel: Linux 6.5.0-44-generic
+    Architecture: x86-64
+ Hardware Vendor: BESSTAR TECH LIMITED
+  Hardware Model: UM700
+Firmware Version: 5.14
+   Firmware Date: Wed 2022-11-30
+#+end_example
+
+** Groups
+#+begin_src bash :results output
+groupadd --help
+#+end_src
+
+#+RESULTS:
+#+begin_example
+Usage: groupadd [options] GROUP
+
+Options:
+  -f, --force                   exit successfully if the group already exists,
+                                and cancel -g if the GID is already used
+  -g, --gid GID                 use GID for the new group
+  -h, --help                    display this help message and exit
+  -K, --key KEY=VALUE           override /etc/login.defs defaults
+  -o, --non-unique              allow to create groups with duplicate
+                                (non-unique) GID
+  -p, --password PASSWORD       use this encrypted password for the new group
+  -r, --system                  create a system account
+  -R, --root CHROOT_DIR         directory to chroot into
+  -P, --prefix PREFIX_DI        directory prefix
+  -U, --users USERS             list of user members of this group
+      --extrausers              Use the extra users database
+
+#+end_example
+
+#+begin_src bash :results output
+useradd --help
+#+end_src
+
+#+RESULTS:
+#+begin_example
+Usage: useradd [options] LOGIN
+       useradd -D
+       useradd -D [options]
+
+Options:
+      --badname                 do not check for bad names
+  -b, --base-dir BASE_DIR       base directory for the home directory of the
+                                new account
+      --btrfs-subvolume-home    use BTRFS subvolume for home directory
+  -c, --comment COMMENT         GECOS field of the new account
+  -d, --home-dir HOME_DIR       home directory of the new account
+  -D, --defaults                print or change default useradd configuration
+  -e, --expiredate EXPIRE_DATE  expiration date of the new account
+  -f, --inactive INACTIVE       password inactivity period of the new account
+  -F, --add-subids-for-system   add entries to sub[ud]id even when adding a system user
+  -g, --gid GROUP               name or ID of the primary group of the new
+                                account
+  -G, --groups GROUPS           list of supplementary groups of the new
+                                account
+  -h, --help                    display this help message and exit
+  -k, --skel SKEL_DIR           use this alternative skeleton directory
+  -K, --key KEY=VALUE           override /etc/login.defs defaults
+  -l, --no-log-init             do not add the user to the lastlog and
+                                faillog databases
+  -m, --create-home             create the user's home directory
+  -M, --no-create-home          do not create the user's home directory
+  -N, --no-user-group           do not create a group with the same name as
+                                the user
+  -o, --non-unique              allow to create users with duplicate
+                                (non-unique) UID
+  -p, --password PASSWORD       encrypted password of the new account
+  -r, --system                  create a system account
+  -R, --root CHROOT_DIR         directory to chroot into
+  -P, --prefix PREFIX_DIR       prefix directory where are located the /etc/* files
+  -s, --shell SHELL             login shell of the new account
+  -u, --uid UID                 user ID of the new account
+  -U, --user-group              create a group with the same name as the user
+  -Z, --selinux-user SEUSER     use a specific SEUSER for the SELinux user mapping
+      --extrausers              Use the extra users database
+
+#+end_example
+
+#+begin_src bash :results output
+chown --help
+#+end_src
+
+#+RESULTS:
+#+begin_example
+Usage: chown [OPTION]... [OWNER][:[GROUP]] FILE...
+  or:  chown [OPTION]... --reference=RFILE FILE...
+Change the owner and/or group of each FILE to OWNER and/or GROUP.
+With --reference, change the owner and group of each FILE to those of RFILE.
+
+  -c, --changes          like verbose but report only when a change is made
+  -f, --silent, --quiet  suppress most error messages
+  -v, --verbose          output a diagnostic for every file processed
+      --dereference      affect the referent of each symbolic link (this is
+                         the default), rather than the symbolic link itself
+  -h, --no-dereference   affect symbolic links instead of any referenced file
+                         (useful only on systems that can change the
+                         ownership of a symlink)
+      --from=CURRENT_OWNER:CURRENT_GROUP
+                         change the owner and/or group of each file only if
+                         its current owner and/or group match those specified
+                         here.  Either may be omitted, in which case a match
+                         is not required for the omitted attribute
+      --no-preserve-root  do not treat '/' specially (the default)
+      --preserve-root    fail to operate recursively on '/'
+      --reference=RFILE  use RFILE's owner and group rather than
+                         specifying OWNER:GROUP values
+  -R, --recursive        operate on files and directories recursively
+
+The following options modify how a hierarchy is traversed when the -R
+option is also specified.  If more than one is specified, only the final
+one takes effect.
+
+  -H                     if a command line argument is a symbolic link
+                         to a directory, traverse it
+  -L                     traverse every symbolic link to a directory
+                         encountered
+  -P                     do not traverse any symbolic links (default)
+
+      --help        display this help and exit
+      --version     output version information and exit
+
+Owner is unchanged if missing.  Group is unchanged if missing, but changed
+to login group if implied by a ':' following a symbolic OWNER.
+OWNER and GROUP may be numeric as well as symbolic.
+
+Examples:
+  chown root /u        Change the owner of /u to "root".
+  chown root:staff /u  Likewise, but also change its group to "staff".
+  chown -hR root /u    Change the owner of /u and subfiles to "root".
+
+GNU coreutils online help: <https://www.gnu.org/software/coreutils/>
+Full documentation <https://www.gnu.org/software/coreutils/chown>
+or available locally via: info '(coreutils) chown invocation'
+#+end_example
+
+
+
+
+
+* Mac
+#+begin_src bash :results output
+launchctl stop com.apple.SafariBookmarksSyncAgent
+#+end_src
+
+** Homebrew                                     :shell:
+https://brew.sh/
+https://docs.brew.sh/
+
+:terminology:
+- formula          : definition built from upstream sources
+- cask             : definition of macOS native applications
+- keg              : installation destination of formula version
+- rack             : directory versioned kegs
+- keg-only         : formula is not symlinked into Homebrew’s prefix
+- cellar           : directory of named racks
+- Caskroom         : directory of named casks
+- external command : brew subcommand
+- tap              : directory of formulae, casks and/or external commands
+- bottle           : pre-built keg poured into the cellar/rack
+:END:
+
+:locations:
+brew --cellar     : formula installation dir
+brew --prefix     : symlinked into here
+brew --caskroom   : installed osx apps
+brew --repository : brew's code
+brew --cache      : downloads location
+:END:
+
+When editing forumla:
+HOMEBREW_NO_INSTALL_FROM_API=1
+
+*** ignoring dependencies
+
+  https://stackoverflow.com/questions/55190888/how-to-prevent-homebrew-from-installing-a-certain-formula-dependency
+
+  get a tree view of dependencies: "brew deps --tree {}"
+  install specific deps
+  brew install --ignore-dependencies formula
+
+  :brew_deps:
+  Usage: brew deps [options] [formula|cask ...]
+  -n, --topological                Sort dependencies in topological order.
+  -1, --direct, --declared, --1    Show only the direct dependencies declared in the formula.
+      --union                      Show the union of dependencies for multiple formula, instead of the intersection.
+      --full-name                  List dependencies by their full name.
+      --include-build              Include :build dependencies for formula.
+      --include-optional           Include :optional dependencies for formula.
+      --include-test               Include :test dependencies for formula (non-recursive).
+      --skip-recommended           Skip :recommended dependencies for formula.
+      --include-requirements       Include requirements in addition to dependencies for formula.
+      --tree                       Show dependencies as a tree. When given multiple formula arguments, show individual trees for each formula.
+      --graph                      Show dependencies as a directed graph.
+      --dot                        Show text-based graph description in DOT format.
+      --annotate                   Mark any build, test, optional, or recommended dependencies as such in the output.
+      --installed                  List dependencies for formulae that are currently installed. If formula is specified, list only its dependencies that are currently installed.
+      --missing                    Show only missing dependencies.
+      --eval-all                   Evaluate all available formulae and casks, whether installed or not, to list their dependencies.
+      --for-each                   Switch into the mode used by the --all option, but only list dependencies for each provided formula, one formula per line. This is used for debugging the --installed/--all display mode.
+      --formula, --formulae        Treat all named arguments as formulae.
+      --cask, --casks              Treat all named arguments as casks.
+  -d, --debug                      Display any debugging information.
+  -q, --quiet                      Make some output more quiet.
+  -v, --verbose                    Make some output more verbose.
+  -h, --help                       Show this message.
+:END:
+
+** Launchd
+https://launchd.info/
+https://krypted.com/mac-security/disable-disk-arbitration/
+
+launchctl stop com.apple.SafariBookmarksSyncAgent
+
+Locations:
+- ~/Library/LaunchAgents
+- /Library/LaunchAgents
+- /Library/LaunchDaemons
+- /System/Library/LaunchAgents
+- /System/Library/LaunchDaemons
+
+** System profiler
+mac os builtin
+
+`-xml`
+`-listDataTypes`
+`-detailLevel` mini/basic/full
+
+`SPFontsDataType` for listing fonts
+
+** Iterm
+https://iterm2.com/
+* Windows
+* Links

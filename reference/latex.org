@@ -14,9 +14,13 @@ sudo fmtutil-sys --all
 
 for fonts install collection-fontsrecommended
 for russian: cyrillic, hyphen-russian, babel-russian, fontspec, collection-langcyrillic
-
-kpsewhich for searching latex path
-https://www.overleaf.com/learn/latex/Articles/An_introduction_to_Kpathsea_and_how_TeX_engines_search_for_files
+**** Specifying a particular repo
+available:
+https://www.ctan.org/mirrors
+#+begin_src bash :results output
+# https://tex.stackexchange.com/questions/701501
+tlmgr option repository {repo}j
+#+end_src
 
 *** texdoc
 https://tex.stackexchange.com/questions/297004/
@@ -24,6 +28,7 @@ tlmgr option docfiles 1
 tlmgr install --reinstall $(tlmgr list --only-installed | sed -E 's/i (.*):.*$/\1/')
 
 *** Installing fonts
+https://latex3.github.io/fontspec/
 https://tug.org/fonts/fontinstall.html#fndb
 
 https://design.tutsplus.com/articles/different-font-file-types-explained-ott-ttf-woff--cms-39047
@@ -49,6 +54,130 @@ remove `fontenc`
 *** Lualatex
 http://www.luatex.org/
 
+#+begin_src latex :results output
+% For using a font:
+% from https://tex.stackexchange.com/questions/103704
+\setmainfont[
+    Path           = /home/john/.local/share/fonts/
+    Extension      = .ttf,
+    Ligatures      = TeX
+]{Embossed Germanica}
+#+end_src
+
+*** kpsewhich
+kpsewhich for searching latex path
+https://www.overleaf.com/learn/latex/Articles/An_introduction_to_Kpathsea_and_how_TeX_engines_search_for_files
+
+http://tug.org/texinfohtml/kpathsea.html#Supported-file-formats
+
+#+begin_src bash :results output
+kpsewhich -help
+#+end_src
+
+#+RESULTS:
+#+begin_example
+Usage: kpsewhich [OPTION]... [FILENAME]...
+
+Standalone path lookup and expansion for the Kpathsea library.
+The default is to look up each FILENAME in turn and report its
+first match (if any) to standard output.
+
+When looking up format (.fmt/.base/.mem) files, it is usually necessary
+to also use -engine, or nothing will be returned; in particular,
+-engine=/ will return matching format files for any engine.
+
+-all                   output all matches, one per line (no effect with pk/gf).
+[-no]-casefold-search  fall back to case-insensitive search if no exact match.
+-cnf-line=STRING       parse STRING as a configuration file line.
+-debug=NUM             set debugging flags.
+-D, -dpi=NUM           use a base resolution of NUM; default 600.
+-engine=STRING         set engine name to STRING.
+-expand-braces=STRING  output variable and brace expansion of STRING.
+-expand-path=STRING    output complete path expansion of STRING.
+-expand-var=STRING     output variable expansion of STRING.
+-format=NAME           use file type NAME (list shown by -help-formats).
+-help                  display this message and exit.
+-help-formats          display information about all supported file formats.
+-interactive           ask for additional filenames to look up.
+[-no]-mktex=FMT        disable/enable mktexFMT generation (FMT=pk/mf/tex/tfm).
+-mode=STRING           set device name for $MAKETEX_MODE to STRING; no default.
+-must-exist            search the disk as well as ls-R if necessary.
+-path=STRING           search in the path STRING.
+-progname=STRING       set program name to STRING.
+-safe-in-name=STRING   check if STRING is ok to open for input.
+-safe-out-name=STRING  check if STRING is ok to open for output.
+-show-path=TYPE        output search path for file type TYPE
+                         (list shown by -help-formats).
+-subdir=STRING         only output matches whose directory ends with STRING.
+-var-brace-value=STRING output brace-expanded value of variable $STRING.
+-var-value=STRING       output variable-expanded value of variable $STRING.
+-version               display version information number and exit.
+
+Email bug reports to tex-k@tug.org.
+Kpathsea home page: https://tug.org/kpathsea/
+#+end_example
+
+#+begin_src bash :results output
+kpsewhich export_template_py.tex
+#+end_src
+
+#+RESULTS:
+: /home/john/github/_templates/tex-config/tex/export_template_py.tex
+
+#+begin_src bash :results output
+kpsewhich ramabhadra.ttf
+#+end_src
+
+#+RESULTS:
+: /usr/share/fonts/truetype/teluguvijayam/ramabhadra.ttf
+
+#+begin_src bash :results output
+kpsewhich -D 2 RulerGold.ttf
+#+end_src
+
+#+RESULTS:
+
+#+begin_src bash :results output
+kpsewhich --show-path=ls-R
+kpsewhich --show-path=tex
+kpsewhich -debug=32 HopeGold.ttf
+#+end_src
+
+**** kpsexpand
+#+begin_src bash :results output
+kpsexpand \$JG_FONTS
+#+end_src
+
+#+RESULTS:
+: /media/john/data/library/assets/fonts/
+
+*** writing packages
+https://www.overleaf.com/learn/latex/Writing_your_own_package
+
+
+*** auctext
+#+begin_src elisp :results output
+;; Use hidden directories for AUCTeX files.
+(setq TeX-auto-local (expand-file-name "auctex/auto" user-cache-dir)
+      TeX-style-local(expand-file-name "auctex/style" user-cache-dir)
+      )
+#+end_src
+
+#+RESULTS:
+
+
+* Specific Constructs
+
+** Proofs
+
+** Proof Trees
+
+** Pseudo Code
+see algorithm2e
+
+** Event Chains (Instal)
+
+** Gantt Charts (Instal)
 
 * Links
 https://www.overleaf.com/learn/latex/TikZ_package

@@ -32,6 +32,8 @@
 
 
 * Git Cliff
+https://git-cliff.org/docs/
+installed in *cargo*
 
 * Misc
 https://stackoverflow.com/questions/45272492
@@ -732,13 +734,58 @@ false--prevents unannotated tags to be pushed.
 * pre-commit
 https://pre-commit.com/
 
-pre-commit install --install-hooks -t commit-msg
+#+begin_src bash :results output
+pre-commit --help
+#+end_src
 
-* Patterns
-** Release tag and changelog
+#+RESULTS:
+#+begin_example
+usage: pre-commit [-h] [-V]
+                  {autoupdate,clean,gc,init-templatedir,install,install-hooks,migrate-config,run,sample-config,try-repo,uninstall,validate-config,validate-manifest,help,hook-impl}
+                  ...
+
+positional arguments:
+  {autoupdate,clean,gc,init-templatedir,install,install-hooks,migrate-config,run,sample-config,try-repo,uninstall,validate-config,validate-manifest,help,hook-impl}
+    autoupdate          Auto-update pre-commit config to the latest repos'
+                        versions.
+    clean               Clean out pre-commit files.
+    gc                  Clean unused cached repos.
+    init-templatedir    Install hook script in a directory intended for use
+                        with `git config init.templateDir`.
+    install             Install the pre-commit script.
+    install-hooks       Install hook environments for all environments in the
+                        config file. You may find `pre-commit install
+                        --install-hooks` more useful.
+    migrate-config      Migrate list configuration to new map configuration.
+    run                 Run hooks.
+    sample-config       Produce a sample .pre-commit-config.yaml file
+    try-repo            Try the hooks in a repository, useful for developing
+                        new hooks.
+    uninstall           Uninstall the pre-commit script.
+    validate-config     Validate .pre-commit-config.yaml files
+    validate-manifest   Validate .pre-commit-hooks.yaml files
+    help                Show help for a specific command.
+
+options:
+  -h, --help            show this help message and exit
+  -V, --version         show program's version number and exit
+#+end_example
+
+
+#+begin_src bash :results output
+pre-commit install --install-hooks -t commit-msg
+#+end_src
+
+
+* Protocols
+** Release tag and changelog: v1
+0) on branch main:
 1) raise version with bumpver (tag=true, commit=true)
 2) run git cliff
 3) git add the new changelog
 4) git commit --ammend --no-edit the staged changelog
 
 will be in doot as doot version::bump --raise={} with cleanup
+
+running cliff *after* bump ensures all changes are correctly placed in the newest version
+* Git Terms

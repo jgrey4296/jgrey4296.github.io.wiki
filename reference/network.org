@@ -17,6 +17,25 @@ https://support.mozilla.org/en-US/kb/keyboard-shortcuts-perform-firefox-tasks-qu
 
 https://www.selenium.dev/documentation/
 https://developer.mozilla.org/en-US/docs/Web/WebDriver/Capabilities/firefoxOptions
+*** Profiles
+see firefox->help->more troubleshooting information
+*** Context Menu Override
+from https://support.mozilla.org/en-US/questions/1444201
+
+Add this to profiles/chrome/userChrome.css:
+#+begin_src css :results output
+#context-navigation,
+#context-navigation > menuitem,
+#context-sep-navigation {
+  display: flex;
+}
+#context-stop[disabled="true"] {
+  display: none;
+}
+#context-reload:has(+ #context-stop:not([disabled])) {
+  display: none;
+}
+#+end_src
 
 ** Tor
 https://justhackerthings.com/post/using-tor-from-the-command-line/
