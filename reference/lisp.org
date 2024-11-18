@@ -138,6 +138,13 @@ https://github.com/realgud/realgud
 https://github.com/emacs-straight/seq
 ** transient
 https://github.com/magit/transient
+** elpaca
+https://github.com/progfolio/elpaca
+** polymode
+https://polymode.github.io/
+https://github.com/polymode/polymode
+https://gitlab.com/mavit/poly-ansible
+https://github.com/polymode/poly-rst
 * Links
 http://ergoemacs.org
 http://www.masteringemacs.org/articles/2010/11/01/running-shells-in-emacs-overview/

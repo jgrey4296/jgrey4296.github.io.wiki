@@ -1,6 +1,4 @@
-#+title: Document Manipulation: Epub and Pdf
-#+STARTUP: reference
-https://www.overleaf.com/learn/latex/An_introduction_to_tagged_PDF_files%3A_internals_and_the_challenges_of_accessibility
+#+TITLE: Pdfs
 
 * Pdf Tools
 ** exiftool
@@ -580,71 +578,6 @@ AUTHOR
 10.01.2                          27 March 2023                           GS(1)
 #+end_example
 
-* Epub Tools
-** calibre ebook-meta
-https://manual.calibre-ebook.com/generated/en/ebook-meta.html
-
-* Image Tools
-** ffmpeg
-https://ffmpeg.org/
-
-#+NAME: ffmpeg
-#+begin_src bash :results output
-ffmpeg --help
-#+end_src
-
-#+RESULTS: ffmpeg
-
-:reference:
-
-:END:
-
-#+NAME: example ffmpeg
-#+begin_src python :results output
-# convert wav to mp3:
-ffmpeg -i input.wav -vn -ar 44100 -ac 2 -b:a 192k output.mp3
-#+end_src
-
--i : set input
--vn : no video
--ar : audio rate
--ac : audio channels
--b:a : bitrate
-
-from https://superuser.com/questions/384073
-#+begin_src bash
-# ffmpeg -i <INPUT FILE> -ss 10 -f image2 -r 25 <OUTPUT FILE>
-#+end_src
-
--i <INPUT FILE> Specifies the input file. E.g. movie.mp4.
--ss <TIME> Specifies time position in seconds. "hh:mm:ss[.xxx]" is also supported.
--f image2 Force/Set format.
--r 25 Set frame rate (in Hz. Can either be a fraction or a number, default = 25).
-<OUTPUT FILE> Set output file. E.g. image1.jpg.
-
-https://stackoverflow.com/questions/10957412
-
-** imagemagick
-https://imagemagick.org/script/command-line-tools.php
-
-:reference:
-animate   :: animate images when in x11
-compare   :: differences between images
-composite :: overlap images
-conjure   :: scripting language interpreter
-convert   :: between different formats
-display   :: display image when in x11
-identify  :: get format data
-import    :: screenshot x11
-mogrify   :: destructively modify
-montage   :: combine without overlapping
-stream    :: pixels at a time
-:END:
-
-** tesseract
-https://tesseract-ocr.github.io/tessdoc/Command-Line-Usage.html
-
-* Topics
 ** images to pdf
 #+NAME: image to pdf generation
 #+begin_src bash :results value
@@ -653,3 +586,5 @@ mogrify -orient bottom-left ?
 img2pdf --output `?`.pdf --pagesize A4 --auto-orient ?
 pdftk * cat output diagrams.pdf
 #+end_src
+* Links
+https://www.overleaf.com/learn/latex/An_introduction_to_tagged_PDF_files%3A_internals_and_the_challenges_of_accessibility

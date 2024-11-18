@@ -28,6 +28,15 @@ dpkg -L emacs
 : /usr/share/doc/emacs
 : /usr/share/doc/emacs/changelog.Debian.gz
 : /usr/share/doc/emacs/copyright
+** Flatpak
+https://flathub.org/setup/Ubuntu
+https://docs.flatpak.org/en/latest/
+
+#+begin_src bash :results output
+flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+#+end_src
+
+
 
 ** Bluetooth wake
 https://askubuntu.com/questions/239590/how-do-i-wake-from-sleep-using-a-bluetooth-keyboard
@@ -37,6 +46,8 @@ $MANPAGER
 $PAGER
 $MANLESS
 ** Firewall
+https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-ufw-on-ubuntu
+
 #+begin_src bash :results output
 ufw --help
 #+end_src
@@ -91,7 +102,6 @@ $HOME
 $HOME/_cache_  : sdkman, sdkmanager, mamba, mail...
 $HOME/.config : settings, symlink to this repo, secrets for encrypted stuff
 $HOME/.local  : things better installed manually. texlive, javamo, jason, mamba, opa
-
 
 ** Networking
 
@@ -503,36 +513,37 @@ hostnamectl
 #+RESULTS:
 #+begin_example
 Distributor ID:	Ubuntu
-Description:	Ubuntu 23.10
-Release:	23.10
-Codename:	mantic
+Description:	Ubuntu 24.04.1 LTS
+Release:	24.04
+Codename:	noble
 ---
-PRETTY_NAME="Ubuntu 23.10"
+PRETTY_NAME="Ubuntu 24.04.1 LTS"
 NAME="Ubuntu"
-VERSION_ID="23.10"
-VERSION="23.10 (Mantic Minotaur)"
-VERSION_CODENAME=mantic
+VERSION_ID="24.04"
+VERSION="24.04.1 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
 ID=ubuntu
 ID_LIKE=debian
 HOME_URL="https://www.ubuntu.com/"
 SUPPORT_URL="https://help.ubuntu.com/"
 BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
 PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
-UBUNTU_CODENAME=mantic
+UBUNTU_CODENAME=noble
 LOGO=ubuntu-logo
 ---
  Static hostname: john-UM700
        Icon name: computer-desktop
          Chassis: desktop 🖥️
       Machine ID: bd2fa19257544db1be82cb2126fd7244
-         Boot ID: 61d12fd88f744554942b0213d3258393
-Operating System: Ubuntu 23.10
-          Kernel: Linux 6.5.0-44-generic
+         Boot ID: f9f9566f389e4fe7b4eb6e7e6046de13
+Operating System: Ubuntu 24.04.1 LTS
+          Kernel: Linux 6.8.0-45-generic
     Architecture: x86-64
  Hardware Vendor: BESSTAR TECH LIMITED
   Hardware Model: UM700
 Firmware Version: 5.14
    Firmware Date: Wed 2022-11-30
+    Firmware Age: 1y 10month 1w 4d
 #+end_example
 
 ** Groups
@@ -666,9 +677,8 @@ Full documentation <https://www.gnu.org/software/coreutils/chown>
 or available locally via: info '(coreutils) chown invocation'
 #+end_example
 
-
-
-
+** sandboxing
+https://containertoolbx.org/
 
 * Mac
 #+begin_src bash :results output

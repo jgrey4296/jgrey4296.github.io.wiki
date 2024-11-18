@@ -47,7 +47,6 @@ logging.info("Found %s files in %s", len(all_files), args.target)
 print(all_files)
 #+end_src
 
-
 ** GDB
 https://www.sourceware.org/gdb/
 https://blog.logrocket.com/debugging-rust-apps-with-gdb/
@@ -56,17 +55,227 @@ https://getdocs.org/Gdb/docs/latest/gdb/Rust
 https://tigercosmos.xyz/post/2020/09/system/debug-gdb/
 https://os.phil-opp.com/set-up-gdb/
 
--    Linespecs (see Specify Location) are never relative to the current crate. Instead, they act as if there were a global namespace of crates, somewhat similar to the way extern crate behaves. That is, if GDB is stopped at a breakpoint in a function in crate ‘A’, module ‘B’, then break B::f will attempt to set a breakpoint in a function named ‘f’ in a crate named ‘B’. As a consequence of this approach, linespecs also cannot refer to items using ‘self::’ or ‘super::’.
- -   Because GDB implements Rust name-lookup semantics in expressions, it will sometimes prepend the current crate to a name. For example, if GDB is stopped at a breakpoint in the crate ‘K’, then print ::x::y will try to find the symbol ‘K::x::y’. However, since it is useful to be able to refer to other crates when debugging, GDB provides the extern extension to circumvent this. To use the extension, just put extern before a path expression to refer to the otherwise unavailable “global” scope. In the above example, if you wanted to refer to the symbol ‘y’ in the crate ‘x’, you would use print extern x::y.
+-  Linespecs (see Specify Location) are never relative to the current crate. Instead, they act as if there were a global namespace of crates, somewhat similar to the way extern crate behaves. That is, if GDB is stopped at a breakpoint in a function in crate ‘A’, module ‘B’, then break B::f will attempt to set a breakpoint in a function named ‘f’ in a crate named ‘B’. As a consequence of this approach, linespecs also cannot refer to items using ‘self::’ or ‘super::’.
+-  Because GDB implements Rust name-lookup semantics in expressions, it will sometimes prepend the current crate to a name. For example, if GDB is stopped at a breakpoint in the crate ‘K’, then print ::x::y will try to find the symbol ‘K::x::y’. However, since it is useful to be able to refer to other crates when debugging, GDB provides the extern extension to circumvent this. To use the extension, just put extern before a path expression to refer to the otherwise unavailable “global” scope. In the above example, if you wanted to refer to the symbol ‘y’ in the crate ‘x’, you would use print extern x::y.
 -  The Rust expression evaluator does not support “statement-like” expressions such as if or match, or lambda expressions.
--   Tuple expressions are not implemented.
--   The Rust expression evaluator does not currently implement the Drop trait. Objects that may be created by the evaluator will never be destroyed.
--   GDB does not implement type inference for generics. In order to call generic functions or otherwise refer to generic items, you will have to specify the type parameters manually.
+-  Tuple expressions are not implemented.
+-  The Rust expression evaluator does not currently implement the Drop trait. Objects that may be created by the evaluator will never be destroyed.
+-  GDB does not implement type inference for generics. In order to call generic functions or otherwise refer to generic items, you will have to specify the type parameters manually.
 -  GDB currently uses the C++ demangler for Rust. In most cases this does not cause any problems. However, in an expression context, completing a generic function name will give syntactically invalid results. This happens because Rust requires the ‘::’ operator between the function name and its generic arguments. For example, GDB might provide a completion like crate::f<u32>, where the parser would require crate::f::<u32>.
 -  As of this writing, the Rust compiler (version 1.8) has a few holes in the debugging information it generates. These holes prevent certain features from being implemented by GDB: Method calls cannot be made via traits. Operator overloading is not implemented. When debugging in a monomorphized function, you cannot use the generic type names. The type Self is not available. use statements are not available, so some names may not be available in the crate.
 https://kb.iu.edu/d/aqsy
+
+*** cli
+#+begin_src bash :results output
+gdb --help
+#+end_src
+
+#+RESULTS:
+#+begin_example
+This is the GNU debugger.  Usage:
+
+    gdb [options] [executable-file [core-file or process-id]]
+    gdb [options] --args executable-file [inferior-arguments ...]
+
+Selection of debuggee and its files:
+
+  --args             Arguments after executable-file are passed to inferior.
+  --core=COREFILE    Analyze the core dump COREFILE.
+  --exec=EXECFILE    Use EXECFILE as the executable.
+  --pid=PID          Attach to running process PID.
+  --directory=DIR    Search for source files in DIR.
+  --se=FILE          Use FILE as symbol file and executable file.
+  --symbols=SYMFILE  Read symbols from SYMFILE.
+  --readnow          Fully read symbol files on first access.
+  --readnever        Do not read symbol files.
+  --write            Set writing into executable and core files.
+
+Initial commands and command files:
+
+  --command=FILE, -x Execute GDB commands from FILE.
+  --init-command=FILE, -ix
+		     Like -x but execute commands before loading inferior.
+  --eval-command=COMMAND, -ex
+		     Execute a single GDB command.
+		     May be used multiple times and in conjunction
+		     with --command.
+  --init-eval-command=COMMAND, -iex
+		     Like -ex but before loading inferior.
+  --nh               Do not read ~/.gdbinit.
+  --nx               Do not read any .gdbinit files in any directory.
+
+Output and user interface control:
+
+  --fullname         Output information used by emacs-GDB interface.
+  --interpreter=INTERP
+		     Select a specific interpreter / user interface.
+  --tty=TTY          Use TTY for input/output by the program being debugged.
+  -w                 Use the GUI interface.
+  --nw               Do not use the GUI interface.
+  --tui              Use a terminal user interface.
+  -q, --quiet, --silent
+		     Do not print version number on startup.
+
+Operating modes:
+
+  --batch            Exit after processing options.
+  --batch-silent     Like --batch, but suppress all gdb stdout output.
+  --return-child-result
+		     GDB exit code will be the child's exit code.
+  --configuration    Print details about GDB configuration and then exit.
+  --help             Print this message and then exit.
+  --version          Print version information and then exit.
+
+Remote debugging options:
+
+  -b BAUDRATE        Set serial port baud rate used for remote debugging.
+  -l TIMEOUT         Set timeout in seconds for remote debugging.
+
+Other options:
+
+  --cd=DIR           Change current directory to DIR.
+  --data-directory=DIR, -D
+		     Set GDB's data-directory to DIR.
+
+At startup, GDB reads the following early init files and executes their
+commands:
+   None found.
+
+At startup, GDB reads the following init files and executes their commands:
+   ,* system-wide init files: /etc/gdb/gdbinit
+   ,* user-specific init file: /home/john/.config/gdb/gdbinit
+
+For more information, type "help" from within GDB, or consult the
+GDB manual (available as on-line info or a printed manual).
+
+Report bugs to <https://www.gnu.org/software/gdb/bugs/>.
+
+You can ask GDB-related questions on the GDB users mailing list
+(gdb@sourceware.org) or on GDB's IRC channel (#gdb on Libera.Chat).
+#+end_example
+
 ** LLDB
 https://lldb.llvm.org/
+
+#+begin_src bash :results output
+lldb --help
+#+end_src
+
+#+RESULTS:
+#+begin_example
+OVERVIEW: LLDB
+
+USAGE: lldb [options]
+
+ATTACHING:
+  --attach-name <name> Tells the debugger to attach to a process with the given name.
+  --attach-pid <pid>   Tells the debugger to attach to a process with the given pid.
+  -n <value>           Alias for --attach-name
+  -p <value>           Alias for --attach-pid
+  --wait-for           Tells the debugger to wait for a process with the given pid or name to launch before attaching.
+  -w                   Alias for --wait-for
+
+COMMANDS:
+  --batch              Tells the debugger to run the commands from -s, -S, -o & -O, and then quit.
+  -b                   Alias for --batch
+  -K <value>           Alias for --source-on-crash
+  -k <value>           Alias for --one-line-on-crash
+  --local-lldbinit     Allow the debugger to parse the .lldbinit files in the current working directory, unless --no-lldbinit is passed.
+  --no-lldbinit        Do not automatically parse any '.lldbinit' files.
+  --one-line-before-file <command>
+                       Tells the debugger to execute this one-line lldb command before any file provided on the command line has been loaded.
+  --one-line-on-crash <command>
+                       When in batch mode, tells the debugger to run this one-line lldb command if the target crashes.
+  --one-line <command> Tells the debugger to execute this one-line lldb command after any file provided on the command line has been loaded.
+  -O <value>           Alias for --one-line-before-file
+  -o <value>           Alias for --one-line
+  -Q                   Alias for --source-quietly
+  --source-before-file <file>
+                       Tells the debugger to read in and execute the lldb commands in the given file, before any file has been loaded.
+  --source-on-crash <file>
+                       When in batch mode, tells the debugger to source this file of lldb commands if the target crashes.
+  --source-quietly     Tells the debugger not to echo commands while sourcing files or one-line commands provided on the command line.
+  --source <file>      Tells the debugger to read in and execute the lldb commands in the given file, after any file has been loaded.
+  -S <value>           Alias for --source-before-file
+  -s <value>           Alias for --source
+  -x                   Alias for --no-lldbinit
+
+OPTIONS:
+  --arch <architecture> Tells the debugger to use the specified architecture when starting and running the program.
+  -a <value>            Alias for --arch
+  --core <filename>     Tells the debugger to use the full path to <filename> as the core file.
+  -c <value>            Alias for --core
+  --debug               Tells the debugger to print out extra information for debugging itself.
+  -d                    Alias for --debug
+  --editor              Tells the debugger to open source files using the host's "external editor" mechanism.
+  -e                    Alias for --editor
+  --file <filename>     Tells the debugger to use the file <filename> as the program to be debugged.
+  -f <value>            Alias for --file
+  --help                Prints out the usage information for the LLDB debugger.
+  -h                    Alias for --help
+  --no-use-colors       Do not use colors.
+  --version             Prints out the current version number of the LLDB debugger.
+  -v                    Alias for --version
+  -X                    Alias for --no-use-color
+
+REPL:
+  -r=<flags>     Alias for --repl=<flags>
+  --repl-language <language>
+                 Chooses the language for the REPL.
+  --repl=<flags> Runs lldb in REPL mode with a stub process with the given flags.
+  --repl         Runs lldb in REPL mode with a stub process.
+  -R <value>     Alias for --repl-language
+  -r             Alias for --repl
+
+SCRIPTING:
+  -l <value>    Alias for --script-language
+  --print-script-interpreter-info
+                Prints out a json dictionary with information about the scripting language interpreter.
+  --python-path Prints out the path to the lldb.py file for this version of lldb.
+  -P            Alias for --python-path
+  --script-language <language>
+                Tells the debugger to use the specified scripting language for user-defined scripts.
+
+EXAMPLES:
+  The debugger can be started in several modes.
+
+  Passing an executable as a positional argument prepares lldb to debug the
+  given executable. To disambiguate between arguments passed to lldb and
+  arguments passed to the debugged executable, arguments starting with a - must
+  be passed after --.
+
+    lldb --arch x86_64 /path/to/program program argument -- --arch armv7
+
+  For convenience, passing the executable after -- is also supported.
+
+    lldb --arch x86_64 -- /path/to/program program argument --arch armv7
+
+  Passing one of the attach options causes lldb to immediately attach to the
+  given process.
+
+    lldb -p <pid>
+    lldb -n <process-name>
+
+  Passing --repl starts lldb in REPL mode.
+
+    lldb -r
+
+  Passing --core causes lldb to debug the core file.
+
+    lldb -c /path/to/core
+
+  Command options can be combined with these modes and cause lldb to run the
+  specified commands before or after events, like loading the file or crashing,
+  in the order provided on the command line.
+
+    lldb -O 'settings set stop-disassembly-count 20' -o 'run' -o 'bt'
+    lldb -S /source/before/file -s /source/after/file
+    lldb -K /source/before/crash -k /source/after/crash
+
+  Note: In REPL mode no file is loaded, so commands specified to run after
+  loading the file (via -o or -s) will be ignored.
+#+end_example
+
 ** RealGUD
 https://github.com/realgud/realgud/
 * Links

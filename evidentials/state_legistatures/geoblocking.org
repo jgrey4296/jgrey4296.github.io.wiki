@@ -67,6 +67,7 @@ https://www.legislature.ms.gov/
 https://en.wikipedia.org/wiki/missouri
 https://web.archive.org/web/20240611101225/https://house.mo.gov/Bill.aspx?bill=HB126&year=2019&code=R
 https://house.mo.gov/
+https://www.sos.mo.gov
 ** montana
 https://en.wikipedia.org/wiki/montana
 ** nebraska                                      :blocks:

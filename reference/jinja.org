@@ -1,0 +1,301 @@
+#+TITLE: Jinja
+
+* Main
+https://jinja.palletsprojects.com/en/stable/templates/
+https://jinja.palletsprojects.com/
+
+* Syntax
+#+begin_src jinja
+{# Comments #}
+{% Statements %}
+{{ Expressions }}
+{{ foo.bar }}
+{{ foo['bar'] }}
+
+# Escaping:
+{{ '{{' }}
+
+# Clean all spaces and newlines preceding first char:
+{% raw -%}
+
+# Html Escaping:
+{{ user.name | e }}
+# Protect from auto escape:
+{{ user.name | safe }}
+#+end_src
+
+** Whitespace
+Single trailing newlines are stripped
+Multiple newlines are kept
+
+** Statements
+#+begin_src web
+# assign the content to 'navigation'
+{% set navigation %}
+   stuff
+   otherstuff
+{% endset %}
+
+{{ navigation }}
+#+end_src
+
+*** Control Structures
+#+begin_src web
+{% for x in y %}
+    {{ loop.first }}  # bool : true if first iteration
+    {{ loop.index }}  # int
+    {{ loop.length }} # int
+    {{ loop.cycle('odd', 'even') }} #
+    {{ loop.last  }}  # bool : true if last iteration
+{% else %}
+    # Default
+{% endfor %}
+#+end_src
+
+#+begin_src web
+{% if True  %}
+    # something
+{% elif False %}
+    # another
+{% else %}
+    # last option
+{% endif %}
+#+end_src
+
+#+begin_src web
+{% macro example(name, type='text') -%}
+    {{varargs}} {{kwargs}} {{caller}}
+    {{name}} {{arguments}} {{catch_kwargs}} {{catch_varargs}}
+    <input type="{{type}}" name="{{name}}" />
+{%- endmacro %}
+
+# Call with:
+{{ example('test') }}
+# or:
+{% call example('test') %}
+   Internal Call block is accessed in the macro as the 'caller' var
+{% endcall %}
+#+end_src
+
+#+begin_src web
+# Passed current context:
+{% include 'header.html' %}
+# Does not pass current context
+{% import 'forms.html' as forms %}
+#+end_src
+
+#+begin_src web
+{% filter upper  %}
+    This will become uppercase.
+{% endfilter %}
+#+end_src
+
+** Expressions
+#+begin_src web
+# Literals
+"Some Text"
+42
+['list', 'of', 'objects']
+('tuples', 'of', 42)
+{'dict': 42}
+#+end_src
+
+#+begin_src web
+# Lowercase:
+true
+false
+none
+#+end_src
+
+#+begin_src web
+# Math:
+2 + 3
+5 - 2
+5 * 2
+2 ** 3
+# Float div:
+10 / 3
+# Int div:
+10 // 2
+% Remainder:
+11 % 4
+#+end_src
+
+#+begin_src web
+# Comparisons
+==
+!=
+>
+=
+<
+<=
+
+and
+or
+not
+(expr)
+is
+in
+
+#+end_src
+
+#+begin_src web
+# Convert to str and concat:
+{{ "Hello " ~ name ~ "! : " ~ 22 }}
+#+end_src
+
+#+begin_src web
+# Python methods:
+{{ page.title.capitalize() }}
+#+end_src
+
+** Filters
+[[https://jinja.palletsprojects.com/en/stable/templates/#list-of-builtin-filters][Filters]]
+
+Applied using "|":
+- upper
+- abs
+- attr
+- batch
+- capitalize
+- center
+- default
+- dictsort
+- escape
+- filesizeformat
+- first
+- float
+- forceescape
+- format
+- groupby
+- indent
+- int
+- items
+- join
+- last
+- length
+- list
+- lower
+- map
+- pprint
+- random
+- reject
+- rejectattr
+- replace
+- reverse
+- round
+- safe
+- select
+- selectattr
+- slice
+- sort
+- string
+- striptags
+- sum
+- title
+- tojson
+- trim
+- truncate
+- unique
+- upper
+- urlencode
+- urlize
+- worcount
+- wordwrap
+- xmlattr
+
+** Tests
+[[https://jinja.palletsprojects.com/en/stable/templates/#list-of-builtin-tests][Tests]]
+
+- boolean
+- callable
+- defined
+- divisibleby
+- eq
+- escaped
+- even
+- false
+- filter
+- float
+- ge
+- gt
+- in
+- integer
+- iterable
+- le
+- lower
+- lt
+- mapping
+- ne
+- none
+- number
+- odd
+- sameas
+- sequence
+- string
+- true
+- undefined
+- upper
+
+** Global Functions
+[[https://jinja.palletsprojects.com/en/stable/templates/#list-of-global-functions][Global Functions]]
+
+- range([start, ] stop[, step])
+- lipsum(n=5, html=True, min=20, max=100)
+- dict(**items)
+- cycler(*items)
+- joiner(sep=', ')
+- namespace(...)
+
+** Inheritance
+
+#+begin_src web
+{% extends 'base.html' %}
+
+# Mark a block as required:
+{% block important required %}{% endblock %}
+
+# Override declared blocks:
+{% block title %}
+override content
+{% endblock %}
+
+# Call the default definition
+{% block head %}
+{{ super() }}
+override content
+# End the block explicitly
+{% endblock head %}
+#+end_src
+
+
+* Extensions
+[[https://jinja.palletsprojects.com/en/stable/templates/#extensions][Extensions]]
+
+#+begin_src web
+# Add extensions after creation time:
+{{ jinja_env.add_extension('jinja2.ext.debug') }}
+#+end_src
+
+** i18n - Translation
+[[https://jinja.palletsprojects.com/en/stable/extensions/#i18n-extension][i18n]]
+
+** Debug
+[[https://jinja.palletsprojects.com/en/stable/extensions/#debug-extension][Debug]]
+
+#+begin_src web
+# Dump current context, filters, tests
+{% debug %}
+#+end_src
+
+
+** With
+#+begin_src web
+{% with %}
+    {% set foo = 42 %}
+    {{ foo }}
+{% endwith %}
+Foo isn't available here
+#+end_src
+
+* Links

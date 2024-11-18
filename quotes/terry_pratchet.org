@@ -1,4 +1,5 @@
 #+TITLE: Terry Pratchett
+https://en.m.wikiquote.org/wiki/Discworld
 
 * Collecting books
 #+begin_quote Good Omens

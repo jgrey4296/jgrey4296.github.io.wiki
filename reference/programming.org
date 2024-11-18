@@ -1228,6 +1228,9 @@ https://python-poetry.org/docs/master/
 *** Scons                                         :python:
 https://scons.org/doc/production/HTML/scons-user.html
 
+*** uv
+https://docs.astral.sh/uv/
+
 ** Ruby
 *** RubyGems                                      :ruby:
 https://guides.rubygems.org/

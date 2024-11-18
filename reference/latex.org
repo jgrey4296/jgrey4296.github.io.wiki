@@ -166,6 +166,11 @@ https://www.overleaf.com/learn/latex/Writing_your_own_package
 #+RESULTS:
 
 
+*** fancy titles
+package: fncychap
+
+https://latex-tutorial.com/fancy-chapters-latex/
+
 * Specific Constructs
 
 ** Proofs
@@ -178,6 +183,32 @@ see algorithm2e
 ** Event Chains (Instal)
 
 ** Gantt Charts (Instal)
+
+** Silencing Warnings
+https://mirror.ox.ac.uk/sites/ctan.org/macros/latex/contrib/silence/silence-doc.pdf
+https://tex.stackexchange.com/questions/50830/do-i-have-to-care-about-bad-boxes/50850#50850
+
+#+begin_src latex :results output
+\hfuzz=5pt % silences overfull hboxes up to 5pts
+\hbadness=100000 % silences underfull hbox warnings
+#+end_src
+
+
+package silence
+#+begin_src latex :results output
+\usepackage{silence}
+\WarningFilter[pdftoc]{hyperref}{Token not allowed in a PDF string}
+\WarningsOff*
+\ErrorsOff*
+#+end_src
+
+#+RESULTS:
+: \usepackage{silence}
+: \WarningFilter[pdftoc]{hyperref}{Token not allowed in a PDF string}
+: \WarningsOff*
+: \ErrorsOff*
+
+
 
 * Links
 https://www.overleaf.com/learn/latex/TikZ_package

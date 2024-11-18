@@ -1,0 +1,556 @@
+#+TITLE: Sphinx / RST
+#+STARTUP: reference
+https://cerodell.github.io/sphinx-quickstart-guide/build/html/index.html
+
+* RST Syntax
+indentation: relative, consistent.
+roles: inline
+directives: block level
+
+#+NAME: Literals
+#+begin_src rst
+.. _reference:
+
+ Some *italic* and **bold** text
+`interpreted text`
+``inline literal as monospace``
+reference_ and `phrase reference`_ and anonRef__ (two underscores) and  _`internal reference`.
+
+|substitution reference|
+footnote [1]_.
+citation [CIT2002]_.
+https:://docutils.sourceforge.io
+
+-------
+
+.. [1] The footnote text.
+
+.. |substitution reference| will be replaced with this text.
+
+#+end_src
+
+#+name: delimiters
+#+begin_src rst
+inline delimters: * ` | _
+escape: \* etc
+
+A horizontal bar:
+
+--------
+
+literal block ::
+
+    Nulla facilisis, risus a rhoncus fermentum, tellus tellus lacinia purus,
+    et dictum nunc justo sit amet elit.
+
+and also::
+
+> Fusce commodo.
+> Nullam rutrum.  Donec pretium posuere tellus.
+#+end_src
+
+#+name: lists
+#+begin_src rst
+Bullet Lists: (requires blank line below)
+
+- blah
+- bloo
+
+- blee
+  continued text must be aligned
+
+Enumerated Lists:
+
+1. blah
+2. bloo
+
+3. blee
+#. auto-enumerated.
+
+Definition Lists:
+
+what
+   some definiton text.
+
+how
+   another definition.
+
+Field Lists:
+
+:Authors:
+   bob
+   bill
+
+:Version:
+  1.0
+
+#+end_src
+
+#+name: tables
+#+begin_src rst
+|---+-------+------+-----+------|
+| A | table | like | org | mode |
+|---+-------+------+-----+------|
+| 1 |     2 |    3 |   4 |    5 |
+|---+-------+------+-----+------|
+#+end_src
+
+#+name: directives
+#+begin_src rst
+.. WORD :: General form
+
+.. image :: images/ball1.gif
+#+end_src
+
+** [[https://docutils.sourceforge.io/docs/ref/rst/directives.html][RST Directives]]
+".. blockname :: "
+
+:General:
+- Admonitions: attention, caution, danger, error, hint, important, note, time, warning
+- image
+- figure
+- date
+- target-notes
+- include
+- raw
+- meta
+- title
+:END:
+
+:body:
+- topic
+- sidebar
+- line-block
+- parsed-literal
+- code
+- math
+- rubric
+- epigraph
+- highlights
+- pull-quote
+- compound
+- container
+:END:
+
+:tables:
+- table
+- csv-table
+- list-table
+:END:
+
+:document:
+- contents
+- sectnum
+- header
+- footer
+:END:
+
+** [[https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html][Sphinx Directives]]
+
+:file-wide-metadata:
+field list at top of file is added to environment as metadata
+:END:
+
+:meta:
+- toctree
+- sectionauthor
+- codeauthor
+- index
+- only
+:END:
+
+:paragraph-level:
+- admonitions: attention, caution, danger, error, hint, important, note, tip, warning, admonition, seealso
+- version changes: versionadded, versionchanged, deprecated, versionremoved
+:END:
+
+:presentation:
+- rubric
+- hlist
+- code-block
+- sourcecode
+- code
+- literal
+- literalinclude
+- highlight
+- glossary (:sorted:)
+- math
+- productionlist
+
+:END:
+
+*** toctree
+:args:
+- :class:
+- :name:
+- :caption:
+- :numbered:
+- :titlesonly:
+- :glob:
+- :reversed:
+- :hidden:
+- :includehidden:
+:END:
+
+*** code
+:args:
+- :linenos:
+- :lineno-start:
+- :emphasize-lines:
+- :force:
+- :captionpostion:
+- :name:
+- :class:
+- :dedent:
+:END:
+
+*** index
+#+begin_src rst
+.. index::
+   single: entryname; subname
+   pair: first; second
+   triple: first; second; third
+   see: from; to
+   seealso: from; to
+
+.. index:: ! main
+
+Also a paragraph level :index:`refence`.
+#+end_src
+
+*** productionlist
+
+#+begin_src rst
+.. productionlist::
+   try_stmt: try1_stmt | try2_stmt
+   try1_stmt: "try" ":" `suite`
+            : ("except" [`expression` ["," `target`]] ":" `suite`)+
+            : ["else" ":" `suite`]
+            : ["finally" ":" `suite`]
+   try2_stmt: "try" ":" `suite`
+            : "finally" ":" `suite`
+#+end_src
+
+** unicode
+#+begin_src rst
+Copyright |copy| 2020
+
+.. |copy| unicode:: 0xA9 .. copyright sign
+#+end_src
+
+* Sphinx CLI
+#+begin_src bash :results output
+sphinx-build --help
+#+end_src
+
+#+RESULTS:
+#+begin_example
+usage: sphinx-build [OPTIONS] SOURCEDIR OUTPUTDIR [FILENAMES...]
+
+Generate documentation from source files. sphinx-build generates documentation
+from the files in SOURCEDIR and places it in OUTPUTDIR. It looks for 'conf.py'
+in SOURCEDIR for the configuration settings. The 'sphinx-quickstart' tool may
+be used to generate template files, including 'conf.py' sphinx-build can
+create documentation in different formats. A format is selected by specifying
+the builder name on the command line; it defaults to HTML. Builders can also
+perform other tasks related to documentation processing. By default,
+everything that is outdated is built. Output only for selected files can be
+built by specifying individual filenames.
+
+positional arguments:
+  sourcedir         path to documentation source files
+  outputdir         path to output directory
+  filenames         a list of specific files to rebuild. Ignored if -a is
+                    specified
+
+options:
+  -h, --help        show this help message and exit
+  --version         show program's version number and exit
+
+general options:
+  -b BUILDER        builder to use (default: html)
+  -a                write all files (default: only write new and changed
+                    files)
+  -E                don't use a saved environment, always read all files
+  -d PATH           path for the cached environment and doctree files
+                    (default: OUTPUTDIR/.doctrees)
+  -j N, --jobs N    build in parallel with N processes where possible (special
+                    value "auto" will set N to cpu-count)
+
+build configuration options:
+  -c PATH           path where configuration file (conf.py) is located
+                    (default: same as SOURCEDIR)
+  -C                use no config file at all, only -D options
+  -D setting=value  override a setting in configuration file
+  -A name=value     pass a value into HTML templates
+  -t TAG            define tag: include "only" blocks with TAG
+  -n                nit-picky mode, warn about all missing references
+
+console output options:
+  -v                increase verbosity (can be repeated)
+  -q                no output on stdout, just warnings on stderr
+  -Q                no output at all, not even warnings
+  --color           do emit colored output (default: auto-detect)
+  -N, --no-color    do not emit coloured output (default: auto-detect)
+  -w FILE           write warnings (and errors) to given file
+  -W                turn warnings into errors
+  --keep-going      with -W, keep going when getting warnings
+  -T                show full traceback on exception
+  -P                run Pdb on exception
+
+For more information, visit <https://www.sphinx-doc.org/>.
+#+end_example
+
+* Sphinx Config
+#+NAME: Config Example
+#+begin_src python :results output
+	#!/usr/bin/env python3
+# Configuration file for the Sphinx documentation builder.
+#
+# This file only contains a selection of the most common options. For a full
+# list see the documentation:
+# https://www.sphinx-doc.org/en/master/usage/configuration.html
+
+# -- Path setup --------------------------------------------------------------
+
+# If extensions (or modules to document with autodoc) are in another directory,
+# add these directories to sys.path here. If the directory is relative to the
+# documentation root, use pl.Path.resolve to make it absolute, like shown here.
+#
+import os
+import sys
+import pathlib as pl
+sys.path.insert(0, pl.Path('../$1').resolve())
+
+import $1
+
+# -- Project information -----------------------------------------------------
+
+project   = '$1'
+copyright = '2022, `user-full-name`'
+author    = '`user-full-name`'
+
+# -- General configuration ---------------------------------------------------
+
+# Add any Sphinx extension module names here, as strings. They can be
+# extensions coming with Sphinx (named 'sphinx.ext.*') or your custom
+# ones.
+extensions = ['sphinx.ext.doctest',
+              'sphinx.ext.autodoc',
+              'sphinx.ext.autosummary',
+              'sphinx.ext.napoleon']
+
+# Add any paths that contain templates here, relative to this directory.
+templates_path = ['_templates']
+
+# List of patterns, relative to source directory, that match files and
+# directories to ignore when looking for source files.
+# This pattern also affects html_static_path and html_extra_path.
+exclude_patterns = ['**/flycheck_*.py']
+
+autosummary_generate = True
+
+autodoc_default_options = {
+    'members'       : True,
+    'undoc-members' : True,
+    # 'private-members': True,
+    # 'special-members': True,
+    'inherited-members': True,
+    'show-inheritance' : True,
+    }
+add_module_names = False
+autodoc_inherit_docstrings = True
+
+# -- Options for HTML output -------------------------------------------------
+
+# The theme to use for HTML and HTML Help pages.  See the documentation for
+# a list of builtin themes.
+#
+html_theme = 'alabaster'
+
+html_theme_options = {
+
+    }
+
+# Add any paths that contain custom static files (such as style sheets) here,
+# relative to this directory. They are copied after the builtin static files,
+# so a file named "default.css" will overwrite the builtin "default.css".
+html_static_path = ['_static']
+
+#+end_src
+
+* Themes
+
+https://www.sphinx-doc.org/en/master/usage/theming.html#builtin-themes
+https://sphinx-themes.org/
+
+** Alabaster
+
+** Basic
+
+** Classic
+
+** sphinxdoc
+
+** scrolls
+
+** agogo
+
+** nature
+
+** pyramid
+
+** haiku
+
+** traditional
+
+** epub
+
+** bizstyle
+
+** Read the docs
+https://sphinx-themes.org/sample-sites/sphinx-rtd-theme/
+
+** Book
+https://sphinx-themes.org/sample-sites/sphinx-book-theme/
+
+** PyData
+https://sphinx-themes.org/sample-sites/pydata-sphinx-theme/
+
+** Groundwork
+https://sphinx-themes.org/sample-sites/groundwork-sphinx-theme/
+
+* Main Extensions
+https://www.sphinx-doc.org/en/master/usage/extensions/index.html#builtin-extensions
+** sphinx.ext.autodoc             - Include documentation from docstrings
+https://www.sphinx-doc.org/en/master/usage/extensions/autodoc.html
+
+use 'autofunction' directives to insert docstrings from code.
+
+** sphinx.ext.autosummary         - Generate autodoc summaries
+https://www.sphinx-doc.org/en/master/usage/extensions/autosummary.html
+
+use 'autosummary' directives to generate autofunctions members of modules
+
+** sphinx.ext.autogen             - Documents autosummary listings
+https://www.sphinx-doc.org/en/master/man/sphinx-autogen.html
+
+** sphinx.ext.apidoc              - generate whole packages
+https://www.sphinx-doc.org/en/master/man/sphinx-apidoc.html
+
+** autoapi
+https://sphinx-autoapi.readthedocs.io/en/latest/
+https://bylr.info/articles/2022/05/10/api-doc-with-sphinx-autoapi/
+
+pip install sphinx-autoapi
+
+** sphinx.ext.graphviz            - Add Graphviz graphs
+https://www.sphinx-doc.org/en/master/usage/extensions/graphviz.html
+
+[[https://www.sphinx-doc.org/en/master/usage/extensions/graphviz.html][sphinx Graphviz]]
+[[https://graphviz.readthedocs.io/en/stable/][Py Graphviz]]
+[[http://graphviz.org/Documentation.php][Graphviz docs]]
+:directives:
+- graphviz
+- graph
+- digraph
+:END:
+
+:config-vals:
+graphviz_dot
+graphviz_dot_args
+graphviz_output_format
+:END:
+
+
+
+** sphinx.ext.imgconverter        - A reference image converter using Imagemagick
+https://www.sphinx-doc.org/en/master/usage/extensions/imgconverter.html
+
+** sphinx.ext.linkcode
+https://www.sphinx-doc.org/en/master/usage/extensions/linkcode.html
+
+** sphinx.ext.viewcode            - Add links to highlighted source code
+https://www.sphinx-doc.org/en/master/usage/extensions/viewcode.html
+
+** sphinx-prompt
+https://github.com/sbrunner/sphinx-prompt/
+** myst-parser
+https://github.com/ExecutableBookProject/MyST-Parser
+https://myst-parser.readthedocs.io/en/latest/
+** sphinx-version-warning
+https://sphinx-version-warning.readthedocs.io/en/latest/
+** sphinx-hoverxref
+https://sphinx-hoverxref.readthedocs.io/en/latest/
+
+** sphinx.ext.coverage            - Collect doc coverage stats
+https://www.sphinx-doc.org/en/master/usage/extensions/coverage.html
+* Secondary Extensions
+** sphinx.ext.autosectionlabel    - Allow reference sections using its title
+https://www.sphinx-doc.org/en/master/usage/extensions/autosectionlabel.html
+
+** sphinx.ext.doctest             - Test snippets in the documentation
+https://www.sphinx-doc.org/en/master/usage/extensions/doctest.html
+** sphinx.ext.duration            - Measure durations of Sphinx processing
+** sphinx.ext.extlinks            - Markup to shorten external links
+** sphinx.ext.githubpages         - Publish HTML docs in GitHub Pages
+** sphinx.ext.ifconfig            - Include content based on configuration
+** sphinx.ext.inheritance_diagram - Include inheritance diagrams
+** sphinx.ext.intersphinx         - Link to other projects’ documentation
+https://www.sphinx-doc.org/en/master/usage/extensions/intersphinx.html
+
+** sphinx.ext.napoleon            - Support for NumPy and Google style docstrings
+https://www.sphinx-doc.org/en/master/usage/extensions/napoleon.html
+** sphinx.ext.todo                - Support for todo items
+https://www.sphinx-doc.org/en/master/usage/extensions/todo.html
+
+** Sphinx-Rust
+https://sphinx-rust.readthedocs.io/en/latest/index.html
+** Math support for HTML outputs in Sphinx
+** doxysphinx
+https://github.com/boschglobal/doxysphinx
+** copier-sphinxcontrib
+https://github.com/sphinx-contrib/copier-sphinxcontrib
+** datatemplates
+https://github.com/sphinx-contrib/datatemplates
+https://sphinxcontribdatatemplates.readthedocs.io/en/latest/
+** fulltoc
+https://github.com/sphinx-contrib/fulltoc
+** domaintools
+https://github.com/sphinx-contrib/domaintools
+** programoutput
+https://github.com/sphinx-contrib/sphinxcontrib-programoutput
+https://sphinxcontrib-programoutput2.readthedocs.io/en/latest/
+** versioning
+https://github.com/sphinx-contrib/sphinxcontrib-versioning
+https://sphinxcontrib-versioning.readthedocs.io/en/latest/
+** erlangdomain
+https://github.com/sphinx-contrib/erlangdomain
+** multiversion
+https://github.com/sphinx-contrib/multiversion
+https://sphinx-contrib.github.io/multiversion/main/index.html
+** sphinx-lint
+https://github.com/sphinx-contrib/sphinx-lint
+** plantuml
+https://github.com/sphinx-contrib/plantuml
+** tikz
+https://github.com/sphinx-contrib/tikz
+https://sphinxcontrib-tikz.readthedocs.io/en/latest/
+* Sphinx Custom Extensions
+https://www.sphinx-doc.org/en/master/development/index.html#extending-sphinx
+* Pygments
+[[https://pygments.org/docs/][Pygments]]
+* Breathe - for doxygen
+https://breathe.readthedocs.io/en/latest/
+* Links
+https://www.sphinx-doc.org/en/master/contents.html
+https://restructuredtext.readthedocs.io/en/latest/
+https://www.sphinx-doc.org/en/master/usage/restructuredtext/domains.html
+
+[[https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html][Rst Spec]]
+[[https://sphinx-tutorial.readthedocs.io/cheatsheet/][Sphinx Cheatsheet]]
+[[https://docutils.sourceforge.io/docs/user/rst/quickstart.html][Rst Primer]]
+[[https://docutils.sourceforge.io/docs/user/rst/quickref.html][Quick Rst Intro]]
+[[https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html][Sphinx Rst Basics]]
+[[https://devguide.python.org/documentation/markup/][Python RST devguide]]
+[[https://www.sphinx-doc.org/en/master/usage/configuration.html#build-config][Sphinx Config Reference]]

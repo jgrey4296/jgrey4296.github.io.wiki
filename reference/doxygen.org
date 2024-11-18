@@ -1,6 +1,7 @@
 #+title:  Doxygen:
 #+STARTUP: reference
-
+https://stackoverflow.com/questions/36064976/using-doxygen-in-read-the-docs
+https://devblogs.microsoft.com/cppblog/clear-functional-c-documentation-with-sphinx-breathe-doxygen-cmake/
 * Reference
 ** Init/Config
 create a config file: doxygen -g
@@ -45,7 +46,8 @@ language agnostic
 
 use ## and @, rather than python docstyle of three ''
 INPUT_FILTER = "python /usr/local/bin/doxypy.py"
-
+** read the docs
+https://doxysphinx-with-read-the-docs-template.readthedocs.io/en/stable/
+https://github.com/boschglobal/doxysphinx
 
 * Links
-http://www.mcternan.me.uk/mscgen/

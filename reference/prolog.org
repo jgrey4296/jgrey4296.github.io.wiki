@@ -1,4 +1,5 @@
-#+title:  Prolog Notes
+# prolog.org -*- mode: org -*-
+#+TITLE:  Prolog Notes
 #+STARTUP: reference
 
 * Reference

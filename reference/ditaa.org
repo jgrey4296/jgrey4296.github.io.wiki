@@ -1,9 +1,10 @@
 #+TITLE: Ditaa
 #+STARTUP: reference
 
+Ascii Art Diagrams
+
 * Reference
 
 * Examples
 
 * Links
-https://github.com/stathissideris/ditaa

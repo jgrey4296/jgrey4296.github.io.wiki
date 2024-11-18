@@ -21,6 +21,13 @@ Can start a remote shell with:
 adb shell
 #+end_src
 
+
+* system maintenance
+
+** deleting bloat
+https://www.androidpolice.com/how-to-delete-samsung-apps/
+https://technastic.com/remove-samsung-bloatware-safe-to-remove-apps/
+
 * Links
 https://developer.android.com/docs/
 https://developer.android.com/studio/build
