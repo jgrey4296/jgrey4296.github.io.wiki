@@ -1,1 +1,0 @@
-# Exiftool and custom tags

@@ -220,6 +220,9 @@ https://doc.rust-lang.org/rustdoc/index.html
 
 * Maturin                                         :python:
 https://www.maturin.rs/
+https://docs.python.org/3/c-api/index.html
+
+see ..env/include/python{version}/Python.h
 
 #+begin_src bash :results output
 maturin --help
@@ -262,6 +265,32 @@ Options:
 
 Visit https://maturin.rs to learn more about maturin.
 #+end_example
+
+
+
+* Emacs                                           :lisp:
+http://diobla.info/blog-archive/modules-tut.html
+https://docs.rs/emacs/latest/emacs/
+https://phst.eu/emacs-modules.html
+https://ryanfaulhaber.com/posts/first-emacs-module-rust/
+
+See emacs-src/emacs-module.h
+
+Emacs needs a {name}.so file, not lib{name}.so
+
+#+begin_src toml :results output
+[lib]
+name = "testlib"
+crate-type = ["cdylib"]
+#+end_src
+
+
+#+begin_src lisp :results output
+(module-load (expand-file-name "..build/debug/libtestlib.so"))
+
+;; Function are prefixed with module name
+(testlib-say-hello "blah")
+#+end_src
 
 
 
