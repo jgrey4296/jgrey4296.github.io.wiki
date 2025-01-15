@@ -8,6 +8,11 @@ for switching to a difference user
 
 see 'subu' in bash utils
 
+** Env Vars
+$MANPAGER
+$PAGER
+$MANLESS
+
 * Quirks
 
 * Expansion

@@ -257,12 +257,71 @@ then use that sdkmanager to install actual sdks etc in $android_home
 add installed java versions using jenv,
 activate as necessary
 
+** android                                       :sdkmanager:
+
+*** command line tools
+https://developer.android.com/tools
+
+- apkanalyzer
+- avdmanager
+- lint
+- retrace
+- sdkmanager
+
+*** build tools
+https://developer.android.com/tools/releases/build-tools
+
+- AAPT2
+- apksigner
+- zipalign
+
+*** platform tools
+https://developer.android.com/tools/releases/platform-tools
+- adb
+- etc1tool
+- fastboot
+- logcat
+
+* lisp
+** cask
+https://cask.readthedocs.io/en/stable/
+
 * python
+
 ** mamba
+https://github.com/mamba-org/mamba
+https://mamba.readthedocs.io/en/latest/index.html
 ** conda
+https://conda.io/projects/conda/en/latest/commands.html#conda-vs-pip-vs-virtualenv-commands
+
+https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html
+
+https://github.com/conda/conda/issues
+
+https://github.com/pythonic-emacs/anaconda-mode
+
+https://github.com/pythonic-emacs/company-anaconda
+
+https://janosh.io/blog/conda-auto-env/
 ** poetry
+https://python-poetry.org/
+** uv
+https://github.com/astral-sh/uv
+
+#+begin_src bash :results output
+cargo install --git https://github.com/astral-sh/uv uv
+#+end_src
+
+** pip
+https://pip.pypa.io/en/stable/
+
 * rust
 ** rustup
+https://dev.to/xs/setting-up-rust-on-macos-in-a-clean-way-13d1
+
+https://rust-lang.github.io/rustup/index.html
+** cargo
+https://doc.rust-lang.org/cargo/
 * ASDF                                            :rust:elixir:erlang:kotlin:racket:
 https://asdf-vm.com/guide/getting-started.html
 ** info
@@ -304,7 +363,6 @@ rust                         https://github.com/asdf-community/asdf-rust.git mas
 
 #+end_example
 
-
 ** help
 #+begin_src bash :results output
 asdf --help
@@ -327,7 +385,6 @@ asdf plugin update <name> [<git-ref>]   Update a plugin to latest commit on
                                         default branch or a particular git-ref
 asdf plugin update --all                Update all plugins to latest commit on
                                         default branch
-
 
 MANAGE PACKAGES
 asdf current                            Display current version set or being
@@ -364,7 +421,6 @@ asdf where <name> [<version>]           Display install path for an installed
                                         or current version
 asdf which <command>                    Display the path to an executable
 
-
 UTILS
 asdf exec <command> [args...]           Executes the command shim for current version
 asdf env <command> [util]               Runs util (default: `env`) inside the
@@ -395,7 +451,6 @@ asdf plugin list
 : kotlin
 : racket
 : rust
-
 
 ** Bash Setup
 #+begin_src bash :results output

@@ -1,14 +1,7 @@
 #+title: GPG/Encryptions
 #+STARTUP: reference
 
-* toc :toc:
-- [[#main][main]]
-  - [[#gpg-conf][GPG Conf]]
-  - [[#gpg-notes-v-2211][GPG Notes (v 2.2.11)]]
-  - [[#openssl][OpenSSL]]
-- [[#links][Links]]
-
-* main
+* GPG
 ** GPG Conf
 gpgconf to modify and update gpg-agent settings, restart the service etc
 
@@ -64,17 +57,6 @@ gpgconf --kill gpg-agent
 
 ** GPG Notes (v 2.2.11)
 *** *Short IDs*: Last 8 digits of fingerprint
-
-*** Setup for Emacs
-https://emacs.stackexchange.com/questions/32881
-
-use epg package,
-set epg-pinentry-mode to 'loopback
-
-add "allow-emacs-pinentry" to "~/.gnupg/gpg-agent.conf",
-and set pinentry-program to pinentry-mac's path in gpg-agent.conf
-
-reload the configuration with "gpgconf --reload gpg-agent", and
 
 *** List keys
 #+begin_src bash :results output
@@ -152,7 +134,43 @@ https://www.sslshopper.com/article-most-common-openssl-commands.html
 
 /etc/ssl/certs - linux
 /usr/local/etc/openssl/cert.pem -mac
+** Emacs
+https://emacs.stackexchange.com/questions/32881
 
+use epg package,
+set epg-pinentry-mode to 'loopback
+
+add "allow-emacs-pinentry" to "~/.gnupg/gpg-agent.conf",
+and set pinentry-program to pinentry-mac's path in gpg-agent.conf
+
+reload the configuration with "gpgconf --reload gpg-agent", and
+** [∅] Pubkey algorithms
+*** ed25519
+*** ecdsa
+*** rsa
+*** dsa / dss
+*** elg
+*** ecdh
+*** eddsa
+** [∅] Cypher algorithms
+*** IDEA
+*** 3DES
+*** CAST5
+*** BLOWFISH
+*** AES
+*** AES192
+*** AES256
+*** TWOFISH
+*** CAMELLIA128
+*** CAMELLIA192
+*** CAMELLIA256
+** [∅] Hash algorithms
+*** SHA1
+*** RIPEMD160
+*** SHA256
+*** SHA384
+*** SHA512
+*** SHA224
 * Protocol
 ** GPG Protocol
    Create Key
@@ -169,6 +187,33 @@ https://www.sslshopper.com/article-most-common-openssl-commands.html
    Then decrypt messages sent to you,
    encrypt messages to them using their public key,
    or verify they sent a plaintext signature.
+* SSH
+** ssh-keygen
+#+begin_src bash :results output
+# Generates {ssh-key-name} (private) and {ssh-key-name}.pub (public)
+ssh-keygen -t ed25519 -b 4096 -C "{username@emaildomain.com}" -f {ssh-key-name}
+#+end_src
+
+** ssh-agent
+#+begin_src bash :results output
+ssh-add {ssh-key-name}
+#+end_src
+
+** ssh-config
+#+begin_src conf :results output
+Host bitbucket.org
+AddKeysToAgent yes
+IdentityFile ~/.ssh/{ssh-key-name}
+#+end_src
+
+** verify
+#+begin_src bash :results output
+ssh -T git@bitbucket.org
+#+end_src
 
 * Links
 [[https://www.futureboy.us/pgp.html][GPG General Howto]]
+https://support.atlassian.com/bitbucket-cloud/docs/set-up-personal-ssh-keys-on-linux/#Create-an-SSH-key-pair
+[[https://docs.github.com/en/authentication/connecting-to-github-with-ssh/about-ssh]]
+[[https://stackoverflow.com/questions/47455300][ssh-config-bad-configuration-option-usekeychain-on-mac-os-sierra-10-12-6]]
+[[https://stackoverflow.com/questions/21095054][ssh-key-still-asking-for-password-and-passphrase]]

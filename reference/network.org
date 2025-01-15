@@ -89,6 +89,29 @@ https://www.hamvocke.com/blog/a-guide-to-customizing-your-tmux-conf/
 ** samba
 https://ubuntu.com/tutorials/install-and-configure-samba#3-setting-up-samba
 
+#+begin_src bash :results output
+systemctl restart smdb.service
+#+end_src
+
+#+begin_src bash :results output
+sudo smbstatus
+#+end_src
+
+** ip
+
+#+begin_src bash :results output
+ip address
+#+end_src
+
+** net
+
+#+begin_src bash :results output
+net share
+#+end_src
+
+
+
+
 * Site Generators
 ** Github Pages / Jekyll                          :web:
 https://docs.github.com/en/pages

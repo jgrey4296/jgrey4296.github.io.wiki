@@ -82,8 +82,6 @@ https://pyo3.rs/v0.22.6/debugging
 cargo rustc --profile=check -- -Z unstable-options --pretty=expanded > expanded.rs; rustfmt expanded.rs
 #+end_src
 
-
-
 * rustup
 https://rust-lang.github.io/rustup/index.html
 https://rustup.rs/
@@ -213,8 +211,6 @@ See 'cargo help <command>' for more information on a specific command.
 cargo add {dep}
 #+end_src
 
-
-
 * Cargo-Doc
 https://doc.rust-lang.org/rustdoc/index.html
 
@@ -266,8 +262,6 @@ Options:
 Visit https://maturin.rs to learn more about maturin.
 #+end_example
 
-
-
 * Emacs                                           :lisp:
 http://diobla.info/blog-archive/modules-tut.html
 https://docs.rs/emacs/latest/emacs/
@@ -284,15 +278,12 @@ name = "testlib"
 crate-type = ["cdylib"]
 #+end_src
 
-
 #+begin_src lisp :results output
 (module-load (expand-file-name "..build/debug/libtestlib.so"))
 
 ;; Function are prefixed with module name
 (testlib-say-hello "blah")
 #+end_src
-
-
 
 * Sphinx-Rust
 https://sphinx-rust.readthedocs.io/en/latest/index.html
@@ -329,6 +320,9 @@ https://hambly.dev/rust-nifs-in-elixir
    #+end_src
 
 * Links
+https://paandahl.github.io/rust-interop/c-intro.html
+https://jakegoulding.com/rust-ffi-omnibus/
+
 http://cantrip.org/rust-vs-c++.html
 
 http://diobla.info/blog-archive/modules-tut.html
