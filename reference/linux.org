@@ -389,6 +389,21 @@ snap services
 ** dotnet
 https://learn.microsoft.com/en-us/dotnet/core/install/linux-scripted-manual#scripted-install
 https://github.com/dotnet/sdk/issues/34590
+
+** add permission
+
+#+begin_src bash :results output
+snap connections mega-cmd
+#+end_src
+
+
+
+#+begin_src bash :results output
+snap connect mega-cmd:removable-media
+#+end_src
+
+
+
 * Flatpak
 https://flathub.org/setup/Ubuntu
 https://docs.flatpak.org/en/latest/
