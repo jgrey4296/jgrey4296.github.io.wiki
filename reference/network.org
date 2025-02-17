@@ -97,6 +97,15 @@ systemctl restart smdb.service
 sudo smbstatus
 #+end_src
 
+#+begin_src bash :results output
+smbclient --list=john-um700 --no-pass
+#+end_src
+
+#+begin_src bash
+# interactive repl
+smbclient \\\\john-um700\\shows1
+#+end_src
+
 ** ip
 
 #+begin_src bash :results output
@@ -109,6 +118,11 @@ ip address
 net share
 #+end_src
 
+** journalctl logs
+
+#+begin_src bash :results output
+journalctl -u NetworkManager -S today --no-pager
+#+end_src
 
 
 

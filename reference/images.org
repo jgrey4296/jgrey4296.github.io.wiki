@@ -60,6 +60,11 @@ stream    :: pixels at a time
 ** tesseract
 https://tesseract-ocr.github.io/tessdoc/Command-Line-Usage.html
 
+#+begin_src bash :results output
+tesseract {infile} {outbase}
+#+end_src
+
+
 ** mscgen
 http://www.mcternan.me.uk/mscgen/
 
