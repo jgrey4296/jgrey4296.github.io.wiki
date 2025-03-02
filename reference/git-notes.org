@@ -35,6 +35,26 @@
 https://git-cliff.org/docs/
 installed in *cargo*
 
+
+* Convert to shallow repos
+https://stackoverflow.com/questions/4698759
+#+begin_src bash :results output
+git pull --depth 1
+git gc --prune=all
+#+end_src
+
+
+
+* Convert shallow to unshallow
+https://stackoverflow.com/questions/6802145/how-to-convert-a-git-shallow-clone-to-a-full-clone
+#+begin_src bash :results output
+git fetch --unshallow
+# or
+git fetch --depth=N
+#+end_src
+
+
+
 * Misc
 https://stackoverflow.com/questions/45272492
 git pull origin master --allow-unrelated-histories
