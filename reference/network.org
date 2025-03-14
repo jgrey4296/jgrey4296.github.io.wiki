@@ -7,18 +7,11 @@ Get to configs with about:config
 "reader.parse-on-load.force-enabled" for reader view force
 "print.always_print_silent" for saving as pdf without a dialog
 
-Set: browser.bookmarks.editDialog.firstEditField
-to: tagsField
-for a better bookmarking default
-
-[Netscape bookmark file format](https://msdn.microsoft.com/en-us/library/aa753582(v=vs.85).aspx).
-
-https://support.mozilla.org/en-US/kb/keyboard-shortcuts-perform-firefox-tasks-quickly
-
-https://www.selenium.dev/documentation/
-https://developer.mozilla.org/en-US/docs/Web/WebDriver/Capabilities/firefoxOptions
 *** Profiles
 see firefox->help->more troubleshooting information
+*** Selenium
+https://www.selenium.dev/documentation/
+https://developer.mozilla.org/en-US/docs/Web/WebDriver/Capabilities/firefoxOptions
 *** Context Menu Override
 from https://support.mozilla.org/en-US/questions/1444201
 
@@ -36,7 +29,16 @@ Add this to profiles/chrome/userChrome.css:
   display: none;
 }
 #+end_src
-
+*** Bookmark Tag First field
+Set: browser.bookmarks.editDialog.firstEditField
+to: tagsField
+for a better bookmarking default
+*** Netscape bookmark file format
+https://msdn.microsoft.com/en-us/library/aa753582(v=vs.85).aspx
+*** Keyboard shortcuts
+https://support.mozilla.org/en-US/kb/keyboard-shortcuts-perform-firefox-tasks-quickly
+*** user css
+https://www.userchrome.org/
 ** Tor
 https://justhackerthings.com/post/using-tor-from-the-command-line/
 torsocks
@@ -123,8 +125,6 @@ net share
 #+begin_src bash :results output
 journalctl -u NetworkManager -S today --no-pager
 #+end_src
-
-
 
 * Site Generators
 ** Github Pages / Jekyll                          :web:

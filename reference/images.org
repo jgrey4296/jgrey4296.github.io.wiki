@@ -11,14 +11,12 @@ ffmpeg --help
 
 #+RESULTS: ffmpeg
 
-:reference:
-
-:END:
-
 #+NAME: example ffmpeg
 #+begin_src python :results output
 # convert wav to mp3:
 ffmpeg -i input.wav -vn -ar 44100 -ac 2 -b:a 192k output.mp3
+# extract audio as flac:
+ffmpeg -i ? -vn -map 0 -c:a flac -sample_fmt s16 `?`.flac
 #+end_src
 
 -i : set input
@@ -63,7 +61,6 @@ https://tesseract-ocr.github.io/tessdoc/Command-Line-Usage.html
 #+begin_src bash :results output
 tesseract {infile} {outbase}
 #+end_src
-
 
 ** mscgen
 http://www.mcternan.me.uk/mscgen/

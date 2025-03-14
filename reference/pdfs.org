@@ -6,6 +6,22 @@ https://exiftool.org/ - tag groups here
 https://exiftool.org/exiftool_pod.html - man page
 https://exiftool.org/TagNames/index.html - tag names
 
+*** Usage
+#+begin_src bash :results output
+# List tags in file:
+exiftool -forcePrint -duplicates -groupHeadings -unknown a/file.pdf
+# Get a tag:
+exiftool -tag a/file.pdf
+# Write a tag:
+exiftool -tag=value a/file.pdf
+
+# output in json:
+exiftool -j a/file.pdf
+#+end_src
+
+
+
+
 *** Custom XMP Namespace
 #+begin_src perl :results output
 # In the ExifTool config file:
@@ -62,6 +78,7 @@ exiftool -bibtex:entry="{type="blah", publisher="blah"}"
 # Note theres no separator between entry and journal:
 exiftool -bibtex:entryjournal="awegaweg"
 #+end_src
+
 
 ** pdfimages
 
