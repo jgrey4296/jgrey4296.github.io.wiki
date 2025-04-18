@@ -593,7 +593,10 @@ Qed.
 * Libraries
 * Proof General
 * Sandbox
+* Isabelle
+https://isabelle.in.tum.de/documentation.html
 * Links
+http://logitext.mit.edu/tutorial
 [[https://softwarefoundations.cis.upenn.edu/][Software Foundations]]
 [[https://coq.inria.fr/refman/proof-engine/tactics.html][Coq Manual]]
 
@@ -606,3 +609,6 @@ https://coq.inria.fr/distrib/current/stdlib/
 
 https://proofgeneral.github.io/doc/master/userman/
 https://coq.inria.fr/doc/V8.19.0/refman/practical-tools/utilities.html?highlight=coq%20project
+https://github.com/dschepler/coq-sequent-calculus
+https://www.cs.man.ac.uk/~ezolin/dl/
+https://isabelle.in.tum.de/dist/library/Misc/Sequents/index.html

@@ -208,6 +208,11 @@ Node.list
 #+end_src
 
 * jvm
+** Gradle
+use `gradlew` in project directory,
+especially `./gradlew tasks`
+and `./gradlew installDebug`
+
 ** Sdkman!
 https://sdkman.io/
 
