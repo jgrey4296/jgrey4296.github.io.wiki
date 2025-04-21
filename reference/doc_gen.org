@@ -1,8 +1,9 @@
-#+title:  Doxygen:
-#+STARTUP: reference
+#+TITLE: Documentation Generation
+
+* [[file:rst.org::+TITLE: Sphinx / RST][Sphinx/Rst]]
+* Doxygen
 https://stackoverflow.com/questions/36064976/using-doxygen-in-read-the-docs
 https://devblogs.microsoft.com/cppblog/clear-functional-c-documentation-with-sphinx-breathe-doxygen-cmake/
-* Reference
 ** Init/Config
 create a config file: doxygen -g
 can create test/todo lists with \test or \todo, \bug,
