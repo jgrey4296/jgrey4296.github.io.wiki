@@ -1,6 +1,6 @@
 #+title:  Haskell Notes
 #+STARTUP: reference
-[[file:../packages/haskell.org][Packages]]
+[[file:../packages/pack.haskell.org][Packages]]
 * Reference
 ** CLI programs
    1) ghc    -   compiles programs

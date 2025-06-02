@@ -1,11 +1,11 @@
 
 ## Reference
 
-- [Godot](./reference/godot "Godot")
+- [Godot](./ref.godot.org "Godot")
 
 -------------------------------------------------------------------------------
 
 ## Packages
 
-- [Godot](./packages/godot "Godot")
-- [Python](./packages/python "Python")
+- [Godot](./pack.godot.org "Godot")
+- [Python](./pack.python.org "Python")

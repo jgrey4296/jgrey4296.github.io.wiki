@@ -1,6 +1,6 @@
 #+TITLE: Latex Package Reference
 #+STARTUP: packages
-[[file:../reference/latex.org][Reference]]
+[[file:../reference/ref.latex.org][Reference]]
 * Main
 
 http://en.wikibooks.org/wiki/LaTeX/

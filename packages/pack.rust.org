@@ -1,6 +1,6 @@
 #+TITLE: Rust Package Reference
 #+STARTUP: packages
-[[file:../reference/rust.org][Reference]]
+[[file:../reference/ref.rust.org][Reference]]
 * Triage
 
 ** Bindgen

@@ -1,6 +1,6 @@
 #+TITLE: Haskell Package Reference
 #+STARTUP: packages
-[[file:../reference/haskell.org][Reference]]
+[[file:../reference/ref.haskell.org][Reference]]
 * Main
 
 ** stdlib

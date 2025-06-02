@@ -1,6 +1,6 @@
 #+TITLE: JVM Package Reference
 #+STARTUP: packages
-[[file:../reference/jvm.org][Reference]]
+[[file:../reference/ref.jvm.org][Reference]]
 * Main
 https://github.com/tlaplus/tlaplus
 

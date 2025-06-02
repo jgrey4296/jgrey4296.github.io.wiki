@@ -1,6 +1,6 @@
 #+TITLE: Lisp Package Reference
 #+STARTUP: packages
-[[file:../reference/lisp.org][Reference]]
+[[file:../reference/ref.lisp.org][Reference]]
 * stdlib
 ** desktop
 

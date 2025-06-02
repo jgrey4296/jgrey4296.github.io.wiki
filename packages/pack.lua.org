@@ -1,6 +1,6 @@
 #+TITLE: Lua Package Reference
 #+STARTUP: packages
-[[file:../reference/lua.org][Reference]]
+[[file:../reference/ref.lua.org][Reference]]
 * Main
 
 ** stdlib

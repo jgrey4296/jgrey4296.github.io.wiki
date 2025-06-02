@@ -1,6 +1,6 @@
 #+TITLE: Godot Package Reference
 #+STARTUP: packages
-[[file:../reference/godot.org][Reference]]
+[[file:../reference/ref.godot.org][Reference]]
 * Triage
 
 ** Godot dialogue manager

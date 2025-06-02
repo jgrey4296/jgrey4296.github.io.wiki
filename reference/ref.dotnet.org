@@ -1,6 +1,6 @@
 #+title: DotNet
 #+STARTUP: reference
-[[file:../packages/dotnet.org][Packages]]
+[[file:../packages/pack.dotnet.org][Packages]]
 
 * Reference
 ** Infrastructure

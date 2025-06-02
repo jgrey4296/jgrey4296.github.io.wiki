@@ -1,6 +1,6 @@
 #+TITLE: DotNet Package Reference
 #+STARTUP: packages
-[[file:../reference/dotnet.org][Reference]]
+[[file:../reference/ref.dotnet.org][Reference]]
 
 * dotnet
 https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-environment-variables

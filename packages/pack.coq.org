@@ -1,6 +1,6 @@
 #+TITLE: Coq Package Reference
 #+STARTUP: packages
-[[file:../reference/coq.org][Reference]]
+[[file:../reference/ref.coq.org][Reference]]
 
 * Main
 https://coq.inria.fr/coq-package-index

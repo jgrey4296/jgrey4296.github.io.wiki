@@ -1,6 +1,6 @@
 #+title:  Coq Notes
 #+STARTUP: reference
-[[file:../packages/coq.org][Packages]]
+[[file:../packages/pack.coq.org][Packages]]
 
 * Reference
 ** Usage
