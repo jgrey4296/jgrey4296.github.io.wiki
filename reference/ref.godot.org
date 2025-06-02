@@ -1,4 +1,4 @@
-#+TITLE: Godot
+#+TITLE: Godot Reference
 #+STARTUP: reference
 [[file:../packages/pack.godot.org][Packages]]
 
@@ -7,12 +7,12 @@
 * Testing
 
 * Links
-- https://docs.godotengine.org/en/latest
-- https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html#doc-gdscript
-- https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/index.html
-- https://gdscript.com/
-- https://gdscript.com/solutions/
-- https://github.com/francogarcia/company-godot-gdscript.el
-- https://github.com/francogarcia/yasnippet-godot-gdscript
-- https://github.com/godotengine/emacs-gdscript-mode
-- https://kidscancode.org/godot_recipes/3.x/recent/
+- [[https://docs.godotengine.org/en/latest]]
+- [[https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html#doc-gdscript]]
+- [[https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/index.html]]
+- [[https://gdscript.com/]]
+- [[https://gdscript.com/solutions/]]
+- [[https://github.com/francogarcia/company-godot-gdscript.el]]
+- [[https://github.com/francogarcia/yasnippet-godot-gdscript]]
+- [[https://github.com/godotengine/emacs-gdscript-mode]]
+- [[https://kidscancode.org/godot_recipes/3.x/recent/]]
