@@ -1,6 +1,6 @@
 #+TITLE: Lisp / Emacs
 #+STARTUP: reference
-
+[[file:../packages/lisp.org][Packages]]
 * Lisp Reference
 
 #+begin_src elisp

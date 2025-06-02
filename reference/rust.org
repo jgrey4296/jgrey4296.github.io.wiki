@@ -1,6 +1,6 @@
 #+title:  Rust
 #+STARTUP: reference
-
+[[file:../packages/rust.org][Packages]]
 * Reference
 ** Syntax
 ** Mutability

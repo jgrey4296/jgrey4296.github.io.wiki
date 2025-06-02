@@ -1,25 +1,6 @@
 #+TITLE: AI Notes
 #+STARTUP: reference
 
-* Overview :toc:
-- [[#main][Main]]
-  - [[#jacamo][Jacamo]]
-  - [[#jade][Jade]]
-  - [[#clingo][clingo]]
-  - [[#prolog][prolog]]
-  - [[#c--causal-calculator][C+ / causal calculator]]
-  - [[#instal][instal]]
-  - [[#jason][jason]]
-  - [[#soar][soar]]
-  - [[#ceptre][ceptre]]
-  - [[#cartago][cartago]]
-  - [[#drools][drools]]
-  - [[#encounter-editor][encounter editor]]
-  - [[#inform][inform]]
-  - [[#moise][moise]]
-  - [[#netlogo][netlogo]]
-- [[#links][Links]]
-
 * Main
 
 ** Jacamo

@@ -1,6 +1,6 @@
 #+TITLE: Rust Package Reference
 #+STARTUP: packages
-[[file:/media/john/data/github/jgrey4296.github.io/submodules_/wiki/reference/rust.org::+title: Rust][Reference]]
+[[file:../reference/rust.org][Reference]]
 * Triage
 
 ** Bindgen

@@ -1,6 +1,6 @@
 #+TITLE: Erlang / Elixir Package Reference
 #+STARTUP: packages
-[[file:/media/john/data/github/jgrey4296.github.io/submodules_/wiki/reference/elixir.org::+title: Erlang/Elixir Notes][Reference]]
+[[file:../reference/elixir.org][Reference]]
 * Main
 
 https://elixir-lang.org/

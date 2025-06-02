@@ -1,6 +1,6 @@
 #+title: Kotlin / JVM reference
 #+STARTUP: reference
-
+[[file:../packages/jvm.org][Packages]]
 * Infrastructure
 see [[file:env_management.org::*jvm][jvm envs]]
 

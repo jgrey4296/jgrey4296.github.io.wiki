@@ -1,6 +1,6 @@
 #+TITLE: Coq Package Reference
 #+STARTUP: packages
-[[file:/media/john/data/github/jgrey4296.github.io/submodules_/wiki/reference/coq.org::+title: Coq Notes][Reference]]
+[[file:../reference/coq.org][Reference]]
 
 * Main
 https://coq.inria.fr/coq-package-index

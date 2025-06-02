@@ -1,6 +1,6 @@
 #+TITLE: Latex
 #+STARTUP: reference
-
+[[file:../packages/latex.org][Packages]]
 * Reference
 *** tlmgr
 to call bibtex, specify *local* aux file

@@ -1,0 +1,5 @@
+#+title: Lua Notes
+#+STARTUP: reference
+[[file:../packages/lua.org][Packages]]
+* Main
+* Links

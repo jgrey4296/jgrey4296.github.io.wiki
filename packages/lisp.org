@@ -1,6 +1,6 @@
 #+TITLE: Lisp Package Reference
 #+STARTUP: packages
-[[file:/media/john/data/github/jgrey4296.github.io/submodules_/wiki/reference/lisp.org::+TITLE: Lisp / Emacs][Reference]]
+[[file:../reference/lisp.org][Reference]]
 * stdlib
 ** desktop
 

@@ -1,6 +1,6 @@
 #+TITLE: DotNet Package Reference
 #+STARTUP: packages
-[[file:/media/john/data/github/jgrey4296.github.io/submodules_/wiki/reference/dotnet.org::+title: DotNet][Reference]]
+[[file:../reference/dotnet.org][Reference]]
 
 * dotnet
 https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-environment-variables

@@ -1,6 +1,6 @@
 #+TITLE: Latex Package Reference
 #+STARTUP: packages
-[[file:/media/john/data/github/jgrey4296.github.io/submodules_/wiki/reference/latex.org::+TITLE: Latex][Reference]]
+[[file:../reference/latex.org][Reference]]
 * Main
 
 http://en.wikibooks.org/wiki/LaTeX/

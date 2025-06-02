@@ -1,6 +1,6 @@
 #+title:  Erlang/Elixir Notes
 #+STARTUP: reference
-
+[[file:../packages/elixir.org][Packages]]
 * Erlang Reference
 ** Command Line Programs
 *** Shell: erl

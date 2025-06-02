@@ -1,6 +1,8 @@
 #+TITLE: Godot
 #+STARTUP: reference
 
+[[file:../packages/godot.org][Packages]]
+
 * Reference
 
 * Testing

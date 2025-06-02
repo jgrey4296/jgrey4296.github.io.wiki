@@ -1,6 +1,6 @@
 #+TITLE: JVM Package Reference
 #+STARTUP: packages
-[[file:/media/john/data/github/jgrey4296.github.io/submodules_/wiki/reference/jvm.org::+title: Kotlin / JVM reference][Reference]]
+[[file:../reference/jvm.org][Reference]]
 * Main
 https://github.com/tlaplus/tlaplus
 
