@@ -1,8 +1,8 @@
 #+TITLE: Jinja
 
 * Main
-https://jinja.palletsprojects.com/en/stable/templates/
-https://jinja.palletsprojects.com/
+- [[https://jinja.palletsprojects.com/en/stable/templates/]]
+- [[https://jinja.palletsprojects.com/]]
 
 * Syntax
 #+begin_src jinja
@@ -270,7 +270,7 @@ override content
 
 
 * Extensions
-[[https://jinja.palletsprojects.com/en/stable/templates/#extensions][Extensions]]
+- [[https://jinja.palletsprojects.com/en/stable/templates/#extensions][Extensions]]
 
 #+begin_src web
 # Add extensions after creation time:
@@ -278,10 +278,10 @@ override content
 #+end_src
 
 ** i18n - Translation
-[[https://jinja.palletsprojects.com/en/stable/extensions/#i18n-extension][i18n]]
+- [[https://jinja.palletsprojects.com/en/stable/extensions/#i18n-extension][i18n]]
 
 ** Debug
-[[https://jinja.palletsprojects.com/en/stable/extensions/#debug-extension][Debug]]
+- [[https://jinja.palletsprojects.com/en/stable/extensions/#debug-extension][Debug]]
 
 #+begin_src web
 # Dump current context, filters, tests

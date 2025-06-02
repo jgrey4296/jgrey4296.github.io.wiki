@@ -2,19 +2,24 @@
 #+STARTUP: reference
 
 * Main
-
-** Coq
-[[file:../packages/pack.coq.org][Packages]]
-*** Reference
-**** Usage
+** ROCQ
+- [[file:../packages/pack.coq.org][Packages]]
+- [[https://rocq-prover.org/][Homepage]]
+- [[https://rocq-prover.org/doc/V8.18.0/refman/index.html][Docs]]
+- [[https://softwarefoundations.cis.upenn.edu/][Software Foundations]]
+- [[https://rocq-prover.org/packages][Package Index]]
+- [[https://rocq-prover.org/doc/V9.0.0/stdlib/index.html][Stdlib]]
+- [[https://rocq-prover.org/doc/V8.19.0/refman/practical-tools/utilities.html][Projects]]
+  
+*** Usage
 Use Proof-General
 Setup coq projects with _CoqProject file
 
-**** Projects
+*** Projects
 place a '_CoqProject' at root
-**** Syntax
-***** Modules
-****** Module Use
+*** Syntax
+**** Modules
+***** Module Use
 #+begin_src coq :results value
 Module TestMod.
   Inductive test : Type :=
@@ -27,8 +32,8 @@ Check TestMod.TestT1.
 
 #+end_src
 
-***** Type Definition
-****** Enumerated Type Definition
+**** Type Definition
+***** Enumerated Type Definition
 #+begin_src coq :results value
 Inductive day : Type :=
 | monday
@@ -39,7 +44,7 @@ Inductive day : Type :=
 | saturday
 | sunday.
 #+end_src
-****** Type Constructor
+***** Type Constructor
 #+begin_src coq :results value
 Inductive rgb : Type :=
 | red
@@ -52,7 +57,7 @@ Inductive color : Type :=
 | primary (p:rgb).
 
 #+end_src
-****** Tuples
+***** Tuples
 #+begin_src coq :results value
 Inductive bit : Type :=
 | B0
@@ -75,20 +80,20 @@ Compute (all_zero (bits B1 B0 B1 B0)).
 Compute (all_zero (bits B0 B0 B0 B0)).
 (* ===> true : bool *)
 #+end_src
-****** Print Type
+***** Print Type
 #+begin_src coq :results value
 Check true.
 (* ===> true : bool *)
 #+end_src
-****** Numbers
+***** Numbers
 #+begin_src coq :results value
 Inductive nat : Type :=
 | O
 | S (n : nat).
 #+end_src
 
+**** Function Definition
 ***** Function Definition
-****** Function Definition
 #+begin_src coq :results value
 Definition next_weekday (d:day) : day :=
   match d with
@@ -101,18 +106,18 @@ Definition next_weekday (d:day) : day :=
   | sunday => monday
 #+end_src
 
-***** Evaluation and Proofs
-****** Evaluate expression
+**** Evaluation and Proofs
+***** Evaluate expression
 #+begin_src coq :results value
 Compute (next_weeday friday).
 #+end_src
-****** Prove
+***** Prove
 #+begin_src coq :results value
 Example test_next_weeday:
   (next_weekday (next_weekday saturday)) = tuesday.
 Proof. simpl. reflexivity. Qed.
 #+end_src
-****** Admitted
+***** Admitted
 #+begin_src coq :results value
 (* Placeholder for an incomplete proof *)
 Definition nandb (b1:bool) (b2:bool) : bool.
@@ -122,8 +127,8 @@ Example test_nandb: (nandb true false) = true.
 Admitted.
 #+end_src
 
-***** Operator Notation
-****** Notation
+**** Operator Notation
+***** Notation
 #+begin_src coq :results value
 Inductive bool : Type :=
 | true
@@ -140,8 +145,9 @@ Notation "x && y" := (andb x y).
 Example test_notation: false && true = false.
 Proof. simpl. reflexivity. Qed.
 #+end_src
-**** Tactics
-*** [[https://learnxinyminutes.com/docs/coq/][Learn X in Y]]
+*** Tactics
+- [[https://rocq-prover.org/doc/V9.0.0/refman/proof-engine/tactics.html]]
+*** [[https://learnxinyminutes.com/coq/][Learn X in Y]]
 #+begin_src coq :results value
 (*** Comments ***)
 
@@ -584,27 +590,29 @@ Proof. intros n. induction n.
 Qed.
    #+end_src
 
-*** Proof General
+*** Proof General                               :emacs:
+https://proofgeneral.github.io/doc/master/userman/
 *** Sandbox
 ** Isabelle
-https://isabelle.in.tum.de/documentation.html
+- [[https://isabelle.in.tum.de/documentation.html]]
+- [[https://isabelle.in.tum.de/dist/library/Misc/Sequents/index.html]]
 
 ** F*
-https://fstar-lang.org/tutorial/
-https://www.fstar-lang.org/
+- [[https://www.fstar-lang.org/]]
+- [[https://fstar-lang.org/tutorial/]]
+
+  
+** Sequent Calculus
+- [[http://logitext.mit.edu/tutorial][tutorial]]
+- [[https://github.com/dschepler/coq-sequent-calculus]]
+
+  
+** Description Logic
+- [[https://www.cs.man.ac.uk/~ezolin/dl/]]
+
+** TLA+
+- [[https://foundation.tlapl.us/]]
+- [[https://github.com/tlaplus/tlaplus]]
 
 * Links
-http://logitext.mit.edu/tutorial
-[[https://softwarefoundations.cis.upenn.edu/][Software Foundations]]
-[[https://coq.inria.fr/refman/proof-engine/tactics.html][Coq Manual]]
 
-https://coq.inria.fr/doc/V8.18.0/refman/
-https://softwarefoundations.cis.upenn.edu/
-https://coq.inria.fr/coq-package-index
-https://coq.inria.fr/distrib/current/stdlib/
-
-https://proofgeneral.github.io/doc/master/userman/
-https://coq.inria.fr/doc/V8.19.0/refman/practical-tools/utilities.html?highlight=coq%20project
-https://github.com/dschepler/coq-sequent-calculus
-https://www.cs.man.ac.uk/~ezolin/dl/
-https://isabelle.in.tum.de/dist/library/Misc/Sequents/index.html

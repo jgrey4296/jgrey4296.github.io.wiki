@@ -3,11 +3,10 @@
 
 * Tools
 ** Awk
-https://en.m.wikibooks.org/wiki/An_Awk_Primer/Awk_Command-Line_Examples
-https://devarea.com/understanding-awk-practical-guide/ : devarea,awk,guide
-https://en.m.wikibooks.org/wiki/An_Awk_Primer/Awk_Command-Line_Examples : primer,awk,programming,example
-https://unix.stackexchange.com/questions/112023/how-can-i-replace-a-string-in-a-files#251742 : text_processing,awk,cli,sed
-http://www.math.utah.edu/docs/info/gawk_toc.html
+- [[https://en.m.wikibooks.org/wiki/An_Awk_Primer/Awk_Command-Line_Examples][CLI Examples]]
+- [[https://devarea.com/understanding-awk-practical-guide/][Guide]]
+- [[https://unix.stackexchange.com/questions/112023/how-can-i-replace-a-string-in-a-files#251742]]
+- [[http://www.math.utah.edu/docs/info/gawk_toc.html]]
 
 #+begin_src bash
 # Getting subgroups
@@ -22,27 +21,24 @@ gawk -i inplace '/if __name__ / {print "##-- ifmain" } {print $0} ENDFILE {print
 
 ** [[https://difftastic.wilfred.me.uk/introduction.html][Difftastic]]
 ** Markdown
-https://help.github.com/articles/markdown-basics/
+- [[https://help.github.com/articles/markdown-basics/]]
 
 *** Markdown html export
 Add a local file to `markdown-css-paths`,
 can use npm package `generate-github-markdown-css` as a start
 
 ** Pandoc
-https://pandoc.org/index.html
+- [[https://pandoc.org/index.html]]
 #+NAME: text to pdf generation
 #+begin_src bash :results value
 pandoc ? -o output.pdf
 #+end_src
 
 ** Sed
-http://linuxcommando.blogspot.com/2008/03/using-sed-to-extract-lines-in-text-file.html
-
-https://learnbyexample.gitbooks.io/command-line-text-processing/content/gnu_sed.html
-
-https://learnbyexample.github.io/learn_gnused/
-
-https://unix.stackexchange.com/questions/112023/how-can-i-replace-a-string-in-a-files#251742
+- [[http://linuxcommando.blogspot.com/2008/03/using-sed-to-extract-lines-in-text-file.html]]
+- [[https://learnbyexample.gitbooks.io/command-line-text-processing/content/gnu_sed.html]]
+- [[https://learnbyexample.github.io/learn_gnused/]]
+- [[https://unix.stackexchange.com/questions/112023/how-can-i-replace-a-string-in-a-files#251742]]
 
 extended regexs:
 sed -E 's/ / /'
@@ -109,14 +105,9 @@ case Invariant:
     -over		Overview of Senses
     #+end_src
 ** vim
-http://spacevim.org/documentation/
-
-http://www.openvim.com/
-
-http://www.tuxfiles.org/linuxhelp/vimcheat.html
-
-https://betterprogramming.pub/50-vim-mode-tips-for-ide-users-f7b525a794b3
-
-https://medium.com/@peterxjang/how-to-learn-vim-a-four-week-plan-cd8b376a9b85
-
-https://www.andrewt.net/blog/vim/index.html
+- [[http://spacevim.org/documentation/]]
+- [[http://www.openvim.com/]]
+- [[http://www.tuxfiles.org/linuxhelp/vimcheat.html]]
+- [[https://betterprogramming.pub/50-vim-mode-tips-for-ide-users-f7b525a794b3]]
+- [[https://medium.com/@peterxjang/how-to-learn-vim-a-four-week-plan-cd8b376a9b85]]
+- [[https://www.andrewt.net/blog/vim/index.html]]

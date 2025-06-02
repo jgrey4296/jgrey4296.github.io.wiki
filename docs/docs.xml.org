@@ -1,6 +1,13 @@
 #+title: XML
 #+STARTUP: reference
-
+- [[https://www.w3.org/TR/rdf-syntax-grammar/]]
+- [[https://www.w3.org/TR/xml-entity-names/]]
+- [[https://www.w3.org/TR/xml-names/]]
+- [[https://www.w3.org/TR/xmlbase/]]
+- [[https://www.w3.org/TR/xml/]]
+- [[https://www.w3.org/TR/xquery-31/]]
+- [[https://www.w3.org/TR/xpath-31/]]
+  
 * Tools
 ** [[http://saxon.sourceforge.net/][Saxon]]
 
@@ -14,7 +21,7 @@ xidel -s --output-format=xml --xpath "//table/following-sibling::*[//*[@id='prin
 #+end_src
 
 ** xmllint
-https://gitlab.gnome.org/GNOME/libxml2
+- [[https://gitlab.gnome.org/GNOME/libxml2]]
 
 #+begin_src bash :results output
 	xmllint 2>&1
@@ -370,9 +377,9 @@ xml val -e -s ./test.xsd ./mytest.xml
 #+end_src
 
 ** XML::Twig
-https://www.systutorials.com/docs/linux/man/1-xml_split/
-https://www.systutorials.com/docs/linux/man/1-xml_grep/
-
+- [[https://www.systutorials.com/docs/linux/man/1-xml_split/]]
+- [[https://www.systutorials.com/docs/linux/man/1-xml_grep/]]
+  
 #+begin_src bash :results output
 xml_grep
 #+end_src
@@ -508,6 +515,11 @@ xsdata samples/order.xsd --output plantuml --package uml_gen
 
 * Topics
 ** XPath                                        :query_language:
+- [[https://developer.mozilla.org/en-US/docs/Web/XPath]]
+- [[https://www.benibela.de/documentation/internettools/xpath-functions.html]]
+- [[https://stackoverflow.com/questions/22214071/xpath-how-to-select-a-range-of-nodes-in-the-node-set]]
+- [[https://towardsdatascience.com/xpath-for-python-89f4423415e0]]
+  
 #+NAME: Example Code
 #+begin_src xpath :results output
 # display the last names of all people in the doc
@@ -569,3 +581,4 @@ def val_xml(xpath, val) -> list:
 def record_xml(xpath, name, val) -> list:
     return sub_xml(xpath, name) + val_xml(f"{xpath}/{name}", val)
 #+end_src
+* Links

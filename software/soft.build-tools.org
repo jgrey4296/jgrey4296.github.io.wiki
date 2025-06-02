@@ -3,11 +3,11 @@
 
 * Main
 ** dotnet
-https://learn.microsoft.com/en-gb/dotnet/core/tools/
-https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/
-https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/types/boxing-and-unboxing
-https://github.com/quozd/awesome-dotnet
-https://terminalroot.com/how-to-install-csharp-on-ubuntu-and-getting-started/
+- [[https://learn.microsoft.com/en-gb/dotnet/core/tools/]]
+- [[https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/]]
+- [[https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/types/boxing-and-unboxing]]
+- [[https://github.com/quozd/awesome-dotnet]]
+- [[https://terminalroot.com/how-to-install-csharp-on-ubuntu-and-getting-started/]]
 
 #+begin_src bash :results output
 	dotnet --help
@@ -193,9 +193,9 @@ dotnet add [proj] package [package]
 *** ASDF                                          :elixir:erlang:
 vms: https://github.com/asdf-vm/asdf
 
-https://samuelmullen.com/articles/customizing_elixirs_iex
-https://itnext.io/a-collection-of-tips-for-elixirs-interactive-shell-iex-bff5e177405b?gi=3b2000b5d04b
-https://subscription.packtpub.com/book/programming/9781784397517/5/ch05lvl1sec59/connecting-nodes
+- [[https://samuelmullen.com/articles/customizing_elixirs_iex]]
+- [[https://itnext.io/a-collection-of-tips-for-elixirs-interactive-shell-iex-bff5e177405b?gi=3b2000b5d04b]]
+- [[https://subscription.packtpub.com/book/programming/9781784397517/5/ch05lvl1sec59/connecting-nodes]]
 
 #+NAME: asdf-usage
 #+begin_src bash :results output
@@ -286,8 +286,8 @@ Node.list
 #+end_src
 
 *** Mix                                           :elixir:
-https://hexdocs.pm/mix/Mix.html
-https://elixir-lang.org/getting-started/mix-otp/introduction-to-mix.html
+- [[https://hexdocs.pm/mix/1.18.4/Mix.html][Mix Build tool]]
+- [[https://elixir-lang.org/getting-started/mix-otp/introduction-to-mix.html]]
 
 #+NAME: mix usage
 #+begin_src bash :results output
@@ -312,14 +312,14 @@ The --help and --version options can be given instead of a task for usage and ve
 #+end_example
 
 *** Rebar                                        :erlang:
-https://rebar3.org/docs/
+- [[https://rebar3.org/docs/]]
 
 ** Haskell
 *** Cabal
 ** Javascript
 *** Grunt
-https://gruntjs.com/getting-started
-http://adrianmejia.com/blog/2014/10/07/grunt-js-tutorial-from-beginner-to-ninja/
+- [[https://gruntjs.com/getting-started]]
+- [[http://adrianmejia.com/blog/2014/10/07/grunt-js-tutorial-from-beginner-to-ninja/]]
 
 #+begin_src bash :results output
 	grunt --help
@@ -416,15 +416,16 @@ npm@10.2.4 /snap/node/8284/lib/node_modules/npm
 
 ** JVM
 *** Ant
-https://ant.apache.org/manual/index.html
+- [[https://ant.apache.org/manual/index.html]]
 
 *** Gradle                                        :java:
-https://docs.gradle.org/current/userguide/userguide.html
-https://docs.gradle.org/current/kotlin-dsl/index.html
+- [[https://docs.gradle.org/current/userguide/userguide.html]]
+- [[https://docs.gradle.org/current/kotlin-dsl/index.html]]
+- [[https://gradle.org/guides/#getting-started]]
 
 **** Startup
 ***** gradle.properties
-https://docs.gradle.org/current/userguide/build_environment.html#sec:gradle_configuration_properties
+- [[https://docs.gradle.org/current/userguide/build_environment.html#sec:gradle_configuration_properties]]
 ***** init.gradle.kts
 ***** settings.gradle.kts
 creates Settings objects.
@@ -440,14 +441,14 @@ gradle.beforeProject {}
 gradle.afterProject {}
 tasks.whenTaskAdded {}
 
-https://docs.gradle.org/current/kotlin-dsl/gradle/org.gradle.api/-task/index.html
-https://docs.gradle.org/current/kotlin-dsl/gradle/org.gradle.api/-project/index.html
+- [[https://docs.gradle.org/current/kotlin-dsl/gradle/org.gradle.api/-task/index.html]]
+- [[https://docs.gradle.org/current/kotlin-dsl/gradle/org.gradle.api/-project/index.html]]
 
 ***** build.gradle.kts
 task actions (doFirst, doLast..)
 
 **** buildSrc
-https://docs.gradle.org/current/userguide/organizing_gradle_projects.html#sec:build_sources
+- [[https://docs.gradle.org/current/userguide/organizing_gradle_projects.html#sec:build_sources]]
 
 allows extraction of build logic into plugins.
 is essentially a subproject, so use a buildSrc/build.gradle.kts
@@ -468,9 +469,9 @@ keytool
 #+end_src
 
 *** Sdkman!
-https://sdkman.io/
-available jdks: https://sdkman.io/jdks
-available sdks: https://sdkman.io/sdks
+- [[https://sdkman.io/]]
+- [[https://sdkman.io/jdks][JDKs]]
+- [[https://sdkman.io/sdks][SDKs]]
 
 #+NAME: subshell setup
 #+begin_src bash :results output
@@ -501,7 +502,7 @@ sdk version
 Use '.sdkmanrc' files to setup local environments
 
 **** Sdkmanager                                   :android:java:
-https://developer.android.com/tools/sdkmanager
+- [[https://developer.android.com/tools/sdkmanager][sdkmanager]]
 management of different jdks and android sdk's
 
 ***** Linux Install
@@ -517,10 +518,10 @@ activate as necessary
 
 ** Lisp
 *** Doom                                          :emacs:
-https://github.com/doomemacs/doomemacs/blob/master/docs/index.org
+- [[https://github.com/doomemacs/doomemacs/blob/master/docs/index.org][Doom]]
 
 *** Emacs Straight Recipes                        :emacs:
-https://github.com/radian-software/straight.el#the-recipe-format
+- [[https://github.com/radian-software/straight.el#the-recipe-format]]
 
 #+begin_src elisp
 ;; Disable Byte Compilation
@@ -535,7 +536,7 @@ https://github.com/radian-software/straight.el#the-recipe-format
 
 ** Ocaml / Coq
 *** Opam
-https://opam.ocaml.org/
+- [[https://opam.ocaml.org/]]
 
 #+NAME: opam run
 #+begin_src bash :results output
@@ -1094,7 +1095,7 @@ BUGS
 
 ** Python
 *** Build
-https://build.pypa.io/en/latest/
+- [[https://build.pypa.io/en/latest/]]
 #+begin_src bash :results output
 python -m build ./
 #+end_src
@@ -1105,9 +1106,10 @@ twine upload -u __token__ -p {password} ./dist/*
 #+end_src
 
 *** Conda                                         :python:
-https://conda.io/projects/conda/en/latest/user-guide/index.html
+- [[https://conda.io/projects/conda/en/latest/user-guide/index.html]]
+
 *** Mamba
-https://mamba.readthedocs.io/en/latest/index.html
+- [[https://mamba.readthedocs.io/en/latest/index.html]]
 
 #+begin_src bash :results output
   # export a yaml spec of the current env
@@ -1122,39 +1124,39 @@ https://mamba.readthedocs.io/en/latest/index.html
 #+end_src
 
 *** Pip                                           :python:
-https://pip.pypa.io/en/stable/
-https://github.com/bndr/pipreqs
-https://github.com/jgonggrijp/pip-review
+- [[https://pip.pypa.io/en/stable/]]
+- [[https://github.com/bndr/pipreqs]]
+- [[https://github.com/jgonggrijp/pip-review]]
 
-https://devsjc.github.io/blog/20240627-the-complete-guide-to-pyproject-toml/
+- [[https://devsjc.github.io/blog/20240627-the-complete-guide-to-pyproject-toml/]]
 
 #+begin_src bash :results output
 pip install [opt]
 #+end_src
 
 *** Poetry                                        :python:
-https://python-poetry.org/docs/master/
+- [[https://python-poetry.org/docs/master/]]
 
 *** Scons                                         :python:
-https://scons.org/doc/production/HTML/scons-user.html
+- [[https://scons.org/doc/production/HTML/scons-user.html]]
 
 *** uv
-https://docs.astral.sh/uv/
+- [[https://docs.astral.sh/uv/]]
 
 ** Ruby
 *** RubyGems                                      :ruby:
-https://guides.rubygems.org/
+- [[https://guides.rubygems.org/]]
 
 ** Rust
 *** Cargo                                         :rust:
-https://doc.rust-lang.org/cargo/
-https://stackoverflow.com/questions/37586216/step-by-step-interactive-debugger-for-rust
+- [[https://doc.rust-lang.org/cargo/]]
+- [[https://stackoverflow.com/questions/37586216/step-by-step-interactive-debugger-for-rust]]
 
 remove ~/.cargo/packages.cache if it locks
-https://github.com/rust-lang/cargo/issues/9742
+- [[https://github.com/rust-lang/cargo/issues/9742]]
 
 *** rustup                                        :rust:
-https://rust-lang.github.io/rustup/
+- [[https://rust-lang.github.io/rustup/]]
 
 #+begin_src bash
 rustup component add rustfmt-preview rustfix clippy rust-analyzer rust-gdb
@@ -1162,14 +1164,15 @@ rustup component add rustfmt-preview rustfix clippy rust-analyzer rust-gdb
 
 
 ** Meson
-https://mesonbuild.com/
+- [[https://mesonbuild.com/]]
+  
 ** Nix
-https://nixos.org/manual/nix/stable/introduction.html
+- [[https://nixos.org/manual/nix/stable/introduction.html]]
 
 
 ** Make                                           :cli:
-https://www.gnu.org/software/make/manual/make.html
-https://www.gnu.org/software/automake/manual/automake.html#Autotools-Introduction
+- [[https://www.gnu.org/software/make/manual/make.html]]
+- [[https://www.gnu.org/software/automake/manual/automake.html#Autotools-Introduction]]
 
 #+begin_src bash :results output
 	make --help
@@ -1290,5 +1293,5 @@ grunt.loadNpmTasks('grunt-contrib-****');
 
 * Links
 
-http://adrianmejia.com/blog/2014/10/07/grunt-js-tutorial-from-beginner-to-ninja/
-http://gruntjs.com/sample-gruntfile
+- [[http://adrianmejia.com/blog/2014/10/07/grunt-js-tutorial-from-beginner-to-ninja/]]
+- [[http://gruntjs.com/sample-gruntfile]]

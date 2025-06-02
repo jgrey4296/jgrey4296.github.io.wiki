@@ -1,13 +1,15 @@
 #+title: CCalc
 #+STARTUP: reference
 
-* Infrastructure
+* Main
+
+** Infrastructure
 #+begin_src bash :results output
    # start swipl6 with ccal loaded:
    swipl6 -f path/to/ccalc.pl
 #+end_src
 
-** System Dependencies
+*** System Dependencies
 Needs swi-prolog < 7
 So rebuild from the git ref 406202420c of [[https://github.com/SWI-Prolog/swipl][swipl]]
 
@@ -17,35 +19,35 @@ Make sure to add the compiler flags *brew info readline* suggests.
 Solvers need to be put in a os specific (eg: *Darwin*) solvers subdir.
 [[https://stackoverflow.com/questions/3987683][Homebrew install specific version]]
 
-** solvers
+*** solvers
 For Solvers, use [[https://github.com/roberto-bayardo/relsat][relsat]].
 [[https://gitlab.com/HenryKautz/Walksat][Walksat]] also compiles but doesn't output solutions.
 
-* Syntax
-** Fluents and Actions
+** Syntax
+*** Fluents and Actions
     Types:
 
-    simpleFluent.
-    inertialFluent.
-    additiveFluent(type).
+    - simpleFluent.
+    - inertialFluent.
+    - additiveFluent(type).
 
-    sdFluent
-    ? rigid
+    - sdFluent
+    - ? rigid
 
-    action.
-    exogenousAction.
-    attribute of Action.
-    additiveAction(type).
-    ? abAction
+    - action.
+    - exogenousAction.
+    - attribute of Action.
+    - additiveAction(type).
+    - ? abAction
 
-***    #+NAME: Simple example
+**** #+NAME: Simple example
     #+begin_src ccalc
     :- constants
     p :: inertialFluent(0..3);
     a :: exogenousAction.
     #+end_src
 
-** Transitions
+*** Transitions
     Define movements between states, using actions
     underlying language is "caused X if Y"
 
@@ -121,17 +123,17 @@ For Solvers, use [[https://github.com/roberto-bayardo/relsat][relsat]].
     after #1 = var(sort(#1),-1) where is_constant(#1).
 :END:
 
-*** #+NAME: Simple Actions
+**** #+NAME: Simple Actions
     #+begin_src prolog
     a causes c.
     a causes c=1 if c=0.
     nonexecutable a if c=3.
     #+end_src
 
-** Variables
+*** Variables
     Uppercase as standard in prolog.
 
-*** #+NAME: Simple Variables
+**** #+NAME: Simple Variables
     #+begin_src prolog
     :- variables
     I :: 0..2.
@@ -139,9 +141,9 @@ For Solvers, use [[https://github.com/roberto-bayardo/relsat][relsat]].
     a causes c=I+1 if c=I.
     #+end_src
 
-** Macros
+*** Macros
 
-*** #+NAME: Simple Macros
+**** #+NAME: Simple Macros
     #+begin_src prolog
     :- macros
     n -> 3.
@@ -150,10 +152,10 @@ For Solvers, use [[https://github.com/roberto-bayardo/relsat][relsat]].
     p :: inertialFluent(0..n).
     #+end_src
 
-** Queries
+*** Queries
     Defined as paths of node -> action -> node of maxstep length.
 
-*** #+NAME: Simple Queries
+**** #+NAME: Simple Queries
     #+begin_src prolog
     %% Calls for finding paths of length 1.
     :- query
@@ -170,17 +172,17 @@ For Solvers, use [[https://github.com/roberto-bayardo/relsat][relsat]].
     maxstep :: 1.
     #+end_src
 
-** Imports
+*** Imports
 
-*** #+NAME: Import example
+**** #+NAME: Import example
 #+begin_src ccalc :results value
 	:- include 'file.prolog'.
   %% Any definitions in file are now usable
 #+end_src
 
-* Sandbox
+** Sandbox
 
-** #+NAME: Non-Session Test
+*** #+NAME: Non-Session Test
    #+begin_src ccalc :results output :query 1
      :- macros
         n -> 10.
@@ -253,7 +255,7 @@ For Solvers, use [[https://github.com/roberto-bayardo/relsat][relsat]].
 
    #+end_example
 
-** #+NAME: test inertial
+*** #+NAME: test inertial
    #+begin_src ccalc :results output :query 1
    :- macros
       n -> 2.
@@ -286,7 +288,7 @@ For Solvers, use [[https://github.com/roberto-bayardo/relsat][relsat]].
 
    #+end_src
 
-** #+NAME: test action
+*** #+NAME: test action
    #+begin_src ccalc :results output :query 2
    %% noconcurrency.
 
@@ -412,7 +414,7 @@ For Solvers, use [[https://github.com/roberto-bayardo/relsat][relsat]].
 
    #+end_src
 
-** #+NAME: additive
+*** #+NAME: additive
    #+begin_src ccalc :results output :query 1
    %% noconcurrency.
 
@@ -456,8 +458,8 @@ nonexecutable sell(It) if buy(It).
 
 #+end_src
 
-** Sandbox Session
-*** #+NAME: Basic example
+*** Sandbox Session
+**** #+NAME: Basic example
    #+begin_src ccalc :results output :session test :as-file
      :- macros
         n -> 10.
@@ -497,7 +499,7 @@ nonexecutable sell(It) if buy(It).
         maxstep: c=10.
    #+end_src
 
-*** #+NAME: Coins Session Test
+**** #+NAME: Coins Session Test
 #+begin_src ccalc :results value :session test
    loadf 'coins.prolog'.
    #+end_src
@@ -506,7 +508,7 @@ nonexecutable sell(It) if buy(It).
    query 2.
    #+end_src
 
-*** #+NAME: Mytest Session
+**** #+NAME: Mytest Session
    #+begin_src ccalc :results output :session mytest :as-file
    noconcurrency.
 
@@ -586,62 +588,61 @@ nonexecutable sell(It) if buy(It).
    show_clauses.
    #+end_src
 
-* Zoo
-   [[https://www.cs.utexas.edu/users/tag/cc/examples/][Examples Source]]
+** Zoo
+- [[https://www.cs.utexas.edu/users/tag/cc/examples/][Examples Source]]
 
-   Giunchiglia et al:
-   [[file:examples/monkeys.prolog][Monkeys]]
-   [[file:examples/prediction.prolog][Prediction and Postdiction]]
-   [[file:examples/defeasible_rules.prolog][Defeasible Rules]]
-   [[file:examples/turkeys.prolog][Shooting Turkey]]
-   [[file:examples/work.prolog][Going to Work]]
-   [[file:examples/lifting.prolog][Lifing The Table]]
-   [[file:examples/pendulum.prolog][Pendulum]]
-   [[file:examples/publishing.prolog][Publishing]]
+*** Giunchiglia
+- [[file:examples/monkeys.prolog][Monkeys]]
+- [[file:examples/prediction.prolog][Prediction and Postdiction]]
+- [[file:examples/defeasible_rules.prolog][Defeasible Rules]]
+- [[file:examples/turkeys.prolog][Shooting Turkey]]
+- [[file:examples/work.prolog][Going to Work]]
+- [[file:examples/lifting.prolog][Lifing The Table]]
+- [[file:examples/pendulum.prolog][Pendulum]]
+- [[file:examples/publishing.prolog][Publishing]]
 
-   Akman et al:
-   [[file:examples/zoo.prolog][Zoo]]
-   [[file:examples/zoo_landscape.prolog][Zoo Landscape]]
-   [[file:examples/animals.prolog][Zoo Animals]]
-   [[file:examples/movement.prolog][Zoo Movement]]
-   [[file:examples/actions.prolog][Zoo Actions]]
-   [[file:examples/little_zoo.prolog][Little Zoo]]
+*** Akman
+- [[file:examples/zoo.prolog][Zoo]]
+- [[file:examples/zoo_landscape.prolog][Zoo Landscape]]
+- [[file:examples/animals.prolog][Zoo Animals]]
+- [[file:examples/movement.prolog][Zoo Movement]]
+- [[file:examples/actions.prolog][Zoo Actions]]
+- [[file:examples/little_zoo.prolog][Little Zoo]]
+- [[file:examples/traffic.prolog][Traffic]]
 
-   [[file:examples/traffic.prolog][Traffic]]
+*** Lifschitz
+- [[file:examples/airport-domain.prolog][Airport Domain]]
+- [[file:examples/airport-problem.prolog][Airport Problem]]
 
-   Lifschitz et al:
-   [[file:examples/airport-domain.prolog][Airport Domain]]
-   [[file:examples/airport-problem.prolog][Airport Problem]]
+*** Lee and Lifschitz
+- [[file:examples/spacecraft.prolog][Spacecraft Domain]]
+- [[file:examples/spacecraft-test.prolog][Spacecraft Example]]
+- [[file:examples/buying.prolog][Buying and Selling Domain]]
+- [[file:examples/buying-test.prolog][Buying Example]]
+- [[file:examples/mcp.prolog][Missionaries and Cannibals]]
+- [[file:examples/mcp-test.prolog][Missionaries and Cannibals Test]]
 
-   Lee and Lifschitz:
-   [[file:examples/spacecraft.prolog][Spacecraft Domain]]
-   [[file:examples/spacecraft-test.prolog][Spacecraft Example]]
-   [[file:examples/buying.prolog][Buying and Selling Domain]]
-   [[file:examples/buying-test.prolog][Buying Example]]
-   [[file:examples/mcp.prolog][Missionaries and Cannibals]]
-   [[file:examples/mcp-test.prolog][Missionaries and Cannibals Test]]
-
-   Other:
-   [[file:examples/hanoi.prolog][Hanoi]]
-   [[file:examples/bw.prolog][Blocks World Description]]
-   [[file:examples/bw-test.prolog][Blocks World Problem]]
+*** Other
+- [[file:examples/hanoi.prolog][Hanoi]]
+- [[file:examples/bw.prolog][Blocks World Description]]
+- [[file:examples/bw-test.prolog][Blocks World Problem]]
 
 * Links
-[[https://www.cs.utexas.edu/users/tag/cc/][The Causal Calculator]]
-[[http://www.cs.utexas.edu/users/tag/mad/][MAD]]
-[[https://www.cs.utexas.edu/users/tag/cc/tutorial/toc.html][Online Tutorial]].
+- [[https://www.cs.utexas.edu/users/tag/cc/][The Causal Calculator]]
+- [[http://www.cs.utexas.edu/users/tag/mad/][MAD]]
+- [[https://www.cs.utexas.edu/users/tag/cc/tutorial/toc.html][Online Tutorial]]
 
-http://homepage.divms.uiowa.edu/~hzhang/sato.html
-http://reasoning.eas.asu.edu/cplus2asp/obtaining_cplus2asp.html
-http://vlsicad.eecs.umich.edu/BK/Slots/cache/sat.inesc.pt/~jpms/grasp/
-http://www.bayardo.org/resources.html
-http://www.cs.rochester.edu/u/kautz/
-http://www.cs.utexas.edu/users/tag/cc/ccalc.html
-http://www.princeton.edu/~chaff/software.html
-https://en.wikipedia.org/wiki/Action_language
-https://github.com/roberto-bayardo/google-extremal-sets
-https://github.com/roberto-bayardo/relsat
-https://github.com/samidhtalsania/Cplus2ASP
-https://github.com/samidhtalsania/Cplus2ASP/tree/master
-https://home.mis.u-picardie.fr/~cli/EnglishPage.html
-https://www.cs.utexas.edu/users/tag/cc/tutorial/toc.html
+- [[http://homepage.divms.uiowa.edu/~hzhang/sato.html]]
+- [[http://reasoning.eas.asu.edu/cplus2asp/obtaining_cplus2asp.html]]
+- [[http://vlsicad.eecs.umich.edu/BK/Slots/cache/sat.inesc.pt/~jpms/grasp/]]
+- [[http://www.bayardo.org/resources.html]]
+- [[http://www.cs.rochester.edu/u/kautz/]]
+- [[http://www.cs.utexas.edu/users/tag/cc/ccalc.html]]
+- [[http://www.princeton.edu/~chaff/software.html]]
+- [[https://en.wikipedia.org/wiki/Action_language]]
+- [[https://github.com/roberto-bayardo/google-extremal-sets]]
+- [[https://github.com/roberto-bayardo/relsat]]
+- [[https://github.com/samidhtalsania/Cplus2ASP]]
+- [[https://github.com/samidhtalsania/Cplus2ASP/tree/master]]
+- [[https://home.mis.u-picardie.fr/~cli/EnglishPage.html]]
+- [[https://www.cs.utexas.edu/users/tag/cc/tutorial/toc.html]]

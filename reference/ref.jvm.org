@@ -6,11 +6,12 @@
 see [[file:env_management.org::*jvm][jvm envs]]
 
 * Kotlin
-https://kotlin-quick-reference.com/025-R-kotlin-repl.html
-https://kotlinlang.org/docs/home.html
+- [[https://kotlinlang.org/docs/home.html]]
+- [[https://khan.github.io/kotlin-for-python-developers/]]
+- [[https://typealias.com/guides/illustrated-guide-covariance-contravariance/]]
 
 * Java
-https://docs.oracle.com/en/java/javase/23/
+- [[https://docs.oracle.com/en/java/javase/23/]]
 
 ** Java SE
 Standard Edition
@@ -24,37 +25,44 @@ Enterprise
 ** JDK
 
 * Java VMs
-https://sdkman.io/jdks
+- [[https://sdkman.io/jdks]]
 
 ** GraalVM
-https://docs.oracle.com/en/graalvm
+- [[https://docs.oracle.com/en/graalvm]]
 
 ** Temurin
-https://projects.eclipse.org/projects/adoptium.temurin
+- [[https://projects.eclipse.org/projects/adoptium.temurin]]
 
 ** Corretto
-https://aws.amazon.com/corretto/
+- [[https://aws.amazon.com/corretto/]]
 
 ** Mandrel
-https://github.com/graalvm/mandrel
-
+- [[https://github.com/graalvm/mandrel]]
 
 ** OpenJDK
-https://www.microsoft.com/openjdk
-https://jdk.java.net/
+- [[https://www.microsoft.com/openjdk]]
+- [[https://jdk.java.net/]]
 
 
 * SDKs
-https://sdkman.io/sdks
+- [[https://sdkman.io/sdks]]
 
 * Android
-https://developer.android.com/index.html
-https://developer.android.com/reference/packages
-https://developer.android.com/jetpack/androidx/explorer
-https://developer.android.com/jetpack/androidx/releases/compose
-https://developer.android.com/reference
-https://developer.android.com/reference/tools/gradle-api
-
+- [[https://developer.android.com/reference][API]]
+- [[https://developer.android.com/reference/packages][Package Index]]
+- [[https://developer.android.com/studio/command-line/adb][ADB]]
+  
+- [[https://developer.android.com/docs/]]
+- [[https://developer.android.com/games/engines/godot/godot-configure]]
+- [[https://developer.android.com/jetpack/androidx/explorer]]
+- [[https://developer.android.com/jetpack/androidx/releases/compose]]
+- [[https://developer.android.com/reference/tools/gradle-api]]
+- [[https://developer.android.com/reference]]
+- [[https://developer.android.com/studio/build]]
+- [[https://developer.android.com/studio/workflow]]
+- [[https://developer.android.com/training/basics/firstapp/creating-project.html]]
+- [[https://developer.android.com/training/index.html]]
+  
 ** adb
 Assuming adb is connected:
 #+NAME: Running an app on hardware
@@ -69,12 +77,14 @@ adb shell
 #+end_src
 
 ** deleting bloat
-https://www.androidpolice.com/how-to-delete-samsung-apps/
-https://technastic.com/remove-samsung-bloatware-safe-to-remove-apps/
+- [[https://www.androidpolice.com/how-to-delete-samsung-apps/]]
+- [[https://technastic.com/remove-samsung-bloatware-safe-to-remove-apps/]]
 
 ** cli tools
-https://developer.android.com/tools
+- [[https://developer.android.com/tools]]
 
 * Links
-https://developer.android.com/docs/
-https://developer.android.com/studio/build
+
+- [[https://android-developers.googleblog.com/2009/04/creating-input-method.html]]
+- [[https://android.googlesource.com/platform/packages/inputmethods/LatinIME]]
+- [[https://developer.android.com/]]

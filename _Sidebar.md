@@ -48,7 +48,7 @@
 
 ### Documents
 
-- [bibtex](./docs.bibtex) 
+- [citations](./docs.citations) 
 - [ditaa](./docs.ditaa) 
 - [doc_gen](./docs.doc_gen) 
 - [epub](./docs.epub) 

@@ -1,8 +1,14 @@
-#+TITLE: CLIPS Notes
+#+TITLE: Rule Engine Notes
 #+STARTUP: reference
 
 * Main
 ** CLIPS
+- [[https://www.clipsrules.net/]]
+- [[https://github.com/aleixpb2/AI_CLIPS]]
+- [[https://github.com/gitonga123/CLIPS]]
+- [[https://github.com/hsmfawaz/Chat-Bot-Using-python-and-ClIPS]]
+- [[https://github.com/rohinikar/Expert-Systems-Programs]]
+
 *** Command line
 Version 6.30 on sourceforge has a command line executable
 Versions 6.40+ do not.
@@ -64,11 +70,12 @@ all
 #+end_src
 
 
-** drools
-http://docs.jboss.org/drools/release/6.3.0.Final/drools-docs/html_single/index.html
-http://legacy.drools.codehaus.org/Rete
-http://www.jbug.jp/trans/jboss-rules3.0.2/ja/html/bk01-toc.html
-https://docs.drools.org/7.73.0.Final/drools-docs/html_single/index.html
-https://docs.jboss.org/drools/release/5.2.0.Final/drools-expert-docs/html/ch03.html
+** Drools
+- [[https://www.drools.org/][Homepage]]
+- [[https://www.drools.org/learn/documentation.html][Docs]]
+- [[http://docs.jboss.org/drools/release/6.3.0.Final/drools-docs/html_single/index.html]]
+- [[http://www.jbug.jp/trans/jboss-rules3.0.2/ja/html/bk01-toc.html]]
+- [[https://docs.drools.org/7.73.0.Final/drools-docs/html_single/index.html]]
+- [[https://docs.jboss.org/drools/release/5.2.0.Final/drools-expert-docs/html/ch03.html]]
 
 * Links

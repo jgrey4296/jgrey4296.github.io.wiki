@@ -2,9 +2,9 @@
 
 * Pdf Tools
 ** exiftool
-https://exiftool.org/ - tag groups here
-https://exiftool.org/exiftool_pod.html - man page
-https://exiftool.org/TagNames/index.html - tag names
+- [[https://exiftool.org/]]
+- [[https://exiftool.org/exiftool_pod.html][Usage]]
+- [[https://exiftool.org/TagNames/index.html][Tag Names]]
 
 *** Usage
 #+begin_src bash :results output
@@ -18,9 +18,6 @@ exiftool -tag=value a/file.pdf
 # output in json:
 exiftool -j a/file.pdf
 #+end_src
-
-
-
 
 *** Custom XMP Namespace
 #+begin_src perl :results output
@@ -79,8 +76,9 @@ exiftool -bibtex:entry="{type="blah", publisher="blah"}"
 exiftool -bibtex:entryjournal="awegaweg"
 #+end_src
 
-
 ** pdfimages
+- [[https://poppler.freedesktop.org/]]
+- [[https://www.xpdfreader.com/pdfimages-man.html]]
 
 #+NAME: pdfimages
 #+begin_src bash :results output
@@ -114,7 +112,7 @@ Usage: pdfimages [options] <PDF-file> <image-root>
 :END:
 
 ** pdftk
-https://www.pdflabs.com/docs/pdftk-man-page/
+- [[https://www.pdflabs.com/docs/pdftk-man-page/]]
 
 #+begin_src bash
 exiftool file.pdf
@@ -147,6 +145,7 @@ InfoValue: Blah,Blee
 #+end_src
 
 ** pdftotext
+- [[https://poppler.freedesktop.org/]]
 #+begin_src bash :results output
 pdftotext [options] <PDF-file> [<text-file>]
 #+end_src
@@ -187,18 +186,21 @@ Usage: pdftotext [options] <PDF-file> [<text-file>]
 
 ** python exif
 https://gitlab.com/TNThieding/exif
+#+begin_src python :results output
 import exif
 with open(file, 'rb') as f:
-data = exif.Image(f)
+    data = exif.Image(f)
 
-then delete the user_comment, set it,
-and write to a file using data.get_file()
+# then delete the user_comment, set it,
+# and write to a file using data.get_file()
+#+end_src
+
 ** qpdf
-https://github.com/qpdf/qpdf
-https://qpdf.readthedocs.io/en/stable/
+- [[https://github.com/qpdf/qpdf]]
+- [[https://qpdf.readthedocs.io/en/stable/]]
 
 #+begin_src bash :results output
-	qpdf {file} [options] {file}
+qpdf {file} [options] {file}
 #+end_src
 
 #+begin_src bash :results output
@@ -211,9 +213,9 @@ qpdf --requires-password {file}
 # Remove owner restrictions
 qpdf --decrypt {file} {unlocked_file}
 #+end_src
-** gs
-https://www.ghostscript.com/
-https://ghostscript.readthedocs.io/en/latest/API.html
+Ghostscript / gs
+- [[https://www.ghostscript.com/]]
+- [[https://ghostscript.readthedocs.io/en/latest/API.html]]
 
 #+begin_src bash :results output
 man gs
@@ -595,6 +597,8 @@ AUTHOR
 10.01.2                          27 March 2023                           GS(1)
 #+end_example
 
+* Howto
+
 ** images to pdf
 #+NAME: image to pdf generation
 #+begin_src bash :results value
@@ -604,4 +608,4 @@ img2pdf --output `?`.pdf --pagesize A4 --auto-orient ?
 pdftk * cat output diagrams.pdf
 #+end_src
 * Links
-https://www.overleaf.com/learn/latex/An_introduction_to_tagged_PDF_files%3A_internals_and_the_challenges_of_accessibility
+- [[https://www.overleaf.com/learn/latex/An_introduction_to_tagged_PDF_files%3A_internals_and_the_challenges_of_accessibility]]

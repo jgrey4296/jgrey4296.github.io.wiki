@@ -1,8 +1,10 @@
 #+title: Versu / Prompter
 #+STARTUP: reference
-* Reference
+
+* Prompter
+** Reference
 Needs to be in .prompter files
-** Headings:
+*** Headings:
    For the main prompter file, rather than charactes, dealt with below
    Surrounded by triple *'s
    *** Cast *** etc.
@@ -10,7 +12,7 @@ Needs to be in .prompter files
    Requires:
    *Cast*, *Scenario* and *Scene*'s
 
-** Casting
+*** Casting
 
    {*Free* Role} ... {*Defined* Character}
 
@@ -23,7 +25,7 @@ Needs to be in .prompter files
 
    This uses age, gender, sex orientation, wealth, social class, and genre.
 
-** New Characters
+*** New Characters
 
    New characters are marked:
    Manager (unique to this story) ... Bob
@@ -41,26 +43,26 @@ Needs to be in .prompter files
 
    Where personality can be:
 
-*** Age
+**** Age
     adolescent, young, middle-aged, older, old
 
-*** Gender
+**** Gender
     male, female, man, woman.
     Can be unspecified.
 
-*** Orientation
+**** Orientation
     straight, gay,
     attracted to women, attracted to men,
     attracted to people of ambiguous gender
 
-*** Wealth
+**** Wealth
     poor, independently wealthy, rich
 
-*** Class
+**** Class
     servant, upper class
     Servants speak only when spoken to, or when they must.
 
-*** Traits
+**** Traits
     agreeable, apologetic, assertive,
     bully,
     cheerful, closed, clumsy, combative, combative when provoked, conscientious, courteous
@@ -85,13 +87,13 @@ Needs to be in .prompter files
 
     Use a comma separated list "An older man, blah, blah, blah and blah."
 
-*** Concerns
+**** Concerns
     "He/she is concerned with {} but not {} or {}"
 
-*** Reputation
+**** Reputation
     By reputation {} is {} - "[He is known for ...", but not {} - "{}".
 
-*** Back Story
+**** Back Story
     Optional memories on subjects.
     designate with the *** Back story *** heading
 
@@ -99,12 +101,12 @@ Needs to be in .prompter files
     On {}: {}
     >> {}
 
-*** Personal Dialogue
+**** Personal Dialogue
     On particular topics:
 
     About {}: {}
 
-** Speeches
+*** Speeches
    *Limitation*: No single or double quotes in text.
 
    {name} : {Text}
@@ -136,7 +138,7 @@ Needs to be in .prompter files
    Anyone but {Name} : {Text}
    Anyone {genre} : {Text}
 
-*** Expansions
+**** Expansions
     *limitation*: Can't be used in variant texts
     [I] - Speaker, as subject
     [me] - Speaker, as object
@@ -147,7 +149,7 @@ Needs to be in .prompter files
     and gender neutral pronouns.
 
 
-*** Manners of Speaking
+**** Manners of Speaking
     {Name} ({MoS, MoS...}) : {Text}
 
     Changing mind:
@@ -155,7 +157,7 @@ Needs to be in .prompter files
 
     {Name} (advancing the plot) : {Text}
 
-**** Manners of speaking base
+***** Manners of speaking base
 
      assertively, agreeably, aloof, avoiding leadership, acting unhealthy, acting healthy
      airing family laundry, acting feminine, acting masculine
@@ -187,14 +189,14 @@ Needs to be in .prompter files
      very rudely, very stupidly, very cleverly, virtuously
 
 
-**** Adopting MoS
+***** Adopting MoS
 
      adopting...
      friendship, sensitivity, leadership, confidence, judgment, accomplishments, constitution, style,
      status, intelligence, funny, manners, propriety, virtue, attractive,
      faithful, piety, menace, wordliness
 
-**** Manners of directed speaking
+***** Manners of directed speaking
 
      making fun of X
      insulting X
@@ -246,7 +248,7 @@ Needs to be in .prompter files
 
 
 
-*** Emotion
+**** Emotion
 
     {Name} : {Text}
     ([he]/it/they become(s) {Emotion} - {Text})
@@ -254,12 +256,12 @@ Needs to be in .prompter files
     *Eg:*
     ([he] becomes visibly embarressed - "That dreadful man is calling")
 
-**** Emotion list
+***** Emotion list
      amused, angry, annoyed, devastated
      embarrassed, frightened, happy,
      humiliated, pleased, sad, surprised, worried
 
-** Conversations
+*** Conversations
 
    (About {} and {})
 
@@ -272,7 +274,7 @@ Needs to be in .prompter files
 
    (Later, about {} and {})
 
-*** Branching
+**** Branching
     //For branching diagrams: prompter -i
 
     (a) {Name} : {Text}
@@ -288,7 +290,7 @@ Needs to be in .prompter files
     (bb) {Name} : {Text}
     (>) : {Name} : {Text}
 
-*** Conditional Speech
+**** Conditional Speech
 
     (a) (if {name} is {emotion}) {name} : {text}
 
@@ -304,7 +306,7 @@ Needs to be in .prompter files
 
     after talk about X.
 
-*** Topics of conversation
+**** Topics of conversation
     //before a conversation
     (About the {object})
     (Going on to {topic} and {name})
@@ -316,7 +318,7 @@ Needs to be in .prompter files
     //Conditionally on the topic already being active:
     (Continuing on the {topic})
 
-** Scenes
+*** Scenes
    Expected structure:
    1) Scenes
    2) made up of conversations
@@ -335,11 +337,11 @@ Needs to be in .prompter files
    Can also *restrict* scenes from using character quips and smalltalk:
    (Conversation is restricted.)
 
-*** Chapter headings
+**** Chapter headings
     *** Scene - Blah ***
     (A chapter called "Bloo" begins.)
 
-*** Ending Scenes
+**** Ending Scenes
     *(End...)* stage directions:
     (End if {CONDITION}.)
     (End if {condition} and go to {scene}.)
@@ -353,13 +355,13 @@ Needs to be in .prompter files
     *Implicit scene end:*
     (End after 10000 ticks. "Time passes.")
 
-**** Player Ending a scene:
+***** Player Ending a scene:
      (End on option "{LoD}" and go to {scene}. {Text})
 
      (End on option "{LoD}" if 50 ticks have passed and
      go to {scene}. "{Text}")
 
-** Choices
+*** Choices
 
    {Scene declaration}
 
@@ -372,7 +374,7 @@ Needs to be in .prompter files
    (if {condition}) Choice ({choiceOpt}) : {Text}
    -- {Text}
 
-** *Conditions*
+*** *Conditions*
    Types:
    {n} ticks have passed.
    {name} is in {location}.
@@ -391,12 +393,12 @@ Needs to be in .prompter files
 
    if {name} rates {name}'s {quality} as {level}
 
-*** *Restraints*:
+**** *Restraints*:
     insane, socially outcast, unconscious,
     asleep, furious, sulking, weeping
 
 
-** Locations
+*** Locations
    Uses "*** Scenario ***" prompt.
    Only stage directions, no speech.
    Locations an be indoors or outdoors.
@@ -404,7 +406,7 @@ Needs to be in .prompter files
    The main office is indoors. "Its the center of cubicle land."
    Dave's office and Patrick's desk are next to the main office.
 
-** Props
+*** Props
    The {object} and the {object} are props in {location}.
    The {object} is a portable prop in {location}.
    The {object} is a prop carried by {name}.
@@ -412,7 +414,7 @@ Needs to be in .prompter files
    The {location} is hosted by {name}.
    The {location} is hosted by {name} and {name}.
 
-** Movement
+*** Movement
    Enable movement between rooms:
    (Characters can walk around.)
 
@@ -424,7 +426,7 @@ Needs to be in .prompter files
    {name} : {speech}
    ({name} carries the {object}.)
 
-** Relationships
+*** Relationships
    	A is a relative of B
 	A is an estranged relative of B
 	A is a close relative of B
@@ -445,14 +447,14 @@ Needs to be in .prompter files
 	A is the boss of B
 	A is an employee of B
 
-** Views on others qualities
+*** Views on others qualities
     Speech annotations will modify assessments:
     Stage directions can set assessments:
     {name} rates {name}'s {quality} as {level}.
     *display to others an assessment*:
     {name} openly rates his own {quality} as {level}
 
-*** Qualities:
+**** Qualities:
 	 quality as a parent
 	 quality as a child
 	 quality as a sibling
@@ -484,7 +486,7 @@ Needs to be in .prompter files
 
 
 
-*** Levels
+**** Levels
     terrible, very bad, bad, fairly bad,
     neutral
     fairly good, good, very good, excellent
@@ -498,7 +500,7 @@ Needs to be in .prompter files
 
     *percentages*
 
-** Beliefs
+*** Beliefs
    it is important to be {quality}
    *three states*:
    do, don't neutral.
@@ -507,13 +509,13 @@ Needs to be in .prompter files
 
    (Linus thinks it is important to be intelligent.)
 
-** Activities
+*** Activities
    Similar to scenes. Of the Form:
 
    *** Activity - {Instruction} ("{Text}", {conditions})
    Narration : {Text}
 
-*** Physical Activities
+**** Physical Activities
     Observe X, Observe X closely,
     Listen to X in the distance, Observe X at a distance,
     Read X
@@ -538,19 +540,19 @@ Needs to be in .prompter files
     X may die.
     X may have sex.
 
-** Events
+*** Events
 
    *** Event - {Action} ({condition}) ***
    ({consequences})
    Narration : {Text}
 
 
-*** Background events
+**** Background events
     *** Event - {Name} (background, {details}, near {location}/in {location} only) ***
     ...
 
 
-*** Choice events
+**** Choice events
     An event with a Choice.
     The choice can be another event:
 
@@ -561,7 +563,7 @@ Needs to be in .prompter files
     *** Event - Letter accepted ***
     ...
 
-** Sequels
+*** Sequels
    Annotate after title:
    "Big Women" by Louisa May Alcott.
    The sequel to "littlewomen".
@@ -572,23 +574,23 @@ Needs to be in .prompter files
    Then as a condition:
    (if the token "{Something}" has been created)
 
-** Imports / Includes
+*** Imports / Includes
    Include Modern Furniture.
    import "core/modern_furniture.data"
 
    Include "wherever/i/like.whatsoever".
 
-** Pictures
+*** Pictures
 
    (Display "characters/jenkins/img/jenkins_goes_finishing.png".)
 
-** Objectives and achievements
+*** Objectives and achievements
    (The objective "{Text}" for {name} will be achieved when {condition})
 
    (This is the achievment "{Text}". "Text}")
 
-** Infrastructure
-*** Compilation notes:
+*** Infrastructure
+**** Compilation notes:
    Compiling on 64 bit: Versu.Luna.Build Makefile needs -arch set to x86_64
    Make sure to do clean builds of dylibs
    Command line build script should copy dylib into ./ not bin/Debug
@@ -616,7 +618,7 @@ Needs to be in .prompter files
    Change the Simulator/Simulator.cs:
    ltpsim.dynamic -> ltpsim.dynamic.dylib
 
-*** Prompter setup notes:
+**** Prompter setup notes:
 
 
    Make sure the relevant modules directories are added to PERL5LIB in bash:
@@ -631,14 +633,14 @@ Needs to be in .prompter files
 
 
 
-*** Prompter command line Switches
+**** Prompter command line Switches
    -index : print an index of characters, actions and topics
    -configure FILE
    -to FILE
    -verbose
 
 
-*** Prompter Config Files
+**** Prompter Config Files
    action: A (Pattern, Category)
    emotion : E
    genre : G
@@ -647,7 +649,7 @@ Needs to be in .prompter files
    topic : T
    VARIABLE = value
 
-*** Praxis
+**** Praxis
    Prompter converts to lower_case
    Can specify names:
    (Praxis name: awkward_visit)
@@ -655,7 +657,7 @@ Needs to be in .prompter files
    Can insert raw praxis code:
    ++ constitutes_action.child_gambit_high
 
-* Prompter file format:
+** File Format:
    "Story name"
 
    A {genre} story by {Author}. {Author} {info}.
@@ -666,10 +668,7 @@ Needs to be in .prompter files
 
    {Scenes}
 * Links
-http://emshort.wordpress.com/2009/07/22/modeling-conversation-flow-types-of-npc-initiative/
-
-http://emshort.wordpress.com/how-to-play/reading-if/characters/
-
-http://versu.com/
-
-https://www.gamasutra.com/view/news/213214/The_end_of_Versu_Emily_Short_looks_back.php
+- [[http://versu.com/]]
+- [[http://emshort.wordpress.com/2009/07/22/modeling-conversation-flow-types-of-npc-initiative/]]
+- [[http://emshort.wordpress.com/how-to-play/reading-if/characters/]]
+- [[https://www.gamasutra.com/view/news/213214/The_end_of_Versu_Emily_Short_looks_back.php]]

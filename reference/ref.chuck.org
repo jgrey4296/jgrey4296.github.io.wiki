@@ -1434,5 +1434,5 @@ ChucK unit analyzers can be found here.
         blackhole
 
 * Links
-http://chuck.cs.princeton.edu/doc/examples/
-http://chuck.cs.princeton.edu/doc/language/
+- [[http://chuck.cs.princeton.edu/doc/examples/]]
+- [[http://chuck.cs.princeton.edu/doc/language/]]

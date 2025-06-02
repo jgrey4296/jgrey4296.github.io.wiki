@@ -1,18 +1,25 @@
 #+TITLE: Bibtex
 #+STARTUP: reference
 
-* Reference
-#+NAME: bibtex
+* Bibtex
+- [[https://www.bibtex.com/]]
+- [[http://tex.stackexchange.com/questions/31339/setting-environment-variables-for-latex-and-bibtex-in-bashrc]]
+  
 #+begin_src bash :results output
 bibtex --help
 #+end_src
 
 ** Bitex language
 
+** Python Parsing
+- [[https://bibtexparser.readthedocs.io/en/main/]]
+- [[https://github.com/sciunto-org/python-bibtexparser]]
+
 ** bibtex2html
-https://www.lri.fr/~filliatr/bibtex2html/
-https://github.com/backtracking/bibtex2html
-https://www.lri.fr/~filliatr/bibtex2html/doc/manual.html
+- [[https://www.lri.fr/~filliatr/bibtex2html/]]
+- [[https://github.com/backtracking/bibtex2html]]
+- [[http://www.lri.fr/~filliatr/bibtex2html/]]
+- [[https://www.lri.fr/~filliatr/bibtex2html/doc/manual.html]]
 
 #+begin_src bash :results output
 	bibtex2html --help
@@ -91,31 +98,17 @@ On-line documentation at http://www.lri.fr/~filliatr/bibtex2html/
 
 #+end_example
 
-** biblatex
+* biblatex
+- [[https://github.com/plk/biblatex]]
+  
+* DBLP
+- [[https://github.com/macks22/dblp]]
+- [[https://github.com/scholrly/dblp-python]]
+- [[https://github.com/26hzhang/DBLPParser]]
+
 * Links
-http://www.lri.fr/~filliatr/bibtex2html/
-http://tex.stackexchange.com/questions/31339/setting-environment-variables-for-latex-and-bibtex-in-bashrc
-
-https://bibtexparser.readthedocs.io/en/main/
-
-https://github.com/26hzhang/DBLPParser
-
-https://github.com/jkitchin/org-ref
-
-https://github.com/macks22/dblp
-
-https://github.com/plk/biblatex
-
-https://github.com/scholrly/dblp-python
-
-https://github.com/sciunto-org/python-bibtexparser
-
-https://github.com/yuchenlin/rebiber
-
-https://latexref.xyz/index.html#SEC_Contents
-
-https://www.lri.fr/~filliatr/bibtex2html/doc/manual.html
-
-https://github.com/plk/biblatex
-
-https://tex.stackexchange.com/questions/12806/guidelines-for-customizing-biblatex-styles
+- [[https://github.com/jkitchin/org-ref]]
+- [[https://github.com/yuchenlin/rebiber]]
+- [[https://www.lri.fr/~filliatr/bibtex2html/doc/manual.html]]
+- [[https://tex.stackexchange.com/questions/12806/guidelines-for-customizing-biblatex-styles]]
+- [[http://www.latex-community.org/forum/viewtopic.php?t=3078&f=21&p=12189]]

@@ -1,147 +1,129 @@
 #+TITLE: File Formats
 
 * Toml
-[[https://toml.io/en/][spec]]
-[[https://packaging.python.org/en/latest/specifications/pyproject-toml/][pyproject.toml]]
-[[https://doc.rust-lang.org/cargo/reference/manifest.html][cargo.toml]]
-[[https://docs.astral.sh/ruff/configuration/][ruff.toml]]
-[[https://coverage.readthedocs.io/en/latest/config.html][coveragerc]]
-[[https://docs.astral.sh/uv/configuration/files/][uv.toml]]
-[[https://doot.readthedocs.io][doot.toml]]
-[[https://git-cliff.org/docs/configuration][cliff.toml]]
+- [[https://toml.io/en/][spec]]
+- [[https://packaging.python.org/en/latest/specifications/pyproject-toml/][pyproject.toml]]
+- [[https://doc.rust-lang.org/cargo/reference/manifest.html][cargo.toml]]
+- [[https://docs.astral.sh/ruff/configuration/][ruff.toml]]
+- [[https://coverage.readthedocs.io/en/latest/config.html][coveragerc]]
+- [[https://docs.astral.sh/uv/configuration/files/][uv.toml]]
+- [[https://doot.readthedocs.io][doot.toml]]
+- [[https://git-cliff.org/docs/configuration][cliff.toml]]
+
+  
+* Json
+- https://jsonlines.org/
+- [[https://www.rfc-editor.org/rfc/rfc8259]]
 
 * Lisp
-[[https://www.gnu.org/software/emacs/manual/html_node/emacs/Directory-Variables.html#Directory-Variables][.dir-locals.el]]
-[[https://www.gnu.org/software/emacs/manual/html_node/emacs/Mode-Line.html][mode line]]
+- [[https://www.gnu.org/software/emacs/manual/html_node/emacs/Directory-Variables.html#Directory-Variables][.dir-locals.el]]
+- [[https://www.gnu.org/software/emacs/manual/html_node/emacs/Mode-Line.html][mode line]]
 
 * Org
-[[https://orgmode.org/manual/index.html][org]]
+- [[https://orgmode.org/manual/index.html][org]]
 
 * Groovy/Kotlin
-[[https://docs.gradle.org/current/userguide/userguide.html][gradle]]
+[[https://docs.gradle.org/current/userguide/userguide.html][- gradle]]
 
 * Grub
-[[https://www.gnu.org/software/grub/manual/grub/grub.html][grub]]
+[[https://www.gnu.org/software/grub/manual/grub/grub.html][- grub]]
 
 * .tool-versions
-[[https://asdf-vm.com/manage/configuration.html][asdf]]
+[[https://asdf-vm.com/manage/configuration.html][- asdf]]
 
 * rc files
-[[https://asdf-vm.com/manage/configuration.html#asdfrc][asdf]]
-[[https://cookiecutter.readthedocs.io/en/stable/advanced/user_config.html][cookiecutter]]
-[[https://guides.rubygems.org/command-reference/#gem-environment][rubygems]]
-[[https://docs.conda.io/projects/conda/en/latest/user-guide/configuration/index.html][condarc]]
-[[https://matplotlib.org/stable/users/explain/customizing.html#customizing-with-matplotlibrc-files][matplotlibrc]]
-[[http://www.ict4g.net/adolfo/notes/2014/12/27/EmacsIMAP.html][mbsyncrc]]
-[[https://docs.npmjs.com/cli/v9/configuring-npm/npmrc/][npmrc]]
-[[https://www.gnu.org/software/wget/manual/wget.html#Wgetrc-Syntax][wget]]
+- [[https://asdf-vm.com/manage/configuration.html#asdfrc][asdf]]
+- [[https://cookiecutter.readthedocs.io/en/stable/advanced/user_config.html][cookiecutter]]
+- [[https://guides.rubygems.org/command-reference/#gem-environment][rubygems]]
+- [[https://docs.conda.io/projects/conda/en/latest/user-guide/configuration/index.html][condarc]]
+- [[https://matplotlib.org/stable/users/explain/customizing.html#customizing-with-matplotlibrc-files][matplotlibrc]]
+- [[http://www.ict4g.net/adolfo/notes/2014/12/27/EmacsIMAP.html][mbsyncrc]]
+- [[https://docs.npmjs.com/cli/v9/configuring-npm/npmrc/][npmrc]]
+- [[https://www.gnu.org/software/wget/manual/wget.html#Wgetrc-Syntax][wget]]
 * conf files
-[[http://supervisord.org/configuration.html][supervisord]]
-[[http://aspell.net/man-html/index.html][aspell]]
-[[https://docs.clamav.net/manual/Usage/Configuration.html][clamav]]
-[[https://github.com/aristocratos/btop][btop]]
-[[https://cabal.readthedocs.io/en/3.8/config.html][cabal]]
-[[https://linux.die.net/man/5/fstab][fstab]]
-[[https://www.man7.org/linux/man-pages/man5/gdbinit.5.html][gdb]]
-[[https://www.gnu.org/software/global/globaldoc_toc.html][global]]
-[[https://www.gnupg.org/documentation/manuals/gnupg/Agent-Configuration.html][gpg-agent]]
-[[https://www.gnu.org/software/bash/manual/bash.html#Readline-Init-File-Syntax][readline]]
-[[https://lldb.llvm.org/man/lldb.html#configuration-files][lldb]]
-[[https://github.com/luarocks/luarocks/wiki/Config-file-format][luarocks]]
-[[https://linux.die.net/man/5/pam_env.conf][pam.env.conf]]
-[[https://www.samba.org/samba/docs/current/man-html/smb.conf.5.html][smb.conf]]
-[[https://www.samba.org/samba/docs/using_samba/ch06.html][samba.conf]]
-[[https://www.ssh.com/academy/ssh/sshd_config][sshd.conf]]
+- [[http://supervisord.org/configuration.html][supervisord]]
+- [[http://aspell.net/man-html/index.html][aspell]]
+- [[https://docs.clamav.net/manual/Usage/Configuration.html][clamav]]
+- [[https://github.com/aristocratos/btop][btop]]
+- [[https://cabal.readthedocs.io/en/3.8/config.html][cabal]]
+- [[https://linux.die.net/man/5/fstab][fstab]]
+- [[https://www.man7.org/linux/man-pages/man5/gdbinit.5.html][gdb]]
+- [[https://www.gnu.org/software/global/globaldoc_toc.html][global]]
+- [[https://www.gnupg.org/documentation/manuals/gnupg/Agent-Configuration.html][gpg-agent]]
+- [[https://www.gnu.org/software/bash/manual/bash.html#Readline-Init-File-Syntax][readline]]
+- [[https://lldb.llvm.org/man/lldb.html#configuration-files][lldb]]
+- [[https://github.com/luarocks/luarocks/wiki/Config-file-format][luarocks]]
+- [[https://linux.die.net/man/5/pam_env.conf][pam.env.conf]]
+- [[https://www.samba.org/samba/docs/current/man-html/smb.conf.5.html][smb.conf]]
+- [[https://www.samba.org/samba/docs/using_samba/ch06.html][samba.conf]]
+- [[https://www.ssh.com/academy/ssh/sshd_config][sshd.conf]]
 
 * yaml
-[[https://yaml.org/spec/1.2.2/][spec]]
-[[https://cli.github.com/manual/][github cli]]
-[[https://pre-commit.com][pre-commit]]
+- [[https://yaml.org/spec/1.2.2/][spec]]
+- [[https://cli.github.com/manual/][github cli]]
+- [[https://pre-commit.com][pre-commit]]
 
 * bash completions
-[[https://www.gnu.org/software/bash/manual/bash.html#Programmable-Completion][programmable]]
-[[https://www.gnu.org/software/bash/manual/bash.html#Command-Line-Editing][cli]]
+- [[https://www.gnu.org/software/bash/manual/bash.html#Programmable-Completion][programmable]]
+- [[https://www.gnu.org/software/bash/manual/bash.html#Command-Line-Editing][cli]]
 
 * git
-[[https://git-scm.com/docs/git-config][config]]
-[[https://git-scm.com/docs/gitignore][gitignore]]
+- [[https://git-scm.com/docs/git-config][config]]
+- [[https://git-scm.com/docs/gitignore][gitignore]]
 
 * rst
-[[https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html][sphinx]]
+- [[https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html][sphinx]]
 
 * markdown
-[[https://www.markdownguide.org/basic-syntax/][guide]]
-[[https://github.github.com/gfm/][github]]
+- [[https://www.markdownguide.org/basic-syntax/][guide]]
+- [[https://github.github.com/gfm/][github]]
 
 * Nu
-[[https://www.nushell.sh/book/nu_fundamentals.html][docs]]
+- [[https://www.nushell.sh/book/nu_fundamentals.html][docs]]
 
 * tex
-[[https://tug.org/texinfohtml/kpathsea.html#Config-files][kpathsea]]
+- [[https://tug.org/texinfohtml/kpathsea.html#Config-files][kpathsea]]
 
 * vim
-[[https://vimdoc.sourceforge.net/htmldoc/usr_41.html][vim]]
+- [[https://vimdoc.sourceforge.net/htmldoc/usr_41.html][vim]]
 
 * perl
-[[https://exiftool.org/][exiftool]]
+- [[https://exiftool.org/][exiftool]]
 
 * haskell
-[[https://downloads.haskell.org/ghc/latest/docs/users_guide/ghci.html#the-ghci-files][ghci]]
+- [[https://downloads.haskell.org/ghc/latest/docs/users_guide/ghci.html#the-ghci-files][ghci]]
 * Games
-https://weidu.org/~thebigg/README-WeiDU.html
-https://gibberlings3.github.io/iesdp/index.htm
-https://me3explorer.fandom.com/wiki/Mod_Formats#File_Types
-https://me3explorer.fandom.com/wiki/PCC_File_Format
-http://modstudio.corsix.org/
+- [[https://weidu.org/~thebigg/README-WeiDU.html]]
+- [[https://gibberlings3.github.io/iesdp/index.htm]]
+- [[https://me3explorer.fandom.com/wiki/Mod_Formats#File_Types]]
+- [[https://me3explorer.fandom.com/wiki/PCC_File_Format]]
+- [[http://modstudio.corsix.org/]]
+- [[http://simswiki.info/wiki.php?title=Sims_3:PackedFileTypes]]
+- [[http://wiki.xentax.com/index.php/Dawn_Of_War_SGA]]
+- [[http://www.sigir.org/files/forum/2015D/p028.pdf]]
+- [[https://developer.valvesoftware.com/wiki/VPK_File_Format]]
+- [[https://en.uesp.net/wiki/Morrowind_Mod:BSA_File_Format]]
+- [[https://en.uesp.net/wiki/Oblivion_Mod:BSA_File_Format]]
+- [[https://en.uesp.net/wiki/Skyrim_Mod:Archive_File_Format]]
+- [[https://en.uesp.net/wiki/Skyrim_Mod:Mod_File_Format]]
+- [[https://falloutmods.fandom.com/wiki/MSG_File_Format]]
+- [[https://gitlab.com/mbunkus/mkvtoolnix]]
+- [[https://itsfoss.com/tar-vs-zip-vs-gz/]]
+- [[https://me3explorer.fandom.com/wiki/Mod_Formats#File_Types]]
+- [[https://me3explorer.fandom.com/wiki/PCC_File_Format]]
+- [[https://nickporcino.com/posts/last_mile_interchange.html]]
+- [[https://resources.infosecinstitute.com/topic/pdf-file-format-basic-structure/]]
+- [[https://simswiki.info/wiki.php?title=Sims_3:DBPF]]
+- [[https://speakerdeck.com/ange/improving-file-formats-from-to?slide=67]]
+- [[https://stackoverflow.com/questions/19328874/python-read-text-file-with-weird-utf-16-format]]
+- [[https://stalker.fandom.com/wiki/Modding:_File_Types]]
+- [[https://tes5edit.github.io/]]
+- [[https://witcher.fandom.com/wiki/Category:File_Formats]]
+- [[https://witcher.fandom.com/wiki/Extracting_The_Witcher_2_files]]
+- [[https://witcher.fandom.com/wiki/File_format]]
+- [[https://www.gibberlings3.net/files/file/1003-cirerreks-iwd2-scripting-info/]]
 
-http://simswiki.info/wiki.php?title=Sims_3:PackedFileTypes
-
-http://wiki.xentax.com/index.php/Dawn_Of_War_SGA
-
-http://www.sigir.org/files/forum/2015D/p028.pdf
-
-https://developer.valvesoftware.com/wiki/VPK_File_Format
-
-https://en.uesp.net/wiki/Morrowind_Mod:BSA_File_Format
-
-https://en.uesp.net/wiki/Oblivion_Mod:BSA_File_Format
-
-https://en.uesp.net/wiki/Skyrim_Mod:Archive_File_Format
-
-https://en.uesp.net/wiki/Skyrim_Mod:Mod_File_Format
-
-https://falloutmods.fandom.com/wiki/MSG_File_Format
-
-https://gitlab.com/mbunkus/mkvtoolnix
-
-https://itsfoss.com/tar-vs-zip-vs-gz/
-
-https://jacamo.sourceforge.net/doc/jcm.html
-
-https://jsonlines.org/
-
-https://me3explorer.fandom.com/wiki/Mod_Formats#File_Types
-
-https://me3explorer.fandom.com/wiki/PCC_File_Format
-
-https://nickporcino.com/posts/last_mile_interchange.html
-
-https://resources.infosecinstitute.com/topic/pdf-file-format-basic-structure/
-
-https://simswiki.info/wiki.php?title=Sims_3:DBPF
-
-https://speakerdeck.com/ange/improving-file-formats-from-to?slide=67
-
-https://stackoverflow.com/questions/19328874/python-read-text-file-with-weird-utf-16-format
-
-https://stalker.fandom.com/wiki/Modding:_File_Types
-
-https://tes5edit.github.io/
-
-https://witcher.fandom.com/wiki/Category:File_Formats
-
-https://witcher.fandom.com/wiki/Extracting_The_Witcher_2_files
-
-https://witcher.fandom.com/wiki/File_format
-
-https://www.gibberlings3.net/files/file/1003-cirerreks-iwd2-scripting-info/
+* pdf
+- [[https://pdfa.org/resources/]]
+- [[https://www.overleaf.com/learn/latex/An_introduction_to_tagged_PDF_files%3A_internals_and_the_challenges_of_accessibility][Pdf Internals Overview]]
+- [[https://pdfa.org/resource/pdf-specification-archive/]]

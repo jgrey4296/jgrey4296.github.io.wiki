@@ -4,8 +4,9 @@
 * Main
 
 ** ceptre
-http://microceptre.glitch.me/
-http://www.cs.cmu.edu/~cmartens/ceptre.pdf
+- [[http://microceptre.glitch.me/]]
 ** encounter editor
-https://github.com/storytron/encounter-editor-3.11
+- [[https://www.erasmatazz.com/library/software/encounter-editor.html]]
+- [[https://www.storytron.com/]]
+- [[https://emshort.blog/2017/06/21/chris-crawfords-encounter-editor/]]
 * Links

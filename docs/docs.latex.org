@@ -1,48 +1,20 @@
 #+TITLE: Latex
 #+STARTUP: reference
 [[file:../packages/pack.latex.org][Packages]]
+[[https://www.tug.org/][Tex User Group]]
+[[https://www.ctan.org/][CTAN]]
+[[http://en.wikibooks.org/wiki/LaTeX/][WikiBook]]
+[[https://latex2e.org/][Reference]]
 
-* Reference
-*** tlmgr
-to call bibtex, specify *local* aux file
+* TexLive
+- [[https://www.tug.org/texlive/][TexLive Distribution]]
+- [[https://www.tug.org/texlive/doc/texlive-en/texlive-en.html][TexLive Docs]]
+- [[https://github.com/TeX-Live]]
+- [[https://trac.macports.org/wiki/TeXLivePackages]]
 
-for installing packages, use --usermode after tlmgr init-usertree
-:outdated_l3_layer:
-https://tex.stackexchange.com/questions/586467/
-
-sudo fmtutil-sys --all
-:END:
-
-for fonts install collection-fontsrecommended
-for russian: cyrillic, hyphen-russian, babel-russian, fontspec, collection-langcyrillic
-**** Specifying a particular repo
-available:
-https://www.ctan.org/mirrors
-#+begin_src bash :results output
-# https://tex.stackexchange.com/questions/701501
-tlmgr option repository {repo}j
-#+end_src
-
-*** texdoc
-https://tex.stackexchange.com/questions/297004/
-tlmgr option docfiles 1
-tlmgr install --reinstall $(tlmgr list --only-installed | sed -E 's/i (.*):.*$/\1/')
-
-*** Installing fonts
-https://latex3.github.io/fontspec/
-https://tug.org/fonts/fontinstall.html#fndb
-
-https://design.tutsplus.com/articles/different-font-file-types-explained-ott-ttf-woff--cms-39047
-https://fontsarena.com/blog/font-formats-and-use/
-https://creativemarket.com/blog/the-missing-guide-to-font-formats
-
-OTF/TTF and WOFF are most supported.
-
-mktexlsr
-updmap
-fmtutil
-*** Xetex
-https://www.tug.org/xetex/
+* PdfLatex
+* Xetex
+- [[https://www.tug.org/xetex/]]
 
 replace `babel` with `polyglossia`
 replace `lmodern` with `fontspec`
@@ -51,9 +23,8 @@ use `microtype`
 
 remove `inputenc`
 remove `fontenc`
-
-*** Lualatex
-http://www.luatex.org/
+* LuaLatex
+- [[http://www.luatex.org/]]
 
 #+begin_src latex :results output
 % For using a font:
@@ -65,7 +36,35 @@ http://www.luatex.org/
 ]{Embossed Germanica}
 #+end_src
 
-*** kpsewhich
+* tlmgr
+- [[https://www.tug.org/texlive/doc/tlmgr.html][tlmgr Docs]]
+  
+to call bibtex, specify *local* aux file
+
+for installing packages, use --usermode after tlmgr init-usertree
+:outdated_l3_layer:
+- [[https://tex.stackexchange.com/questions/586467/]]
+
+sudo fmtutil-sys --all
+:END:
+
+for fonts install collection-fontsrecommended
+for russian: cyrillic, hyphen-russian, babel-russian, fontspec, collection-langcyrillic
+** Specifying a particular repo
+available:
+- [[https://www.ctan.org/mirrors]]
+#+begin_src bash :results output
+# https://tex.stackexchange.com/questions/701501
+tlmgr option repository {repo}j
+#+end_src
+
+* texdoc
+- [[https://tex.stackexchange.com/questions/297004/]]
+
+tlmgr option docfiles 1
+tlmgr install --reinstall $(tlmgr list --only-installed | sed -E 's/i (.*):.*$/\1/')
+
+* kpsewhich
 kpsewhich for searching latex path
 https://www.overleaf.com/learn/latex/Articles/An_introduction_to_Kpathsea_and_how_TeX_engines_search_for_files
 
@@ -144,7 +143,7 @@ kpsewhich --show-path=tex
 kpsewhich -debug=32 HopeGold.ttf
 #+end_src
 
-**** kpsexpand
+** kpsexpand
 #+begin_src bash :results output
 kpsexpand \$JG_FONTS
 #+end_src
@@ -152,11 +151,7 @@ kpsexpand \$JG_FONTS
 #+RESULTS:
 : /media/john/data/library/assets/fonts/
 
-*** writing packages
-https://www.overleaf.com/learn/latex/Writing_your_own_package
-
-
-*** auctext
+* auctext                                         :emacs:
 #+begin_src elisp :results output
 ;; Use hidden directories for AUCTeX files.
 (setq TeX-auto-local (expand-file-name "auctex/auto" user-cache-dir)
@@ -166,34 +161,46 @@ https://www.overleaf.com/learn/latex/Writing_your_own_package
 
 #+RESULTS:
 
+* Overleaf
+- [[https:://www.overleaf.com]]
+- [[https://www.overleaf.com/latex/templates/newspaper-slash-news-letter-template/wjxxhkxdjxhw#.Wt-T6LjLfz0]]
+- [[https://www.overleaf.com/learn/how-to/Creating_a_document_in_Overleaf]]
 
-*** fancy titles
-package: fncychap
+* Howto
+** Specific Constructs
 
-https://latex-tutorial.com/fancy-chapters-latex/
+*** Proofs
 
-* Specific Constructs
+*** Proof Trees
 
-** Proofs
-
-** Proof Trees
-
-** Pseudo Code
+*** Pseudo Code
 see algorithm2e
 
-** Event Chains (Instal)
+*** Event Chains (Instal)
 
-** Gantt Charts (Instal)
+*** Gantt Charts (Instal)
+
+** [[http://www.volkerschatz.com/tex/tpacks.html][Installing class and style files]]
+** Installing fonts
+- [[https://latex3.github.io/fontspec/]]
+- [[https://tug.org/fonts/fontinstall.html#fndb]]
+- [[https://design.tutsplus.com/articles/different-font-file-types-explained-ott-ttf-woff--cms-39047]]
+- [[https://fontsarena.com/blog/font-formats-and-use/]]
+- [[https://creativemarket.com/blog/the-missing-guide-to-font-formats]]
+
+OTF/TTF and WOFF are most supported.
+mktexlsr
+updmap
+fmtutil
 
 ** Silencing Warnings
-https://mirror.ox.ac.uk/sites/ctan.org/macros/latex/contrib/silence/silence-doc.pdf
-https://tex.stackexchange.com/questions/50830/do-i-have-to-care-about-bad-boxes/50850#50850
+- [[https://mirror.ox.ac.uk/sites/ctan.org/macros/latex/contrib/silence/silence-doc.pdf]]
+- [[https://tex.stackexchange.com/questions/50830/do-i-have-to-care-about-bad-boxes/50850#50850]]
 
 #+begin_src latex :results output
 \hfuzz=5pt % silences overfull hboxes up to 5pts
 \hbadness=100000 % silences underfull hbox warnings
 #+end_src
-
 
 package silence
 #+begin_src latex :results output
@@ -209,7 +216,44 @@ package silence
 : \WarningsOff*
 : \ErrorsOff*
 
+** [[https://en.wikibooks.org/wiki/LaTeX/Special_Characters#Escaped_codes][Escape Codes]]
 
+** [[https://en.wikibooks.org/wiki/LaTeX/Text_Formatting#Line_Spacing][Line Spacing]]
 
+** [[https://latex-programming.fandom.com/wiki/Tabular_(LaTeX_environment)][Tabular]]
+** writing packages
+- [[https://www.overleaf.com/learn/latex/Writing_your_own_package]]
+** [[http://en.wikibooks.org/wiki/LaTeX/Importing_Graphics][Importing Graphics]]
+** [[http://en.wikibooks.org/wiki/LaTeX/Lengths#Length_manipulation][Manipulating Lengths]]
+- [[http://en.wikibooks.org/wiki/LaTeX/Lengths]]
+  
 * Links
-https://www.overleaf.com/learn/latex/TikZ_package
+- [[https://latexref.xyz/index.html#SEC_Contents]]
+
+- [[http://tex.stackexchange.com/questions/16942/difference-between-textwidth-linewidth-and-hsize]]
+- [[http://tex.stackexchange.com/questions/23078/how-can-i-automatically-center-an-image]]
+- [[http://tex.stackexchange.com/questions/31339/setting-environment-variables-for-latex-and-bibtex-in-bashrc]]
+- [[http://tex.stackexchange.com/questions/53377/inspirational-quote-at-start-of-chapter]]
+- [[https://tex.stackexchange.com/questions/12806/guidelines-for-customizing-biblatex-styles]]
+- [[https://tex.stackexchange.com/questions/12887/is-there-a-list-available-for-all-tex-fonts]]
+- [[https://tex.stackexchange.com/questions/200807/insert-a-figure-on-the-corner-of-the-page]]
+- [[https://tex.stackexchange.com/questions/297004/tlmgr-open-documentation-for-package-basictex]]
+- [[https://tex.stackexchange.com/questions/4327/where-do-i-find-out-how-a-command-environment-is-defined]]
+- [[https://tex.stackexchange.com/questions/801/what-is-the-easiest-way-to-get-borders-around-a-page-in-latex]]
+
+- [[http://yabas.net/blog/install-latex-on-mac-with-brew/]]
+- [[https://bilalakil.me/getting-started-and-productive-with-latex-basictex-on-os-x-terminal/]]
+
+- [[https://github.com/hmemcpy/milewski-ctfp-pdf]]
+- [[https://github.com/typst/typst]]
+- [[https://gitlab.com/susurrus/ucsc-dissertation]]
+  
+- [[https://it.slashdot.org/story/13/02/14/1814217/collaborative-latex-editor-with-preview-in-your-web-browser]]
+  
+- [[https://latex-tutorial.com/]]
+- [[https://latexref.xyz/index.html#SEC_Contents]]
+- [[https://linuxconfig.org/how-to-install-latex-on-ubuntu-20-04-focal-fossa-linux]]
+  
+- [[https://tech.slashdot.org/story/13/04/07/1614209/extended-tex-past-present-and-future]]
+  
+- [[https://web.archive.org/web/20180721043841/https://www.cl.cam.ac.uk/~rf10/pstex/latexcommands.htm]]

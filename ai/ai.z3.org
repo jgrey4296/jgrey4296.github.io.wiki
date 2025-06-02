@@ -1,7 +1,9 @@
 #+TITLE: Z3
 #+STARTUP: reference
 
-* Usage
+* Main
+
+** Usage
 #+begin_src bash :results output
 	z3 -h
 #+end_src
@@ -50,6 +52,6 @@ Use 'z3 -p' for the complete list of global and module parameters.
 #+end_example
 
 * Links
-https://github.com/Z3Prover/z3
-https://www.philipzucker.com/
-https://www.philipzucker.com/z3-rise4fun/guide.html
+- [[https://github.com/Z3Prover/z3]]
+- [[https://www.philipzucker.com/]]
+- [[https://www.philipzucker.com/z3-rise4fun/guide.html]]

@@ -12,7 +12,7 @@
 *** swipl
 *** clingo
 ** elixir
-*** iex
+- [[https://hexdocs.pm/iex/1.18.4/IEx.html][IEx]]
 ** ai
 *** soar
 *** clips

@@ -3,9 +3,5 @@
 * Main
 ** soar
 * Links
-
-http://code.google.com/p/soar/wiki/Downloads
-https://github.com/SoarGroup/Soar
-https://soar.eecs.umich.edu/articles/downloads/soar-suite
-https://github.com/SoarGroup/Soar/releases/tag/releases%2F9.6.1
-
+- [[https://soar.eecs.umich.edu/][Homepage]]
+- [[https://github.com/SoarGroup/Soar]]

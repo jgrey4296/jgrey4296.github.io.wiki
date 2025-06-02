@@ -2,7 +2,7 @@
 #+STARTUP: reference
 [[file:../packages/pack.haskell.org][Packages]]
 * Reference
-** CLI programs
+* CLI programs
    1) ghc    -   compiles programs
    2) runghc -   allows running of hs programs without compiling
    3) ghci   -   REPL interpreter
@@ -16,7 +16,7 @@
    --supported-extensions
    --show-packages
 ** Module loading
-   [[https://stackoverflow.com/questions/21006987/module-loading-options-in-ghci][Stack overflow overview]]
+   - [[https://stackoverflow.com/questions/21006987/module-loading-options-in-ghci][Stack overflow overview]]
    Two concepts: Target set and Evaluation context
 
    Target Set: :add, :load, :reload
@@ -63,8 +63,8 @@
   do { let { x = 5; y = 10 }; print $ x + y }
 #+end_src
 
-** Language
-*** Pragmas
+* Language
+** Pragmas
     {-# LANGUAGE TypeSynonymInstances, OverlappingInstances, FlexibleInstances, GeneralizedNewtypeDeriving #-}
     type synonyms allows useful for typeclass instances for Strings (as strings are [Char],
     which are [a] )
@@ -74,14 +74,14 @@
 
     possible *MultiParamTypeClasses*
 
-*** Monads
+** Monads
     >>= , >>, return
     do notation: do { x <- func; return $ x + 2 }
 
     data that are instances of Monad are typically instances of Functor.
     So instances need to implement >>, >>=, return, fail?, and fmap
 
-*** STATE MONAD
+** STATE MONAD
 #+begin_src haskell
       import Control.Monad.State
       --Construct an initial state constructor:
@@ -108,7 +108,7 @@
 	  where (value,s') = theMonad s
 #+end_src
 
-*** Association Lists and maps
+** Association Lists and maps
 #+begin_src haskell
   import qualified Data.Map as Map
 
@@ -119,14 +119,14 @@
   let aMap' = Map.insert 10 "awef" aMap
 #+end_src
 
-*** List comprehensions
+** List comprehensions
 #+begin_src haskell
   comp xs ys = [(x,y) | x <- xs, y <- ys]
   --with guards or lets:
   let abs xs ys = [(x,y) | (x,y) <- zip xs ys, x+y < 60, x+y > 20]
 #+end_src
 
-*** Record Syntax
+** Record Syntax
 can copy and modify a record datatype:
 #+begin_src haskell
 data Test = Test { theInt :: Int, theString :: String }
@@ -138,14 +138,14 @@ chng aVal 4
 
 see state monad for use case
 
-*** Precedence and Associativity (fixity)
+** Precedence and Associativity (fixity)
 1 = lowest, 9 = highest
 specify fixity type and priority thus:
 (+) :: a -> a -> a
 infixl 5 +
 or
 infixr 5 +
-*** Regex
+** Regex
 import Text.Regex.Posix
 use =~, polymorphic so specify return type:
 "my test" =~ "test" :: Bool --match exists or not
@@ -158,11 +158,11 @@ use :: (String, String, String) to get prior,matching,post text
 
 TODO: find a regex library that has meta characters
 
-*** FilePaths
+** FilePaths
 import System.FilePath
 concat filepaths using </>
 
-*** qualified imports
+** qualified imports
 #+begin_src haskell
 import qualified Data.ByteString.Lazy as L
 import Mod -- imports everything, qualified and unqualified
@@ -175,14 +175,14 @@ import Mod as Foo (x,y) -- x,y, Foo.x Foo.y
 import qualified Mod as Foo (x,y) -- only Foo.x Foo.y
 #+end_src
 
-*** type and newtype and data
+** type and newtype and data
 data     : creation of new types.
 type     : synonyms of types *that are interchangeable*
 newtype  : *constrained* synonym of type *that is not interchangeable*
 
 newtype constructors take a single parameter, are typically a wrapping record to give an auto unwrap
 
-*** general notes
+** general notes
 #+begin_src haskell
 [1..5] == [1,2,3,4,5] ;;beware roundoff errors
 map (\x -> x + 2) [1,2,3,4]
@@ -192,15 +192,18 @@ map (\x -> x > 2) [1,2,3,4]
 foldr
 foldl' --prefer foldl' to foldl due to thunk space issues
 
-*** Modules
+** Modules
+#+begin_src haskell :results output
 module *name*
 (
    exportedValues
    , ExportedType(...) --adds constructors
 ) where
-*definitions*
+-- definitions...
+#+end_src
 
-*** Typeclasses:
+
+** Typeclasses:
 #+begin_src haskell
   --definition:
   class BasicEq a where
@@ -220,18 +223,18 @@ module *name*
 	  (functions)
 #+end_src
 
-**** Automatic derivation:
+*** Automatic derivation:
 can occur for Read, Show, Bounded, Enum, Eq, Ord
 also Monad, MonadM, MonadPlus...
 
-*** Simple Lambda pattern matching:
+** Simple Lambda pattern matching:
 #+begin_src haskell
 data Test = Something Int Int
 let a = Test 5 3
 let myFunc = \x -> case x of Something a b -> a + b
 #+end_src
 
-*** Pattern Guards
+** Pattern Guards
 #+begin_src haskell
     guardTest :: Int -> Int
     guardTest x
@@ -240,7 +243,7 @@ let myFunc = \x -> case x of Something a b -> a + b
 	  | otherwise = 0
 #+end_src
 
-*** Random Numbers
+** Random Numbers
 #+begin_src haskell
     import System.Random
     getRandomList :: Float -> Float -> Int -> [Float]
@@ -250,7 +253,7 @@ let myFunc = \x -> case x of Something a b -> a + b
         randList = [ min + (x * range) | x <- baseList ]
 #+end_src
 
-*** Switch Statement
+** Switch Statement
 #+begin_src haskell
     recTest :: [Float] -> [Float] -> [Float]
     recTest base vals = case vals of
@@ -258,33 +261,42 @@ let myFunc = \x -> case x of Something a b -> a + b
 	  x:xs -> recTest (x*2 : base) xs
 #+end_src
 
-*** Modules
-    Data.Map
-    Data.Text -- More efficient than string
-    Data.Maybe -- has isJust, isNothing...
-    Control.Monad (forM, liftM)
-    Control.Monad.Trans
-    Control.Monad.Writer
-    Control.Monad.State
-    Control.Monad.Reader
+** Modules
+#+begin_src haskell :results output
+import Data.Map
+import Data.Text -- More efficient than string
+import Data.Maybe -- has isJust, isNothing...
+import Control.Monad (forM, liftM)
+import Control.Monad.Trans
+import Control.Monad.Writer
+import Control.Monad.State
+import Control.Monad.Reader
+#+end_src
 
-*** Monad Transformers
-    import Control.Monad.Identity
-    import Control.Monad.Trans
-    import Control.Monad.Trans.Identity
-    import Control.Monad.Trans.State, Writer, Reader etc
-    import Control.Monad.IO.Class
 
-*** newtype wrapping
-    Use a newtype to do similar to runReader, runWriter etc:
+** Monad Transformers
+#+begin_src haskell :results output
+import Control.Monad.Identity
+import Control.Monad.Trans
+import Control.Monad.Trans.Identity
+import Control.Monad.Trans.State, Writer, Reader etc
+import Control.Monad.IO.Class
+#+end_src
 
-    newtype MyApp a = MyA {
+
+** newtype wrapping
+Use a newtype to do similar to runReader, runWriter etc:
+
+#+begin_src haskell :results output
+newtype MyApp a = MyA {
     runA :: ReaderT [Int] (WriterT [String] IO) Int
-    } deriving (Monad, MonadIO) ...
+} deriving (Monad, MonadIO) ...
 
-    runMyApp k = runWriterT (runReaderT (runA k) [1,2,3,4])
+runMyApp k = runWriterT (runReaderT (runA k) [1,2,3,4])
+#+end_src
 
-**** Example State Monads
+** Examples
+*** State Monads
 #+begin_src haskell
      test1 :: State Int Int
      test1 = do
@@ -301,7 +313,7 @@ let myFunc = \x -> case x of Something a b -> a + b
      return "blah"
 #+end_src
 
-**** State Monads combined:
+*** State Monads combined:
 #+begin_src haskell
      test3 :: StateT Integer (StateT String Identity) (Integer, String)
      test3 = do
@@ -314,7 +326,7 @@ let myFunc = \x -> case x of Something a b -> a + b
      go3 = runIdentity $ evalStateT (evalStateT test3 0) "0"
 #+end_src
 
-**** State with IO
+*** State with IO
 #+begin_src haskell
      test4 :: StateT String IO Integer
      test4 = do
@@ -328,7 +340,7 @@ let myFunc = \x -> case x of Something a b -> a + b
 
      go4 = evalStateT test4 "0"
 #+end_src
-**** State with data
+*** State with data
 #+begin_src haskell
      data TestState = TestState { num :: Int, name :: String }
 
@@ -345,7 +357,7 @@ let myFunc = \x -> case x of Something a b -> a + b
 
      go5 = evalStateT test5 $ TestState 5 "awef"
 #+end_src
-**** Reader Monad
+*** Reader Monad
 #+begin_src haskell
      -- Reader
      test6 :: Int -> StateT Int (ReaderT Int IO) Int
@@ -385,7 +397,7 @@ let myFunc = \x -> case x of Something a b -> a + b
 
      go8 = evalStateT (runReaderT test8 [1,2,3,4]) 2
 #+end_src
-**** Writer Monad
+*** Writer Monad
 #+begin_src haskell
      test10 :: ReaderT [Int] (WriterT String IO) String
      test10 = do
@@ -406,7 +418,7 @@ let myFunc = \x -> case x of Something a b -> a + b
      print $ snd result
      return $ fst result
 #+end_src
-**** Random State
+*** Random State
 #+begin_src haskell
 getRandom min max = do
   gen <- get
@@ -428,7 +440,7 @@ aTest = do
   print xs
 #+end_src
 
-**** Shuffling
+*** Shuffling
 #+begin_src haskell
 --from the haskell wiki
 import Control.Monad.ST
@@ -464,7 +476,7 @@ aShuffle = do
   print ys
 #+end_src
 
-*** File IO
+** File IO
 #+begin_src haskell
   import System.IO
 
@@ -477,29 +489,32 @@ aShuffle = do
     writeFile filename (map toUpper contents)
     #+end_src
 
-*** Arguments
-    import System.Environment
+** Arguments
+#+begin_src haskell :results output
+import System.Environment
+#+end_src
 
-*** CWD
-    #+begin_src haskell
-      import System.Directory (getCurrentDirectory)
-    #+end_src
 
-*** Applicative
-    Used with Maybe:
-    #+begin_src haskell :results output
-      Just (+3) <*> Just 9 -- unwrap and combine
-      Just (+3) *> Just 9  -- unwrap and discard left
-      Just 7 <* Just 8     -- unwrap and discard right
-      (+3) <$> Just 9      -- unwrap right, combine
-      3 <$ Just 9          -- Unwrap right, only wrap left
-    #+end_src
+** CWD
+#+begin_src haskell
+import System.Directory (getCurrentDirectory)
+#+end_src
 
-    #+RESULTS:
-    : Just 12
-    : Just 9
-    : Just 7
-    : Just 12
+** Applicative
+Used with Maybe:
+#+begin_src haskell :results output
+Just (+3) <*> Just 9 -- unwrap and combine
+Just (+3) *> Just 9  -- unwrap and discard left
+Just 7 <* Just 8     -- unwrap and discard right
+(+3) <$> Just 9      -- unwrap right, combine
+3 <$ Just 9          -- Unwrap right, only wrap left
+#+end_src
+
+#+RESULTS:
+: Just 12
+: Just 9
+: Just 7
+: Just 12
 
 ** Parsec
    parsers as variables requires the flag -XFlexibleContexts
@@ -647,26 +662,26 @@ aShuffle = do
    :set +s
 
 ** Debugging
-   :abandon                    at a breakpoint, abandon current computation
-   :back [<n>]                 go back in the history N steps (after :trace)
-   :break [<mod>] <l> [<col>]  set a breakpoint at the specified location
-   :break <name>               set a breakpoint on the specified function
-   :continue                   resume after a breakpoint
-   :delete <number>            delete the specified breakpoint
-   :delete *                   delete all breakpoints
-   :force <expr>               print <expr>, forcing unevaluated parts
-   :forward [<n>]              go forward in the history N step s(after :back)
-   :history [<n>]              after :trace, show the execution history
-   :list                       show the source code around current breakpoint
-   :list <identifier>          show the source code for <identifier>
-   :list [<module>] <line>     show the source code around line number <line>
-   :print [<name> ...]         show a value without forcing its computation
-   :sprint [<name> ...]        simplified version of :print
-   :step                       single-step after stopping at a breakpoint
-   :step <expr>                single-step into <expr>
-   :steplocal                  single-step within the current top-level binding
-   :stepmodule                 single-step restricted to the current module
-   :trace                      trace after stopping at a breakpoint
-   :trace <expr>               evaluate <expr> with tracing on (see :history)
+:abandon                    at a breakpoint, abandon current computation
+:back [<n>]                 go back in the history N steps (after :trace)
+:break [<mod>] <l> [<col>]  set a breakpoint at the specified location
+:break <name>               set a breakpoint on the specified function
+:continue                   resume after a breakpoint
+:delete <number>            delete the specified breakpoint
+:delete *                   delete all breakpoints
+:force <expr>               print <expr>, forcing unevaluated parts
+:forward [<n>]              go forward in the history N step s(after :back)
+:history [<n>]              after :trace, show the execution history
+:list                       show the source code around current breakpoint
+:list <identifier>          show the source code for <identifier>
+:list [<module>] <line>     show the source code around line number <line>
+:print [<name> ...]         show a value without forcing its computation
+:sprint [<name> ...]        simplified version of :print
+:step                       single-step after stopping at a breakpoint
+:step <expr>                single-step into <expr>
+:steplocal                  single-step within the current top-level binding
+:stepmodule                 single-step restricted to the current module
+:trace                      trace after stopping at a breakpoint
+:trace <expr>               evaluate <expr> with tracing on (see :history)
 * Links
 [[http://book.realworldhaskell.org/][Real World Haskell]]

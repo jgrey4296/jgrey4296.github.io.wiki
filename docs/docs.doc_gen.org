@@ -1,9 +1,8 @@
 #+TITLE: Documentation Generation
 
-* [[file:./ref.rst.org][Sphinx/Rst]]
 * Doxygen
-https://stackoverflow.com/questions/36064976/using-doxygen-in-read-the-docs
-https://devblogs.microsoft.com/cppblog/clear-functional-c-documentation-with-sphinx-breathe-doxygen-cmake/
+- [[https://stackoverflow.com/questions/36064976/using-doxygen-in-read-the-docs][readthedocs and doxygen]]
+- [[https://devblogs.microsoft.com/cppblog/clear-functional-c-documentation-with-sphinx-breathe-doxygen-cmake/][Breathe blog post]]
 ** Init/Config
 create a config file: doxygen -g
 can create test/todo lists with \test or \todo, \bug,
@@ -27,9 +26,9 @@ return
 class
 file
 
-** YUIDoc
-https://yui.github.io/yuidoc/
-https://yui.github.io/yuidoc/syntax/index.html
+* YUIDoc
+- [[https://yui.github.io/yuidoc/]]
+- [[https://yui.github.io/yuidoc/syntax/index.html]]
 
 language agnostic
 
@@ -43,12 +42,12 @@ language agnostic
 @property
 @type
 @default
-** Python
+* Python
 
 use ## and @, rather than python docstyle of three ''
 INPUT_FILTER = "python /usr/local/bin/doxypy.py"
 ** read the docs
-https://doxysphinx-with-read-the-docs-template.readthedocs.io/en/stable/
-https://github.com/boschglobal/doxysphinx
+- [[https://doxysphinx-with-read-the-docs-template.readthedocs.io/en/stable/]]
+- [[https://github.com/boschglobal/doxysphinx]]
 
 * Links

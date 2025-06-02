@@ -1,8 +1,7 @@
 #+TITLE: Images
 
-* Image Tools
-** ffmpeg
-https://ffmpeg.org/
+* ffmpeg
+- [[https://ffmpeg.org/]]
 
 #+NAME: ffmpeg
 #+begin_src bash :results output
@@ -25,7 +24,7 @@ ffmpeg -i ? -vn -map 0 -c:a flac -sample_fmt s16 `?`.flac
 -ac : audio channels
 -b:a : bitrate
 
-from https://superuser.com/questions/384073
+from [[https://superuser.com/questions/384073]]
 #+begin_src bash
 # ffmpeg -i <INPUT FILE> -ss 10 -f image2 -r 25 <OUTPUT FILE>
 #+end_src
@@ -36,10 +35,10 @@ from https://superuser.com/questions/384073
 -r 25 Set frame rate (in Hz. Can either be a fraction or a number, default = 25).
 <OUTPUT FILE> Set output file. E.g. image1.jpg.
 
-https://stackoverflow.com/questions/10957412
+- [[https://stackoverflow.com/questions/10957412]]
 
-** imagemagick
-https://imagemagick.org/script/command-line-tools.php
+* imagemagick
+- [[https://imagemagick.org/script/command-line-tools.php][CLI]]
 
 :reference:
 animate   :: animate images when in x11
@@ -55,17 +54,48 @@ montage   :: combine without overlapping
 stream    :: pixels at a time
 :END:
 
-** tesseract
-https://tesseract-ocr.github.io/tessdoc/Command-Line-Usage.html
+* tesseract
+- [[https://tesseract-ocr.github.io/tessdoc/Command-Line-Usage.html][CLI]]
 
 #+begin_src bash :results output
 tesseract {infile} {outbase}
 #+end_src
 
-** mscgen
-http://www.mcternan.me.uk/mscgen/
+* Message Sequece Charts 
+- [[http://www.mcternan.me.uk/mscgen/]]
 
-** ditaa
-https://github.com/stathissideris/ditaa
+:cli:
+mscgen 
+-T <type> must be specified on the command line
+Usage: mscgen -T <type> [-o <file>] [-i] <infile>
+       mscgen -l
+
+Where:
+ -T <type>   Specifies the output file type, which maybe one of 'png', 'eps',
+             'svg' or 'ismap'
+ -i <infile> The file from which to read input.  If omitted or specified as
+              '-', input will be read from stdin.  The '-i' flag maybe
+              omitted if <infile> is specified as the last option on the
+              command line.
+ -o <file>   Write output to the named file.  This option must be specified if 
+              input is taken from stdin, otherwise the output filename
+              defaults to <infile>.<type>.  This may also be specified as '-'
+              to write output directly to stdout.
+ -F <font>   Use specified font for PNG output.  This must be a font specifier
+              compatbile with fontconfig (see 'fc-list'), and overrides the
+              MSCGEN_FONT environment variable if also set.
+ -p          Print parsed msc output (for parser debug).
+ -l          Display program licence and exit.
+
+Mscgen version 0.20, Copyright (C) 2010 Michael C McTernan,
+                                        Michael.McTernan.2001@cs.bris.ac.uk
+Mscgen comes with ABSOLUTELY NO WARRANTY.  This is free software, and you are
+welcome to redistribute it under certain conditions; type `mscgen -l' for
+details.
+
+PNG rendering by libgd, www.libgd.org
+:END:
+
+
 
 * Links
