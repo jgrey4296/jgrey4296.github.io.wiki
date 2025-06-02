@@ -1,6 +1,6 @@
 #+TITLE: Documentation Generation
 
-* [[file:rst.org::+TITLE: Sphinx / RST][Sphinx/Rst]]
+* [[file:./ref.rst.org][Sphinx/Rst]]
 * Doxygen
 https://stackoverflow.com/questions/36064976/using-doxygen-in-read-the-docs
 https://devblogs.microsoft.com/cppblog/clear-functional-c-documentation-with-sphinx-breathe-doxygen-cmake/

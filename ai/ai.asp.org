@@ -1,0 +1,14 @@
+#+TITLE: ASP/Clingo Notes
+#+STARTUP: reference
+
+
+* Main
+
+** Potassco/Clingo
+https://potassco.org/
+** instal
+https://instsuite.github.io/guide.html
+
+
+
+* Links

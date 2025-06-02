@@ -1,13 +1,28 @@
-#+TITLE: JaCaMo Notes
-#+STARTUP: reference
+#+TITLE: Multi-Agent-Systems Notes
 
-* Reference
-** 1: Agentspeak
-** 2: Jason
-** 3: CartaGo
-** 4: Moise
+* Main
+
+** jason
+https://github.com/jason-lang/jason
+
+** Jade
+https://jade.tilab.com/
+
+** Agentspeak
+
+** CartaGo
+
+** Moise
+http://moise.sourceforge.net/
+http://moise.sourceforge.net/doc/MAP-EASSS10.pdf
+http://moise.sourceforge.net/doc/dagstuhl06-slides.pdf
+http://www.madkit.org/
+https://moise.sourceforge.net/doc/api/index.html
+
+** JaCaMo
 
 * Links
+
 http://jacamo.sourceforge.net/tutorial/hello-world/
 http://jason.sourceforge.net/wp/description/
 http://moise.sourceforge.net/
@@ -32,3 +47,5 @@ Moise api            # https://moise.sourceforge.net/doc/api/index.html
 Jade api             # https://jade.tilab.com/doc/api/index.html
 
 Annotations          # https://jason-lang.github.io/doc/tech/annotations.html
+
+https://github.com/jacamo-lang/jacamo

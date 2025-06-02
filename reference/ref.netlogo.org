@@ -214,3 +214,6 @@ test
 update-colourx
 
 * Links
+http://ccl.northwestern.edu/netlogo/docs/dictionary.html#link
+http://ccl.northwestern.edu/netlogo/docs/programming.html
+https://github.com/NetLogo/NW-Extension

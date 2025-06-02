@@ -3513,3 +3513,5 @@ https://www.metalevel.at/prolog
 https://www.swi-prolog.org/
 https://athena.ecs.csus.edu/~mei/logicp/prolog/swi-prolog.html
 https://www.csci.viu.ca/~wesselsd/courses/csci330/code/prolog/
+
+http://www.swi-prolog.org/pldoc/man

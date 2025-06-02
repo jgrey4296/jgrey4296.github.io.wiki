@@ -630,3 +630,18 @@ nonexecutable sell(It) if buy(It).
 [[https://www.cs.utexas.edu/users/tag/cc/][The Causal Calculator]]
 [[http://www.cs.utexas.edu/users/tag/mad/][MAD]]
 [[https://www.cs.utexas.edu/users/tag/cc/tutorial/toc.html][Online Tutorial]].
+
+http://homepage.divms.uiowa.edu/~hzhang/sato.html
+http://reasoning.eas.asu.edu/cplus2asp/obtaining_cplus2asp.html
+http://vlsicad.eecs.umich.edu/BK/Slots/cache/sat.inesc.pt/~jpms/grasp/
+http://www.bayardo.org/resources.html
+http://www.cs.rochester.edu/u/kautz/
+http://www.cs.utexas.edu/users/tag/cc/ccalc.html
+http://www.princeton.edu/~chaff/software.html
+https://en.wikipedia.org/wiki/Action_language
+https://github.com/roberto-bayardo/google-extremal-sets
+https://github.com/roberto-bayardo/relsat
+https://github.com/samidhtalsania/Cplus2ASP
+https://github.com/samidhtalsania/Cplus2ASP/tree/master
+https://home.mis.u-picardie.fr/~cli/EnglishPage.html
+https://www.cs.utexas.edu/users/tag/cc/tutorial/toc.html

@@ -1,7 +1,4 @@
 # General Notes
 
-## Packages
-
-## Reference
-
+Reference and useful package lists for various topics.
 

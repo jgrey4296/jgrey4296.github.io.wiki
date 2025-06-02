@@ -1,5 +1,6 @@
 #+title:  Supercollider
 #+STARTUP: reference
+
 * Reference
 ** Infrastructure
    From source requires a couple of things:
@@ -178,7 +179,6 @@
     x.set(\freq2, 100)
     #+end_src
 
-
 *** Groups
     #+begin_src sclang
     g = Group.new;
@@ -220,10 +220,6 @@
 		*new { ^super.new }
     }
     #+end_src
-
-
-
-
 
 *** Syntax Shortcuts
 **** Dereferencing / List expansion
@@ -496,7 +492,6 @@
      //Pbind combines elements from patterns
      //into *key-value* events to pass to a synth
 
-
      //Create an instrument \smooth
      //and trigger repeatedly
      #+begin_src sclang
@@ -542,8 +537,6 @@
     \octaveRatio
 
     \note, \midinote, \freq, \detunedFreq
-
-
 
 *** Rests
     #+begin_src sclang
@@ -654,8 +647,6 @@ set -- set : symmetric different
     ).play(quant: 1);
     #+end_src
 
-
-
 *** OSC
     In:
     #+begin_src sclang
@@ -665,7 +656,6 @@ set -- set : symmetric different
     o = OSCFunc({ |msg, time, add, recvPort| msg.postln; }, '/test');
     o.free; n.free;
     #+end_src
-
 
     Out:
     #+begin_src sclang
@@ -704,7 +694,6 @@ set -- set : symmetric different
      Ppar([q, r]);
      #+end_src
 
-
      #+begin_src sclang
      p = Pbind(
      \type, \midi,
@@ -724,7 +713,6 @@ set -- set : symmetric different
      ~monoP = Pbindf(p, \legato, 1)
      q = Pbindf(p, \degree, Pseq([[1, 5], [4, 9]]), \dur, Pseq([1,1,0.5,1, Pn(0.5, 3)]))
 
-
      #+end_src
 
      Pfsm example:
@@ -739,12 +727,6 @@ set -- set : symmetric different
      ]);
      #+end_src
 
-
-
-
-
-
-
 **** Misc
      #+begin_src sclang
      8.rand //generate random number from 0-8
@@ -757,6 +739,89 @@ set -- set : symmetric different
 
 ** scsynth
    TODO
+
+** Command Line
+
+#+NAME: sclang
+#+begin_src bash :results output
+sclang -h
+#+end_src
+
+#+RESULTS: sclang
+#+begin_example
+Usage:
+   sclang [options] [file..] [-]
+
+Options:
+   -v                             Print supercollider version and exit
+   -d <path>                      Set runtime directory
+   -D                             Enter daemon mode (no input)
+   -g <memory-growth>[km]         Set heap growth (default 256k)
+   -h                             Display this message and exit
+   -l <path>                      Set library configuration file
+   -m <memory-space>[km]          Set initial heap size (default 2m)
+   -r                             Call Main.run on startup
+   -s                             Call Main.stop on shutdown
+   -u <network-port-number>       Set UDP listening port (default 57120)
+   -i <ide-name>                  Specify IDE name (for enabling IDE-specific class code, default "none")
+   -a                             Standalone mode (exclude SCClassLibrary and user and system Extensions folders from search path)
+#+end_example
+
+#+NAME: scsynth
+#+begin_src bash :results output
+scsynth -h
+#+end_src
+
+#+RESULTS: scsynth
+#+begin_example
+supercollider_synth  options:
+   -v print the supercollider version and exit
+   -u <udp-port-number>    a port number 0-65535
+   -t <tcp-port-number>    a port number 0-65535
+   -B <bind-to-address>
+          Bind the UDP or TCP socket to this address.
+          Default 127.0.0.1. Set to 0.0.0.0 to listen on all interfaces.
+   -c <number-of-control-bus-channels> (default 16384)
+   -a <number-of-audio-bus-channels>   (default 1024)
+   -i <number-of-input-bus-channels>   (default 8)
+   -o <number-of-output-bus-channels>  (default 8)
+   -z <block-size>                     (default 64)
+   -Z <hardware-buffer-size>           (default 0)
+   -S <hardware-sample-rate>           (default 0)
+   -b <number-of-sample-buffers>       (default 1024)
+   -n <max-number-of-nodes>            (default 1024)
+   -d <max-number-of-synth-defs>       (default 1024)
+   -m <real-time-memory-size>          (default 8192)
+   -w <number-of-wire-buffers>         (default 64)
+   -r <number-of-random-seeds>         (default 64)
+   -D <load synthdefs? 1 or 0>         (default 1)
+   -R <publish to Rendezvous? 1 or 0>  (default 1)
+   -l <max-logins>                     (default 64)
+          maximum number of named return addresses stored
+          also maximum number of tcp connections accepted
+   -p <session-password>
+          When using TCP, the session password must be the first command sent.
+          The default is no password.
+          UDP ports never require passwords, so for security use TCP.
+   -N <cmd-filename> <input-filename> <output-filename> <sample-rate> <header-format> <sample-format>
+   -L enable memory locking
+   -H <hardware-device-name>
+   -V <verbosity>
+          0 is normal behaviour.
+          -1 suppresses informational messages.
+          -2 suppresses informational and many error messages, as well as
+             messages from Poll.
+          The default is 0.
+   -U <ugen-plugins-path>
+          A list of paths separated by `:`.
+          If specified, standard paths are NOT searched for plugins.
+   -P <restricted-path>
+          if specified, prevents file-accessing OSC commands from
+          accessing files outside <restricted-path>.
+
+To quit, send a 'quit' command via UDP or TCP, or press ctrl-C.
+
+#+end_example
 
 * Emacs specific:
    C-c C-o         sclang-start
@@ -814,7 +879,6 @@ set -- set : symmetric different
    thisProcess.addOSCRecvFunc(f);
    thisProcess.removeOSCRecvFunc(f);
 
-
    #+end_src
 
 * Links
@@ -865,3 +929,6 @@ https://github.com/triss/ChordSymbol
 https://supercollider.github.io/
 
 https://supercollider.github.io/community/sc140.html
+
+https://supercollider.github.io/
+http://doc.sccode.org/Browse.html#Language

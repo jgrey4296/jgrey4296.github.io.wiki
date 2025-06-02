@@ -1,12 +1,13 @@
 #+TITLE: CLIPS Notes
 #+STARTUP: reference
 
-* Reference
-** Command line
+* Main
+** CLIPS
+*** Command line
 Version 6.30 on sourceforge has a command line executable
 Versions 6.40+ do not.
 
-** Commands
+*** Commands
 #+NAME: Clips Commands
 #+begin_src elisp :results value
 (assert (duck)) ;; Assert facts
@@ -30,7 +31,7 @@ Versions 6.40+ do not.
 (watch facts) (unwatch facts) ;; Print fact changes / turn off
 (exit) ;; Quit CLIPS
 #+end_src
-*** Watch Targets
+**** Watch Targets
 facts
 instances
 slots
@@ -46,7 +47,7 @@ statistics
 globals
 focus
 all
-*** Rule definition
+**** Rule definition
 #+NAME: Rule Definition
 #+begin_src elisp :results value
 (defrule rule-name
@@ -61,5 +62,13 @@ all
 #+begin_src elisp :results value
 (printout t "test" crlf) ;; Print to standard output ('t'), with line feed
 #+end_src
+
+
+** drools
+http://docs.jboss.org/drools/release/6.3.0.Final/drools-docs/html_single/index.html
+http://legacy.drools.codehaus.org/Rete
+http://www.jbug.jp/trans/jboss-rules3.0.2/ja/html/bk01-toc.html
+https://docs.drools.org/7.73.0.Final/drools-docs/html_single/index.html
+https://docs.jboss.org/drools/release/5.2.0.Final/drools-expert-docs/html/ch03.html
 
 * Links

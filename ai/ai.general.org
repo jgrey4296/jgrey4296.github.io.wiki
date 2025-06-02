@@ -1,0 +1,11 @@
+#+TITLE: General AI Notes
+#+STARTUP: reference
+
+* Main
+
+** ceptre
+http://microceptre.glitch.me/
+http://www.cs.cmu.edu/~cmartens/ceptre.pdf
+** encounter editor
+https://github.com/storytron/encounter-editor-3.11
+* Links
