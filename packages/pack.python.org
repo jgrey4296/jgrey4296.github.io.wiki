@@ -96,6 +96,17 @@
 ** dataslots
 - [[https://github.com/starhel/dataslots]]
 
+** returns
+- https://returns.readthedocs.io/en/latest/
+
+** mkdocs
+- https://squidfunk.github.io/mkdocs-material/creating-your-site/
+
+** reaktiv                                       :signals:
+- https://github.com/buiapp/reaktiv
+- https://reaktiv.readthedocs.io/en/latest/
+- [[https://bui.app/the-missing-manual-for-signals-state-management-for-python-developers/][Overview]]
+
 * Main
 - [[https://www.structlog.org/en/stable/]]
 - [[https://github.com/PrefectHQ/prefect]]

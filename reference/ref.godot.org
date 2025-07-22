@@ -3,8 +3,16 @@
 [[file:../packages/pack.godot.org][Packages]]
 [[https://docs.godotengine.org/en/latest][Docs]]
 
+* Best Practices
+https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/import_process.html
+https://docs.godotengine.org/en/stable/tutorials/assets_pipeline/importing_3d_scenes/available_formats.html
+
+- prefer '.gltf' and '.glb' files.
+- export '.blend' to '.gltf'.
+
+
 * Godot Engine
-** Overridable functionsc
+** Overridable functions
 - _enter_tree
 - _exit_tree
 - _ready
@@ -550,3 +558,5 @@ my_signal.emit(2)
 - [[https://www.gdquest.com/tutorial/godot/learning-paths/developer/]]
 
 - [[https://toxigon.com/advanced-gdscript-techniques-for-game-developers]]
+
+- https://thegodotbarn.com/
