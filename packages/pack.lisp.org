@@ -58,6 +58,9 @@
 ** dash
 - [[https://github.com/magnars/dash.el]]
 
+** dape                                          :debugging:
+https://github.com/svaante/dape
+
 * python envs
 ** pythonic
 - [[https://github.com/pythonic-emacs/pythonic]]

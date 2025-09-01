@@ -107,6 +107,15 @@
 - https://reaktiv.readthedocs.io/en/latest/
 - [[https://bui.app/the-missing-manual-for-signals-state-management-for-python-developers/][Overview]]
 
+** feature-engine                                :machine_learning:data_science:
+https://feature-engine.trainindata.com/en/latest/
+
+** chainladder                                   :workflow:actuarial_science:data_science:
+https://chainladder-python.readthedocs.io/en/latest/user_guide/workflow.html
+
+** towncrier                                     :changelog:
+https://towncrier.readthedocs.io/en/stable/tutorial.html
+
 * Main
 - [[https://www.structlog.org/en/stable/]]
 - [[https://github.com/PrefectHQ/prefect]]
@@ -839,7 +848,8 @@ cli python apps in isolated envs
 
 *** sphinx-extensions
 - [[https://github.com/sphinx-contrib/]]
-
+- https://sphinx-toolbox.readthedocs.io/
+  
 **** myst parser :markdown:
 - [[https://myst-parser.readthedocs.io/en/latest/intro.html]]
 
@@ -864,6 +874,18 @@ cli python apps in isolated envs
 **** mscgen
 - [[https://pythonhosted.org/sphinxcontrib-mscgen/]]
 - [[https://www.mcternan.me.uk/mscgen/]]
+
+**** sitemap
+https://github.com/jdillard/sphinx-sitemap
+
+**** proofs
+https://framagit.org/spalax/sphinxcontrib-proof/
+
+**** prompts
+https://sbrunner.github.io/sphinx-prompt/
+
+**** autoclass tocs
+https://autoclasstoc.readthedocs.io/en/latest/
 
 *** sphinx-themes
 **** alabaster
@@ -1235,6 +1257,11 @@ pyproject/toml config of stdlib logging
 - [[https://github.com/joeyespo/pytest-watch]]
 *** tox
 - [[https://tox.readthedocs.io/en/latest/]]
+- https://github.com/tox-dev/tox-uv
+
+to run a single test:
+uvx tox -e py312 -- tests/python/test_pyintegration.py::TestTypeParams
+
 *** faker                                       :data_generator:
 - [[https://github.com/joke2k/faker]]
 *** mimesis                                     :data_generator:
@@ -1256,6 +1283,7 @@ pyproject/toml config of stdlib logging
 - [[https://jg-rp.github.io/liquid/introduction/getting-started]]
 **** jinja2                                    :macros:template:
 - [[https://jinja.palletsprojects.com/en/stable]]
+- https://github.com/pallets/jinja
 
 #+begin_src bash
 pip install Jinja2

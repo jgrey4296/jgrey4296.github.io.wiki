@@ -34,6 +34,9 @@
 - [[https://bitbra.in/beehave/#/manual/common_patterns]]
 - [[https://github.com/bitbrain/beehave]]
 
+** control animation
+https://github.com/HungryProton/proton_control_animation
+
 * Main
   
 ** stdlib

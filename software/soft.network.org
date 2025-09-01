@@ -90,6 +90,8 @@ https://www.hamvocke.com/blog/a-guide-to-customizing-your-tmux-conf/
 
 ** samba
 https://ubuntu.com/tutorials/install-and-configure-samba#3-setting-up-samba
+https://www.cyberciti.biz/faq/samba-user-network-file-sharing-restictions/
+https://htyp.org/smbusers
 
 #+begin_src bash :results output
 systemctl restart smdb.service
@@ -107,6 +109,18 @@ smbclient --list=john-um700 --no-pass
 # interactive repl
 smbclient \\\\john-um700\\shows1
 #+end_src
+
+#+begin_src bash :results output
+# Add a password for a user
+smbpasswd -a {user}
+#+end_src
+
+#+begin_src bash :results output
+# Parse and verify the config
+testparm
+#+end_src
+
+
 
 ** ip
 

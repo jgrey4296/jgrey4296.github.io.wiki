@@ -587,7 +587,18 @@
 
 
 * Elixir Reference
+** iex
 
+#+NAME: Connecting
+#+begin_src bash :results output
+# Machine 1:
+iex --name node@192.168.1.15 --cookie test
+
+# Machine 2:
+iex --name node@192.168.1.68 --cookie test
+Node.connect :"node@192.168.1.15"
+Node.list
+#+end_src
 * Links
 [[http://erlang.org/doc/][Erlang Manual]]
 [[http://erlang.org/doc/efficiency_guide/advanced.html][Efficiency Guide]]

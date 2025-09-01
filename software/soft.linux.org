@@ -43,6 +43,20 @@ man init-d-script --help 2>&1
 *** Drive mounting
 /etc/fstab
 
+use blkid for the uuid
+df and lsblk to get device
+
+#+begin_src bash :results output
+# List devices
+lsblk
+# get the uuid of a device
+sudo blkid /dev/sda1
+#+end_src
+
+format for fstab:
+/dev/disk/by-uuid/{uuid} /media/users/{drive} auto rw,exec,suid,nodev,async 0 3
+
+
 ** Bluetooth wake
 https://askubuntu.com/questions/239590/how-do-i-wake-from-sleep-using-a-bluetooth-keyboard
 
@@ -413,10 +427,18 @@ https://flathub.org/setup/Ubuntu
 https://docs.flatpak.org/en/latest/
 https://itsfoss.com/flatpak-guide/
 https://learnubuntu.com/install-emacs/
+https://github.com/tchx84/Flatseal
 
 #+begin_src bash :results output
 flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
 #+end_src
+
+#+begin_src bash :results output
+# give kiwix access to a drive:
+flatpak override org.kiwix.desktop --filesystem=
+#+end_src
+
+
 
 * Apt
 https://vitux.com/how-to-add-remove-ppa-repositories-in-ubuntu/
@@ -444,5 +466,16 @@ dpkg -L emacs
 : /usr/share/doc/emacs
 : /usr/share/doc/emacs/changelog.Debian.gz
 : /usr/share/doc/emacs/copyright
+
+
+* pacman
+https://wiki.archlinux.org/title/Pacmanhttps://wiki.archlinux.org/title/Pacmanhttps://wiki.archlinux.org/title/Pacman
+
+* zypper
+https://documentation.suse.com/en-us/smart/systems-management/html/concept-zypper/index.html
+
+* kiwix
+https://kiwix.org
+https://www.openzim.org/wiki/Libzim
 
 * Links
