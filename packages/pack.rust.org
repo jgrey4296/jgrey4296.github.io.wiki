@@ -2,172 +2,72 @@
 #+STARTUP: packages
 [[file:../reference/ref.rust.org][Reference]]
 * Triage
-
-** Bindgen
-- [[https://rust-lang.github.io/rust-bindgen/]]
-
-** xan :csv:
-- [[https://github.com/medialab/xan]]
-
-** maturin
-- [[https://www.maturin.rs/]]
-
-*** Best Practices
-- [[https://towardsdatascience.com/nine-rules-for-writing-python-extensions-in-rust-d35ea3a4ec29]]
-
-- Create a single repository containing both Rust and Python projects
-- Use maturin & PyO3 to create Python-callable translator functions in Rust
-- Have the Rust translator functions call “nice” Rust functions
-- Preallocate memory in Python
-- Translate nice Rust error handling into nice Python error handling
-- Multithread with Rayon and ndarray::parallel, returning any errors
-- Allow users to control the number of parallel threads
-- Translate nice dynamically-type Python functions into nice Rust generic functions
-- Create both Rust and Python tests
-
-** cargo-flamegraph
-- [[https://github.com/flamegraph-rs/flamegraph]]
-
-** the little book of rust macros
-- [[https://veykril.github.io/tlborm/introduction.html]]
-
-** 100 exercises to learn rust
-- [[https://github.com/mainmatter/100-exercises-to-learn-rust]]
-
-** nom :parser:
-- [[https://github.com/rust-bakery/nom]]
-
-** dotenvy
-- [[https://github.com/allan2/dotenvy]]
-
-** mdbook
-- [[https://rust-lang.github.io/mdBook/]]
-** pinlist
-https://docs.rs/pinlist/latest/pinlist/
-** cordyceps
-https://docs.rs/cordyceps/latest/cordyceps/
-
-** syn                                           :macros:
-https://docs.rs/syn/2.0.104/syn/
-
-** quote                                         :macros:
-https://docs.rs/quote/1.0.40/quote/
-** prelude
-https://doc.rust-lang.org/std/prelude/index.html
-** datafrog
-https://github.com/rust-lang/datafrog
-** case studies
-https://github.com/dtolnay/case-studies
-** iocraft
-https://github.com/ccbrown/iocraft
+** cargo expand                                  :macros:
+https://github.com/dtolnay/cargo-expand
+** heck                                          :case_conversion:
+https://crates.io/crates/heck
 * Stdlib
 - [[https://doc.rust-lang.org/std/index.html]]
 
 ** alloc
 ** any
-
 ** arch
-
 ** array
-
 ** ascii
-
 ** backtrace
-
 ** borrow
-
 ** boxed
-
 ** cell
-
 ** char
-
 ** clone
-
 ** cmp
-
 ** collections
-
 ** convert
-
 ** default
-
 ** env
-
 ** error
-
 ** f32
-
 ** f64
-
 ** ffi
-
 ** fmt
-
 ** fs
-
 ** future
-
 ** hash
-
 ** hint
-
 ** io
-
 ** iter
-
 ** marker
-
 ** mem
-
 ** net
-
 ** num
-
 ** ops
-
 ** option
-
 ** os
-
 ** panic
-
 ** path
-
 ** pin
-
 ** prelude
-
+https://doc.rust-lang.org/std/prelude/index.html
 ** primitive
-
 ** process
-
 ** ptr
-
 ** rc
-
 ** result
-
 ** slice
-
 ** str
-
 ** string
-
 ** sync
-
 ** task
-
 ** thread
-
 ** time
-
 ** vec
 
 * RustDoc
 - [[https://doc.rust-lang.org/rustdoc/index.html]]
+
 * Cargo
 - [[https://doc.rust-lang.org/cargo/]]
+
 * Cargo Crates
 
 ** Logging
@@ -195,7 +95,6 @@ https://github.com/ccbrown/iocraft
 - [[https://github.com/amethyst/bracket-lib]]
 - [[https://crates.io/crates/cargo-rr]]
 - [[https://sagiegurari.github.io/cargo-make/]]
-
 - [[https://github.com/jamesmunns/tomlq]]
 - [[https://crates.io/crates/tomato-toml]]
 - [[https://github.com/ceejbot/tomato]]
@@ -237,8 +136,9 @@ https://github.com/ccbrown/iocraft
 
 ** CLI
 - [[https://docs.rs/clap/latest/clap/]]
+- https://github.com/ccbrown/iocraft
 
-** - [[HTTP]]
+** HTTP
 - [[https://docs.rs/actix/latest/actix/]]
 - [[https://docs.rs/hyper/latest/hyper/]]
 - [[https://docs.rs/lspower/latest/lspower/]]
@@ -289,8 +189,73 @@ https://github.com/ccbrown/iocraft
 - [[https://pyo3.rs/v0.21.2/getting-started]]
 - [[https://www.maturin.rs/]]
 - [[https://pythonspeed.com/articles/intro-rust-python-extensions/]]
-** just
+** just                                          :taskrunner:
 - [[https://github.com/casey/just]]
+  
+** Bindgen                                       :c_interop:
+- [[https://rust-lang.github.io/rust-bindgen/]]
+
+** xan                                           :csv:
+- [[https://github.com/medialab/xan]]
+
+** maturin                                       :python:
+- [[https://www.maturin.rs/]]
+
+*** Best Practices
+- [[https://towardsdatascience.com/nine-rules-for-writing-python-extensions-in-rust-d35ea3a4ec29]]
+
+- Create a single repository containing both Rust and Python projects
+- Use maturin & PyO3 to create Python-callable translator functions in Rust
+- Have the Rust translator functions call “nice” Rust functions
+- Preallocate memory in Python
+- Translate nice Rust error handling into nice Python error handling
+- Multithread with Rayon and ndarray::parallel, returning any errors
+- Allow users to control the number of parallel threads
+- Translate nice dynamically-type Python functions into nice Rust generic functions
+- Create both Rust and Python tests
+
+** cargo-flamegraph                              :profiling:
+- [[https://github.com/flamegraph-rs/flamegraph]]
+
+** the little book of rust macros                :macros:
+- [[https://veykril.github.io/tlborm/introduction.html]]
+
+** 100 exercises to learn rust
+- [[https://github.com/mainmatter/100-exercises-to-learn-rust]]
+
+** nom                                           :parser:
+- [[https://github.com/rust-bakery/nom]]
+
+** dotenvy
+- [[https://github.com/allan2/dotenvy]]
+
+** mdbook                                        :documentation:
+- [[https://rust-lang.github.io/mdBook/]]
+** pinlist                                       :linked_list:
+https://docs.rs/pinlist/latest/pinlist/
+** cordyceps                                     :data_structure:
+https://docs.rs/cordyceps/latest/cordyceps/
+
+** syn                                           :macros:
+https://docs.rs/syn/2.0.104/syn/
+
+** quote                                         :macros:
+https://docs.rs/quote/1.0.40/quote/
+** datafrog                                      :datalog:
+https://github.com/rust-lang/datafrog
+** case studies
+https://github.com/dtolnay/case-studies
+** cargo release
+https://crates.io/crates/cargo-release
+** cargo edit
+https://crates.io/crates/cargo-edit
+** version-manager
+https://crates.io/crates/version-manager
+https://github.com/annie444/version
+** cargo valgrind
+https://crates.io/crates/cargo-valgrind
+** cargo autoinherit
+https://github.com/mainmatter/cargo-autoinherit
 * Links
 - [[https://rust-exercises.com/]]
 - [[https://crates.io/]]

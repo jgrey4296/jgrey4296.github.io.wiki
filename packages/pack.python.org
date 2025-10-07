@@ -116,6 +116,13 @@ https://chainladder-python.readthedocs.io/en/latest/user_guide/workflow.html
 ** towncrier                                     :changelog:
 https://towncrier.readthedocs.io/en/stable/tutorial.html
 
+** blender leader key
+https://github.com/xinove1/blender_leader_key
+
+** pytumblr
+https://github.com/tumblr/pytumblr
+https://www.tumblr.com/docs/en/api/v2
+
 * Main
 - [[https://www.structlog.org/en/stable/]]
 - [[https://github.com/PrefectHQ/prefect]]

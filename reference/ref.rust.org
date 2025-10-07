@@ -12,7 +12,10 @@ https://www.compilenrun.com/docs/language/rust
 *** Borrowing
 ** Unsafe Rust
 ** Testing
-* rustc
+
+* tools
+
+** rustc
 https://doc.rust-lang.org/rustc/index.html
 
 #+begin_src bash :results output
@@ -80,13 +83,13 @@ Additional help:
 
 #+end_example
 
-** View generated code from procedural macros
+*** View generated code from procedural macros
 https://pyo3.rs/v0.22.6/debugging
 #+begin_src bash :results output
 cargo rustc --profile=check -- -Z unstable-options --pretty=expanded > expanded.rs; rustfmt expanded.rs
 #+end_src
 
-* rustup
+** rustup
 https://rust-lang.github.io/rustup/index.html
 https://rustup.rs/
 
@@ -140,7 +143,7 @@ Discussion:
     learn Rust.
 #+end_example
 
-* Cargo
+** Cargo
 Project creation, bin for program, nothing for lib:
 
 #+begin_src shell
@@ -160,7 +163,7 @@ authors = ["John Grey <mail>"]
 Run with *cargo build*, *cargo run*
 With optimizations: *cargo build --release*
 
-** CLI Usage
+*** CLI Usage
 #+begin_src bash :results output
 cargo --help
 #+end_src
@@ -209,16 +212,16 @@ Commands:
 See 'cargo help <command>' for more information on a specific command.
 #+end_example
 
-** Add Dependencies
+*** Add Dependencies
 
 #+begin_src bash :results output
 cargo add {dep}
 #+end_src
 
-* Cargo-Doc
+** Cargo-Doc
 https://doc.rust-lang.org/rustdoc/index.html
 
-* Maturin                                         :python:
+** Maturin                                        :python:
 https://www.maturin.rs/
 https://docs.python.org/3/c-api/index.html
 
@@ -267,6 +270,26 @@ Visit https://maturin.rs to learn more about maturin.
 #+end_example
 
 * Emacs                                           :lisp:
+* Sphinx-Rust
+https://sphinx-rust.readthedocs.io/en/latest/index.html
+* Specifics
+** Bare Metal
+https://docs.rust-embedded.org/book/
+** Emacs
+http://diobla.info/blog-archive/modules-tut.html
+
+https://docs.rs/emacs/latest/emacs/
+
+https://github.com/Wilfred/remacs
+
+https://github.com/jkitchin/emacs-modules
+
+https://github.com/ubolonton/emacs-module-rs
+
+https://phst.eu/emacs-modules.html
+
+https://ryanfaulhaber.com/posts/first-emacs-module-rust/
+
 http://diobla.info/blog-archive/modules-tut.html
 https://docs.rs/emacs/latest/emacs/
 https://phst.eu/emacs-modules.html
@@ -289,25 +312,6 @@ crate-type = ["cdylib"]
 (testlib-say-hello "blah")
 #+end_src
 
-* Sphinx-Rust
-https://sphinx-rust.readthedocs.io/en/latest/index.html
-* Specifics
-** Bare Metal
-https://docs.rust-embedded.org/book/
-** Emacs
-http://diobla.info/blog-archive/modules-tut.html
-
-https://docs.rs/emacs/latest/emacs/
-
-https://github.com/Wilfred/remacs
-
-https://github.com/jkitchin/emacs-modules
-
-https://github.com/ubolonton/emacs-module-rs
-
-https://phst.eu/emacs-modules.html
-
-https://ryanfaulhaber.com/posts/first-emacs-module-rust/
 ** Python
 *** Py03
 https://github.com/PyO3/pyo3
@@ -315,12 +319,19 @@ https://github.com/PyO3/pyo3
 https://fly.io/phoenix-files/elixir-and-rust-is-a-good-mix/
 https://hambly.dev/rust-nifs-in-elixir
 ** Macros
-https://serde.rs/derive.html
+** C Lang
+#+begin_src bash :results output
+g++ -g simple.c
+# Create a static lib
+ar rvs simple.a simple.o
+#+end_src
+
+
 * Patterns / Idioms
 https://rust-unofficial.github.io/patterns/intro.html
-* Libraries
-** Serde
-https://serde.rs/derive.html
+* Environment Variables
+CARGO_REGISTRY_TOKEN for publishing to crates.io
+
 * Examples
 ** Hello world
    #+begin_src rust
@@ -329,7 +340,8 @@ https://serde.rs/derive.html
          println!("Hello world");
      }
    #+end_src
-
+* nightly rustfmt
+https://github.com/nik-rev/nightly-trick
 * Links
 - http://cantrip.org/rust-vs-c++.html
 - http://diobla.info/blog-archive/modules-tut.html

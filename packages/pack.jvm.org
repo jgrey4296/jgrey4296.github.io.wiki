@@ -6,6 +6,9 @@
 ** triage
 *** datomic
 https://docs.datomic.com/datomic-local.html
+*** ktlint                                      :linter:
+https://github.com/pinterest/ktlint
+https://github.com/asdf-community/asdf-ktlint
 
 ** stdlib
 
@@ -16,6 +19,14 @@ https://docs.datomic.com/datomic-local.html
 
 *** Cocos
 - [[https://www.cocos.com/en/]]
+
+*** language server 
+- https://github.com/fwcd/kotlin-language-server
+- https://github.com/Kotlin/kotlin-lsp
+
+*** kotlin shell/repl
+https://github.com/Kotlin/kotlin-interactive-shell
+
 * Links
 - [[https://gradle.org/guides/#getting-started]]
 - [[https://sdkman.io/]]

@@ -391,6 +391,7 @@ systemctl list-automounts
 
 * Snap
 https://www.freecodecamp.org/news/managing-ubuntu-snaps/
+
 #+begin_src bash :results output
 # List running services
 snap services
@@ -413,6 +414,7 @@ https://learn.microsoft.com/en-us/dotnet/core/install/linux-scripted-manual#scri
 https://github.com/dotnet/sdk/issues/34590
 
 ** add permission
+https://ubuntu.com/blog/a-guide-to-snap-permissions-and-interfaces
 
 #+begin_src bash :results output
 snap connections mega-cmd
@@ -428,6 +430,7 @@ https://docs.flatpak.org/en/latest/
 https://itsfoss.com/flatpak-guide/
 https://learnubuntu.com/install-emacs/
 https://github.com/tchx84/Flatseal
+https://docs.flatpak.org/en/latest/sandbox-permissions.html
 
 #+begin_src bash :results output
 flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo

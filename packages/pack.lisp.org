@@ -61,6 +61,19 @@
 ** dape                                          :debugging:
 https://github.com/svaante/dape
 
+** direnv
+https://github.com/wbolster/emacs-direnv
+
+** cask
+https://github.com/cask/cask
+** eask
+https://emacs-eask.github.io/
+
+
+** sweep
+https://eshelyaron.com/sweep.html
+https://git.sr.ht/~eshel/sweep
+
 * python envs
 ** pythonic
 - [[https://github.com/pythonic-emacs/pythonic]]

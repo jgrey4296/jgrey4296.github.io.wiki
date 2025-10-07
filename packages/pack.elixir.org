@@ -30,6 +30,11 @@
 - [[https://hexdocs.pm/mix/1.18.4/Mix.html][Mix Build tool]]
 
 ** External
+*** elixir-ls
+- https://github.com/elixir-lsp/elixir-ls
+  - https://elixir-lsp.github.io/elixir-ls/
+
+
 * Links
 
 - [[https://fly.io/phoenix-files/elixir-and-rust-is-a-good-mix/]]

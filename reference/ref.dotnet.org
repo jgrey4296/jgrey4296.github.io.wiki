@@ -2,6 +2,9 @@
 #+STARTUP: reference
 [[file:../packages/pack.dotnet.org][Packages]]
 
+* Installation
+- [[https://learn.microsoft.com/en-us/dotnet/core/install/linux-scripted-manual#scripted-install][scripted install]]
+  
 * Reference
 ** Infrastructure
 mcs for compiling,
@@ -1685,11 +1688,13 @@ class HelloWorld{
 | l |
 | d |
 * Links
-http://learnxinyminutes.com/docs/csharp/
-https://msdn.microsoft.com/en-us/library/aa645596(v=vs.71).aspx
-http://docs.unity3d.com/Manual/UnityOverview.html
-http://www.beforegame.net/blog/scene-lighting-and-post-processing-in-before/#more-11
-[[http://docs.unity3d.com/412/Documentation/ScriptReference/index.Accessing_Other_Game_Objects.html][Unity: Accessing Other Game Objects]]
+- http://learnxinyminutes.com/docs/csharp/
+- https://msdn.microsoft.com/en-us/library/aa645596(v=vs.71).aspx
+- http://docs.unity3d.com/Manual/UnityOverview.html
+- http://www.beforegame.net/blog/scene-lighting-and-post-processing-in-before/#more-11
+[[http://docs.unity3d.com/412/Documentation/ScriptReference/index.Accessing_Other_Game_Objects.html][- Unity: Accessing Other Game Objects]]
 
-https://github.com/dotnet/csharplang
-https://github.com/dotnet/csharplang/tree/main/meetings
+- https://github.com/dotnet/csharplang
+- https://github.com/dotnet/csharplang/tree/main/meetings
+- https://learn.microsoft.com/en-us/dotnet/core/tools/
+  

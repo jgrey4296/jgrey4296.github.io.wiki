@@ -1,7 +1,12 @@
 #+TITLE: Nushell
 #+STARTUP: reference
 
-* Reference
+* Load Order
+- env.nu
+- config.nu
+- $nu.vendor-autoload-dirs
+- $nu.user-autoload-dirs
+- login.nu
 
 
 
