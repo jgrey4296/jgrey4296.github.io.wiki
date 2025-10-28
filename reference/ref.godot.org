@@ -560,3 +560,6 @@ my_signal.emit(2)
 - [[https://toxigon.com/advanced-gdscript-techniques-for-game-developers]]
 
 - https://thegodotbarn.com/
+
+- https://godotshaders.com/shader/dither-gradient-shader/
+- https://danielilett.com/2024-02-06-tut8-1-godot-shader-intro/

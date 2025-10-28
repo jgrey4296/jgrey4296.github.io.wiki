@@ -472,7 +472,7 @@ dpkg -L emacs
 
 
 * pacman
-https://wiki.archlinux.org/title/Pacmanhttps://wiki.archlinux.org/title/Pacmanhttps://wiki.archlinux.org/title/Pacman
+https://wiki.archlinux.org/title/Pacman
 
 * zypper
 https://documentation.suse.com/en-us/smart/systems-management/html/concept-zypper/index.html
