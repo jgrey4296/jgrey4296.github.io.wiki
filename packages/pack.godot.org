@@ -37,6 +37,28 @@
 ** control animation
 https://github.com/HungryProton/proton_control_animation
 
+** ninepatch
+https://github.com/ninstar/Godot-NinePatchSprite2D
+
+** ISOK
+https://github.com/okaysalmon/ISOK
+
+
+** proto-csgs
+https://github.com/Manonox/godot-proto-csgs
+
+** common-behaviors
+https://github.com/mdos-san/godot-common-behaviors
+
+** platformer controller
+https://github.com/LeoYZhang/PlatformerController
+
+** log
+https://github.com/albinaask/Log
+
+** asyncscene
+https://github.com/EiTaNBaRiBoA/AsyncScene
+
 * Main
   
 ** stdlib
