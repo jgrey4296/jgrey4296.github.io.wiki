@@ -343,6 +343,7 @@ CARGO_REGISTRY_TOKEN for publishing to crates.io
 * nightly rustfmt
 https://github.com/nik-rev/nightly-trick
 * Links
+- https://nnethercote.github.io/perf-book/introduction.html
 - http://cantrip.org/rust-vs-c++.html
 - http://diobla.info/blog-archive/modules-tut.html
 - http://www.garin.io/rust-vs-c-pitfalls

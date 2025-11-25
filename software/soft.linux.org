@@ -481,4 +481,18 @@ https://documentation.suse.com/en-us/smart/systems-management/html/concept-zyppe
 https://kiwix.org
 https://www.openzim.org/wiki/Libzim
 
+* xdg-[open,mime,settings]
+
+#+begin_src bash :results output
+xdg-mime query filetype {file}
+#+end_src
+
+#+begin_src bash :results output
+xdg-mime default {cmd} {mimetype}
+#+end_src
+
+
+
+
+
 * Links

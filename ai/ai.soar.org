@@ -1,3 +1,4 @@
+# ai.soar.org -*- mode: org -*- 
 #+TITLE: Soar Notes
 
 * Main

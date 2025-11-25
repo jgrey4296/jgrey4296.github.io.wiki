@@ -563,3 +563,6 @@ my_signal.emit(2)
 
 - https://godotshaders.com/shader/dither-gradient-shader/
 - https://danielilett.com/2024-02-06-tut8-1-godot-shader-intro/
+
+- https://www.codeandweb.com/texturepacker/tutorials/how-to-create-sprite-sheets-for-godot
+  

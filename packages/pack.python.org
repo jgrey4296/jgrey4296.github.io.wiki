@@ -123,6 +123,12 @@ https://github.com/xinove1/blender_leader_key
 https://github.com/tumblr/pytumblr
 https://www.tumblr.com/docs/en/api/v2
 
+** textual                                       :ui:cli:
+https://textual.textualize.io/
+
+** nicegui                                       :gui:
+https://nicegui.io/documentation
+
 * Main
 - [[https://www.structlog.org/en/stable/]]
 - [[https://github.com/PrefectHQ/prefect]]
@@ -484,7 +490,7 @@ uv tool install --with pylsp-mypy --with ruff python-lsp-server
 ** Architecture
 
 *** django                                      :http:server:
-- [[https://docs.djangoproject.com/en/5.0/]]
+- [[https://docs.djangoproject.com/en/5.2/]]
 **** django-allauth
 - [[https://github.com/pennersr/django-allauth]]
 **** django-rest-framework
@@ -893,6 +899,10 @@ https://sbrunner.github.io/sphinx-prompt/
 
 **** autoclass tocs
 https://autoclasstoc.readthedocs.io/en/latest/
+
+
+**** sphinx-pyproject
+https://sphinx-pyproject.readthedocs.io/en/latest/api.html
 
 *** sphinx-themes
 **** alabaster

@@ -6,6 +6,12 @@
 https://github.com/dtolnay/cargo-expand
 ** heck                                          :case_conversion:
 https://crates.io/crates/heck
+** insta                                         :snapshot:unit_testing:
+https://insta.rs/
+** cargo nextest                                 :unit_testing:
+https://nexte.st/
+** miri
+https://github.com/rust-lang/miri
 * Stdlib
 - [[https://doc.rust-lang.org/std/index.html]]
 

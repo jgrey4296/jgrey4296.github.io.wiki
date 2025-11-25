@@ -25,6 +25,7 @@ https://www.ncameron.org/blog/how-the-rls-works/
 
 ** pre-commit
 https://pre-commit.com/#plugins
+https://github.com/KAUTH/git-lfs-hooks
 
 * Misc Tools
 ** GNU Global

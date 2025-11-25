@@ -337,7 +337,7 @@ clingo -V -o text -W all --keep-facts --reify-steps --mode=gringo file.lp
 clingo -outf=2 -n5 * > *.out
 #+end_src
 
-***** Exit Codes                               :exit_codes:cli:
+*** Exit Codes                                 :exit_codes:cli:
 Based  on [[https://www.mat.unical.it/aspcomp2013/files/aspoutput.txt][ASP Output]]
 
 Solvers produce output using two channels:
@@ -352,7 +352,7 @@ solutions to problems, enumerations thereof, etc.  Solvers may write
 warnings, statistics, debug and any additional information on stdout
 using comment lines.
 
-****** Output of an Answer Set Solver *
+**** Output of an Answer Set Solver *
 |--------------+-------------------------------------------------------------------------------|
 | Delimiter    | Meaning                                                                       |
 |--------------+-------------------------------------------------------------------------------|
@@ -369,7 +369,7 @@ using comment lines.
 | %            | The rest of the line is a uninterpreted comment                               |
 |--------------+-------------------------------------------------------------------------------|
 
-****** Exit Code Bit Encoding
+**** Exit Code Bit Encoding
 Each exit code represents a possibly successful run of a
 solver/grounder: based on the exit status, the end user should be able
 to answer decision problems without parsing the output, or decide

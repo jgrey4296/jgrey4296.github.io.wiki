@@ -74,6 +74,16 @@ https://emacs-eask.github.io/
 https://eshelyaron.com/sweep.html
 https://git.sr.ht/~eshel/sweep
 
+** flycheck
+- https://www.flycheck.org/en/latest/developer/developing.html#adding-a-checker
+- https://github.com/krzysztof-magosa/flycheck-yamllint
+- https://github.com/jojojames/flycheck-gradle/
+- https://github.com/nbfalcon/flycheck-projectile/
+
+
+** no littering
+https://github.com/emacscollective/no-littering
+
 * python envs
 ** pythonic
 - [[https://github.com/pythonic-emacs/pythonic]]
