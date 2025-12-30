@@ -1,7 +1,0 @@
-#+TITLE: Faust Reference
-
-* Main
-
-
-* Links
-- https://faustdoc.grame.fr/manual/introduction/#what-is-faust-good-for

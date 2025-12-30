@@ -1,9 +1,0 @@
-#+TITLE: Haskell Package Reference
-#+STARTUP: packages
-[[file:../reference/ref.haskell.org][Reference]]
-* Main
-
-** stdlib
-
-** external
-* Links

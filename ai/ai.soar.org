@@ -1,8 +1,0 @@
-# ai.soar.org -*- mode: org -*- 
-#+TITLE: Soar Notes
-
-* Main
-** soar
-* Links
-- [[https://soar.eecs.umich.edu/][Homepage]]
-- [[https://github.com/SoarGroup/Soar]]

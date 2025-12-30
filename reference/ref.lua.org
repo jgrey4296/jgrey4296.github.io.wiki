@@ -1,7 +1,0 @@
-#+title: Lua Notes
-#+STARTUP: reference
-[[file:../packages/lua.org][Packages]]
-https://github.com/luarocks/luarocks
-
-* Main
-* Links
